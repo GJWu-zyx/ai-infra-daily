@@ -155,9 +155,16 @@ function buildCategoryTag(story) {
   return tag;
 }
 
+function buildFormatTag(story) {
+  return story.formatLabel ? createElement("span", "format-tag", story.formatLabel) : null;
+}
+
 function renderMeta(story) {
   const meta = createElement("div", "story-meta");
-  meta.append(buildCategoryTag(story), createElement("span", "", story.source), createElement("span", "", "·"));
+  meta.append(buildCategoryTag(story));
+  const formatTag = buildFormatTag(story);
+  if (formatTag) meta.append(formatTag);
+  meta.append(createElement("span", "", story.source), createElement("span", "", "·"));
   const time = createElement("time", "", relativeTime(story.publishedAt));
   time.dateTime = story.publishedAt;
   time.title = `${formatStoryDate(story.publishedAt)} · ${new Date(story.publishedAt).toLocaleString("zh-CN")}`;
@@ -184,7 +191,10 @@ function openStory(story, { updateHash = true } = {}) {
   if (!story || !dom.reader) return;
 
   attachImage(dom.readerMedia, story);
-  dom.readerMeta.replaceChildren(buildCategoryTag(story), createElement("span", "", story.source), createElement("span", "", "·"));
+  dom.readerMeta.replaceChildren(buildCategoryTag(story));
+  const readerFormat = buildFormatTag(story);
+  if (readerFormat) dom.readerMeta.append(readerFormat);
+  dom.readerMeta.append(createElement("span", "", story.source), createElement("span", "", "·"));
   const date = createElement("time", "", new Intl.DateTimeFormat("zh-CN", {
     timeZone: "Asia/Shanghai",
     year: "numeric",
@@ -201,7 +211,11 @@ function openStory(story, { updateHash = true } = {}) {
 
   const points = story.keyPointsZh?.length
     ? story.keyPointsZh
-    : [`核心动态：${displayTitle(story)}`, `影响判断：${story.lens || "值得持续关注的基础设施信号。"}`];
+    : [
+        `核心动态：${displayTitle(story)}`,
+        `技术看点：${story.lens || "值得持续关注的基础设施信号。"}`,
+        `工程问题：${story.questionZh || "这项改动在你的负载、硬件与 SLA 下是否仍然成立？"}`
+      ];
   for (const point of points) {
     const item = createElement("div", "reader__point");
     const separator = point.indexOf("：");
@@ -238,6 +252,8 @@ function renderLead(story) {
 
   dom.leadCategory.textContent = story.categoryLabel;
   dom.leadCategory.dataset.category = story.category;
+  dom.leadFormat.textContent = story.formatLabel || "";
+  dom.leadFormat.hidden = !story.formatLabel;
   dom.leadSource.textContent = story.source;
   dom.leadTime.textContent = relativeTime(story.publishedAt);
   dom.leadTime.dateTime = story.publishedAt;
@@ -348,7 +364,7 @@ function filteredStories() {
   let stories = state.data.stories.filter((story) => {
     if (state.category !== "all" && story.category !== state.category) return false;
     if (!query) return true;
-    return `${story.title} ${story.titleZh || ""} ${story.summary} ${story.summaryZh || ""} ${story.source} ${story.categoryLabel}`
+    return `${story.title} ${story.titleZh || ""} ${story.summary} ${story.summaryZh || ""} ${story.source} ${story.categoryLabel} ${story.formatLabel || ""} ${story.lens || ""}`
       .toLowerCase()
       .includes(query);
   });
@@ -573,6 +589,7 @@ async function init() {
     statSources: "stat-sources",
     leadMedia: "lead-media",
     leadCategory: "lead-category",
+    leadFormat: "lead-format",
     leadSource: "lead-source",
     leadTime: "lead-time",
     leadTitle: "lead-title",

@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "A daily, automatically refreshed AI infrastructure news desk.",
+  "description": "A daily engineering and learning digest for AI infrastructure engineers.",
   "scripts": {
     "build": "node scripts/build-site.mjs",
     "collect": "node scripts/collect-news.mjs",

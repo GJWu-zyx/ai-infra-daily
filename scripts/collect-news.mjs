@@ -27,40 +27,54 @@ const MAX_STORIES = 48;
 const SITE_URL = "https://GJWu-zyx.github.io/ai-infra-daily";
 const USER_AGENT = `AI-Infra-Daily/1.0 (+${SITE_URL})`;
 const TRANSLATE_ENDPOINT = "https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=auto&tl=zh-CN";
-const TRANSLATION_VERSION = 2;
+const TRANSLATION_VERSION = 6;
+const SOURCE_LIMITS = new Map([
+  ["github-releases", 5],
+  ["google-news-tech", 6],
+  ["arxiv-infra", 18],
+  ["hn-serving", 7],
+  ["hn-training", 4]
+]);
+const CATEGORY_LIMITS = new Map([
+  ["inference", 18],
+  ["research", 12],
+  ["compute", 10],
+  ["opensource", 8],
+  ["training", 8],
+  ["datacenter", 7],
+  ["platform", 7],
+  ["industry", 6]
+]);
 const PUBLISHER_BONUS = new Map([
-  ["reuters.com", 6],
-  ["bloomberg.com", 5],
-  ["ft.com", 6],
-  ["theregister.com", 6],
-  ["datacenterdynamics.com", 6],
-  ["semiengineering.com", 6],
+  ["pytorch.org", 12],
+  ["anyscale.com", 12],
+  ["mlcommons.org", 12],
+  ["engineering.fb.com", 12],
+  ["netflixtechblog.com", 11],
+  ["research.google", 12],
+  ["opensource.googleblog.com", 12],
+  ["developer.nvidia.com", 11],
+  ["nvidia.com", 9],
+  ["arxiv.org", 12],
+  ["github.com", 8],
+  ["github.blog", 8],
+  ["huggingface.co", 8],
+  ["cloudflare.com", 7],
+  ["semianalysis.com", 7],
   ["nextplatform.com", 6],
-  ["servethehome.com", 6],
-  ["blocksandfiles.com", 5],
-  ["skhynix.com", 24],
-  ["news.skhynix.com", 24],
-  ["samsung.com", 20],
-  ["micron.com", 20],
-  ["nvidia.com", 20],
-  ["intel.com", 20],
-  ["amd.com", 20],
-  ["tsmc.com", 20],
-  ["ieee.org", 5],
-  ["techcrunch.com", 4],
-  ["theverge.com", 3],
+  ["servethehome.com", 5],
+  ["blocksandfiles.com", 4],
+  ["openai.com", 5],
+  ["deepmind.google", 5],
+  ["aws.amazon.com", 5],
+  ["semiengineering.com", 6],
+  ["ieee.org", 6],
+  ["hpcwire.com", 5],
+  ["reuters.com", 2],
+  ["bloomberg.com", 2],
+  ["theregister.com", 3],
   ["arstechnica.com", 4],
-  ["wired.com", 3],
-  ["venturebeat.com", 3],
-  ["cnbc.com", 3],
-  ["restofworld.org", 3],
-  ["hpcwire.com", 4],
-  ["tomshardware.com", 3],
-  ["anandtech.com", 4],
-  ["github.blog", 4],
-  ["huggingface.co", 4],
-  ["openai.com", 4],
-  ["deepmind.google", 4]
+  ["tomshardware.com", 3]
 ]);
 
 const parser = new XMLParser({
@@ -75,15 +89,103 @@ const parser = new XMLParser({
 
 const SOURCES = [
   {
+    id: "nvidia-dev",
+    name: "NVIDIA Technical Blog",
+    shortName: "NVDEV",
+    url: "https://developer.nvidia.com/blog/feed/",
+    siteUrl: "https://developer.nvidia.com/blog/",
+    type: "rss",
+    tier: 9,
+    maxItems: 28,
+    category: "compute"
+  },
+  {
+    id: "pytorch",
+    name: "PyTorch Blog",
+    shortName: "PT",
+    url: "https://pytorch.org/blog/feed/",
+    siteUrl: "https://pytorch.org/blog/",
+    type: "rss",
+    tier: 9,
+    maxItems: 24,
+    category: "training"
+  },
+  {
+    id: "mlcommons",
+    name: "MLCommons",
+    shortName: "MLC",
+    url: "https://mlcommons.org/feed/",
+    siteUrl: "https://mlcommons.org/",
+    type: "rss",
+    tier: 8,
+    maxItems: 15,
+    category: "research"
+  },
+  {
+    id: "meta-engineering",
+    name: "Engineering at Meta",
+    shortName: "META",
+    url: "https://engineering.fb.com/feed/",
+    siteUrl: "https://engineering.fb.com/",
+    type: "rss",
+    tier: 8,
+    maxItems: 28,
+    category: "platform"
+  },
+  {
+    id: "netflix-tech",
+    name: "Netflix Tech Blog",
+    shortName: "NFLX",
+    url: "https://netflixtechblog.com/feed",
+    siteUrl: "https://netflixtechblog.com/",
+    type: "rss",
+    tier: 8,
+    maxItems: 22,
+    category: "inference"
+  },
+  {
+    id: "aws-ml",
+    name: "AWS ML Blog",
+    shortName: "AWS",
+    url: "https://aws.amazon.com/blogs/machine-learning/feed/",
+    siteUrl: "https://aws.amazon.com/blogs/machine-learning/",
+    type: "rss",
+    tier: 5,
+    maxItems: 30,
+    category: "platform"
+  },
+  {
+    id: "google-research",
+    name: "Google Research",
+    shortName: "GR",
+    url: "https://research.google/blog/rss/",
+    siteUrl: "https://research.google/blog/",
+    type: "rss",
+    tier: 8,
+    maxItems: 24,
+    category: "research"
+  },
+  {
+    id: "jax",
+    name: "Google OSS · JAX",
+    shortName: "JAX",
+    url: "https://opensource.googleblog.com/feeds/posts/default/-/JAX?alt=rss",
+    siteUrl: "https://opensource.googleblog.com/search/label/JAX",
+    type: "rss",
+    tier: 9,
+    maxItems: 18,
+    category: "training"
+  },
+  {
     id: "next-platform",
     name: "The Next Platform",
     shortName: "NEXT",
     url: "https://www.nextplatform.com/feed/",
     siteUrl: "https://www.nextplatform.com/",
     type: "rss",
-    tier: 8,
-    maxItems: 24,
-    category: "datacenter"
+    tier: 7,
+    maxItems: 20,
+    category: "compute"
   },
   {
     id: "semianalysis",
@@ -92,20 +194,31 @@ const SOURCES = [
     url: "https://semianalysis.com/feed/",
     siteUrl: "https://semianalysis.com/",
     type: "rss",
-    tier: 8,
-    maxItems: 18,
+    tier: 7,
+    maxItems: 14,
     category: "compute"
   },
   {
-    id: "nvidia",
-    name: "NVIDIA Blog",
-    shortName: "NVDA",
-    url: "https://blogs.nvidia.com/feed/",
-    siteUrl: "https://blogs.nvidia.com/",
+    id: "serve-the-home",
+    name: "ServeTheHome",
+    shortName: "STH",
+    url: "https://www.servethehome.com/feed/",
+    siteUrl: "https://www.servethehome.com/",
     type: "rss",
     tier: 5,
-    maxItems: 20,
+    maxItems: 14,
     category: "compute"
+  },
+  {
+    id: "blocks-files",
+    name: "Blocks & Files",
+    shortName: "B&F",
+    url: "https://blocksandfiles.com/feed/",
+    siteUrl: "https://blocksandfiles.com/",
+    type: "rss",
+    tier: 4,
+    maxItems: 16,
+    category: "platform"
   },
   {
     id: "hf-blog",
@@ -114,8 +227,8 @@ const SOURCES = [
     url: "https://huggingface.co/blog/feed.xml",
     siteUrl: "https://huggingface.co/blog",
     type: "rss",
-    tier: 5,
-    maxItems: 20,
+    tier: 7,
+    maxItems: 24,
     category: "opensource"
   },
   {
@@ -126,7 +239,7 @@ const SOURCES = [
     siteUrl: "https://openai.com/news/",
     type: "rss",
     tier: 4,
-    maxItems: 16,
+    maxItems: 14,
     category: "training"
   },
   {
@@ -137,8 +250,8 @@ const SOURCES = [
     siteUrl: "https://deepmind.google/discover/blog/",
     type: "rss",
     tier: 4,
-    maxItems: 16,
-    category: "training"
+    maxItems: 14,
+    category: "research"
   },
   {
     id: "cloudflare",
@@ -147,30 +260,8 @@ const SOURCES = [
     url: "https://blog.cloudflare.com/rss/",
     siteUrl: "https://blog.cloudflare.com/",
     type: "rss",
-    tier: 4,
+    tier: 6,
     maxItems: 30,
-    category: "platform"
-  },
-  {
-    id: "serve-the-home",
-    name: "ServeTheHome",
-    shortName: "STH",
-    url: "https://www.servethehome.com/feed/",
-    siteUrl: "https://www.servethehome.com/",
-    type: "rss",
-    tier: 4,
-    maxItems: 18,
-    category: "compute"
-  },
-  {
-    id: "blocks-files",
-    name: "Blocks & Files",
-    shortName: "B&F",
-    url: "https://blocksandfiles.com/feed/",
-    siteUrl: "https://blocksandfiles.com/",
-    type: "rss",
-    tier: 5,
-    maxItems: 20,
     category: "platform"
   },
   {
@@ -180,8 +271,8 @@ const SOURCES = [
     url: "https://github.blog/ai-and-ml/feed/",
     siteUrl: "https://github.blog/ai-and-ml/",
     type: "rss",
-    tier: 3,
-    maxItems: 16,
+    tier: 6,
+    maxItems: 18,
     category: "platform"
   },
   {
@@ -191,57 +282,76 @@ const SOURCES = [
     url: "https://www.latent.space/feed",
     siteUrl: "https://www.latent.space/",
     type: "rss",
-    tier: 3,
-    maxItems: 16,
+    tier: 5,
+    maxItems: 18,
     category: "inference"
   },
   {
-    id: "arxiv-dc",
-    name: "arXiv cs.DC",
+    id: "arxiv-infra",
+    name: "arXiv Systems",
     shortName: "ARXIV",
-    url: "https://rss.arxiv.org/rss/cs.DC",
+    url: "https://export.arxiv.org/api/query?search_query=((cat%3Acs.DC%20OR%20cat%3Acs.OS%20OR%20cat%3Acs.PF)%20AND%20(all%3A%22LLM%22%20OR%20all%3A%22GPU%22%20OR%20all%3A%22model%20serving%22%20OR%20all%3A%22distributed%20training%22%20OR%20all%3A%22CUDA%22%20OR%20all%3A%22KV%20cache%22))%20OR%20(cat%3Acs.LG%20AND%20(all%3A%22LLM%20serving%22%20OR%20all%3A%22LLM%20inference%22%20OR%20all%3A%22KV%20cache%22%20OR%20all%3A%22distributed%20training%22%20OR%20all%3A%22inference%20engine%22))&start=0&max_results=35&sortBy=submittedDate&sortOrder=descending",
     siteUrl: "https://arxiv.org/list/cs.DC/recent",
     type: "atom",
-    tier: 5,
-    maxItems: 45,
+    tier: 10,
+    maxItems: 35,
     category: "research"
   },
   {
-    id: "hn-ai-infra",
-    name: "Hacker News",
-    shortName: "HN",
-    url: "https://hn.algolia.com/api/v1/search_by_date?query=AI%20infrastructure&tags=story&hitsPerPage=60",
-    siteUrl: "https://news.ycombinator.com/",
-    type: "hn",
-    tier: 2,
-    maxItems: 18,
-    category: "platform",
-    forceRelevant: true,
-    usesPublisher: true
+    id: "github-releases",
+    name: "GitHub Releases",
+    shortName: "REL",
+    siteUrl: "https://github.com/",
+    type: "releases",
+    tier: 10,
+    maxItems: 4,
+    category: "opensource",
+    repos: [
+      { name: "vLLM", shortName: "VLLM", slug: "vllm", url: "https://github.com/vllm-project/vllm/releases.atom" },
+      { name: "SGLang", shortName: "SGL", slug: "sglang", url: "https://github.com/sgl-project/sglang/releases.atom" },
+      { name: "FlashAttention", shortName: "FA", slug: "flash-attention", url: "https://github.com/Dao-AILab/flash-attention/releases.atom" },
+      { name: "Triton", shortName: "TRITON", slug: "triton", url: "https://github.com/triton-lang/triton/releases.atom" },
+      { name: "TensorRT-LLM", shortName: "TRTLLM", slug: "tensorrt-llm", url: "https://github.com/NVIDIA/TensorRT-LLM/releases.atom" },
+      { name: "Ray", shortName: "RAYREL", slug: "ray", url: "https://github.com/ray-project/ray/releases.atom" },
+      { name: "llama.cpp", shortName: "LLCPP", slug: "llama-cpp", url: "https://github.com/ggml-org/llama.cpp/releases.atom" }
+    ]
   },
   {
     id: "hn-serving",
-    name: "Hacker News · Serving",
+    name: "Hacker News · Inference",
     shortName: "HN",
     url: "https://hn.algolia.com/api/v1/search_by_date?query=LLM%20inference&tags=story&hitsPerPage=60",
     siteUrl: "https://news.ycombinator.com/",
     type: "hn",
-    tier: 2,
+    tier: 3,
     maxItems: 18,
     category: "inference",
     forceRelevant: true,
     usesPublisher: true
   },
   {
-    id: "google-news-infra",
-    name: "Google News",
-    shortName: "GN",
-    url: "https://news.google.com/rss/search?q=%28%22AI%20infrastructure%22%20OR%20%22AI%20data%20center%22%20OR%20%22AI%20datacenter%22%20OR%20%22GPU%20cluster%22%20OR%20%22AI%20inference%22%20OR%20vLLM%20OR%20%22model%20serving%22%20OR%20HBM%29%20-stock%20-stocks%20-investing%20-shares%20-rating%20-watch%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen",
+    id: "hn-training",
+    name: "Hacker News · Training",
+    shortName: "HN",
+    url: "https://hn.algolia.com/api/v1/search_by_date?query=distributed%20training%20GPU&tags=story&hitsPerPage=60",
+    siteUrl: "https://news.ycombinator.com/",
+    type: "hn",
+    tier: 3,
+    maxItems: 14,
+    category: "training",
+    forceRelevant: true,
+    usesPublisher: true
+  },
+  {
+    id: "google-news-tech",
+    name: "Google News · Engineering",
+    shortName: "GNT",
+    url: "https://news.google.com/rss/search?q=(%22vLLM%22%20OR%20%22SGLang%22%20OR%20%22TensorRT-LLM%22%20OR%20%22FlashAttention%22%20OR%20%22CUDA%20kernel%22%20OR%20%22KV%20cache%22%20OR%20%22LLM%20inference%22%20OR%20%22distributed%20training%22%20OR%20%22NCCL%22%20OR%20%22RDMA%22%20OR%20%22GPU%20cluster%22%20OR%20%22GPU%20scheduling%22%20OR%20%22HBM4E%22)%20-stock%20-stocks%20-funding%20-raises%20-investment%20-investors%20-shares%20-IPO%20-revenue%20-valuation%20-market%20-deal%20-contract%20-permits%20-tariff%20-policy%20-war%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
     siteUrl: "https://news.google.com/",
     type: "rss",
     tier: 3,
-    maxItems: 60,
-    category: "datacenter",
+    maxItems: 55,
+    category: "platform",
     usesPublisher: true
   }
 ];
@@ -267,7 +377,7 @@ function normalizeFeedItem(raw, source, format) {
   let title = normalizeWhitespace(xmlValue(isAtom ? raw?.title : raw?.title));
   const publisher = normalizeWhitespace(xmlValue(raw?.source));
   const publisherUrl = normalizeUrl(raw?.source?.["@_url"] || "");
-  if (source.id === "google-news-infra" && publisher && title.endsWith(` - ${publisher}`)) {
+  if (source.id === "google-news-tech" && publisher && title.endsWith(` - ${publisher}`)) {
     title = title.slice(0, -(publisher.length + 3)).trim();
   }
   const publisherShort = publisher
@@ -282,8 +392,8 @@ function normalizeFeedItem(raw, source, format) {
     isAtom ? raw?.summary || raw?.content : raw?.description || raw?.["content:encoded"] || raw?.summary
   );
   const summary =
-    source.id === "google-news-infra" ? "" : formatExcerpt(description, 360);
-  const image = extractImage(raw, source.siteUrl);
+    source.id === "google-news-tech" ? "" : formatExcerpt(description, 360);
+  const image = source.type === "releases" ? "" : extractImage(raw, source.siteUrl);
 
   if (!title || !link || !publishedAt) return null;
   return {
@@ -323,22 +433,68 @@ async function fetchWithTimeout(url, options = {}) {
   }
 }
 
-async function fetchSourceText(source) {
+async function fetchSourceText(source, { url = source.url, cacheKey = source.id } = {}) {
   if (process.env.COLLECT_CACHE_DIR) {
-    const cached = await readFile(path.join(process.env.COLLECT_CACHE_DIR, `${source.id}.txt`), "utf8");
+    const cached = await readFile(path.join(process.env.COLLECT_CACHE_DIR, `${cacheKey}.txt`), "utf8");
     return cached.replace(/^\uFEFF/, "");
   }
-  const response = await fetchWithTimeout(source.url);
+  const response = await fetchWithTimeout(url);
   return response.text();
+}
+
+function parseFeedXml(rawText) {
+  const parsed = parser.parse(rawText);
+  const format = parsed?.feed ? "atom" : "rss";
+  const entries = format === "atom" ? asArray(parsed?.feed?.entry) : asArray(parsed?.rss?.channel?.item);
+  if (!parsed?.feed && !parsed?.rss) throw new Error("response is not an RSS/Atom feed");
+  return { format, entries };
 }
 
 async function fetchFeedSource(source) {
   const startedAt = Date.now();
   try {
-    const rawText = await fetchSourceText(source);
+    const rawText = source.type === "releases" ? "" : await fetchSourceText(source);
     let items;
 
-    if (source.type === "hn") {
+    if (source.type === "releases") {
+      const groups = await Promise.all(
+        source.repos.map(async (repo) => {
+          try {
+            const raw = await fetchSourceText(source, {
+              url: repo.url,
+              cacheKey: `${source.id}-${repo.slug}`
+            });
+            const { format, entries } = parseFeedXml(raw);
+            const repoSource = {
+              ...source,
+              name: repo.name,
+              shortName: repo.shortName,
+              siteUrl: repo.url.replace(/\/releases\.atom$/, "")
+            };
+            return entries
+              .slice(0, source.maxItems)
+              .map((entry) => {
+                const releaseTitle = normalizeWhitespace(xmlValue(entry?.title));
+                if (repo.slug === "llama-cpp" && /^b\d+$/i.test(releaseTitle)) return null;
+                return normalizeFeedItem(
+                  {
+                    ...entry,
+                    title: `${repo.name} ${releaseTitle}`
+                  },
+                  repoSource,
+                  format
+                );
+              })
+              .filter(Boolean);
+          } catch (error) {
+            console.warn(`[collect] Release feed ${repo.name} failed: ${error.message}`);
+            return [];
+          }
+        })
+      );
+      items = groups.flat();
+      if (!items.length) throw new Error("all release feeds failed or were empty");
+    } else if (source.type === "hn") {
       let payload;
       try {
         payload = JSON.parse(rawText);
@@ -369,12 +525,7 @@ async function fetchFeedSource(source) {
         })
         .filter(Boolean);
     } else {
-      const parsed = parser.parse(rawText);
-      const format = parsed?.feed ? "atom" : "rss";
-      const entries = format === "atom" ? asArray(parsed?.feed?.entry) : asArray(parsed?.rss?.channel?.item);
-      if (!parsed?.feed && !parsed?.rss) {
-        throw new Error("response is not an RSS/Atom feed");
-      }
+      const { format, entries } = parseFeedXml(rawText);
       if (!entries.length) {
         return {
           source,
@@ -408,11 +559,57 @@ async function fetchFeedSource(source) {
   }
 }
 
+function formatLabelFor(item, category) {
+  const title = normalizeWhitespace(item.title).toLowerCase();
+  if (item.sourceId === "github-releases") return "版本发布";
+  if (item.sourceId === "arxiv-infra") return "论文";
+  if (title.startsWith("show hn")) return "开源项目";
+  if (/\b(deep dive|from scratch|how we|tutorial|guide|lessons learned|case study|under the hood)\b/.test(title)) return "工程实践";
+  if (/\b(benchmark|benchmarks|mlperf|evaluation|ablation|reproduc)\b/.test(title)) return "基准测试";
+  if (category === "research") return "论文";
+  return "";
+}
+
+const AI_CONTEXT_PATTERN =
+  /\b(ai|ml|llm|llms|genai|generative ai|machine learning|deep learning|neural|transformer|diffusion|embedding|agent|foundation model|language model|inference|training|fine-tun\w*|quantiz\w*|vllm|sglang|tensorrt|triton|cuda|rocm|gpu|hbm|nvlink|flashattention|kv cache|prefill|decode|mixture of experts|moe|pytorch|jax)\b/i;
+
+const TITLE_INFRA_PATTERN =
+  /\b(ai|ml|llm|llms|genai|generative ai|machine learning|deep learning|neural|transformer|diffusion|embedding|agent|inference|serving|training|fine-tun\w*|quantiz\w*|vllm|sglang|tensorrt|triton|cuda|rocm|gpu|kernel|hbm|nvlink|flashattention|kv cache|prefill|decode|moe|mixture of experts|pytorch|jax|nccl|rdma|model serving|distributed)\b/i;
+
+const STRONG_INFRA_PATTERN =
+  /\b(inference|model serving|serving engine|decode|prefill|kv cache|vllm|sglang|tensorrt|gpu|cuda|rocm|triton|kernel|hbm|nvlink|flashattention|distributed training|training cluster|checkpoint|fsdp|deepspeed|megatron|nccl|rdma|roce|infiniband|gpu cluster|lustre|distributed filesystem|object storage|mlperf|kubernetes|gpu scheduling|profiling|reinforcement learning|agentic rl|evaluation|benchmark|compiler|quantization|mixture of experts|moe)\b/i;
+
+const SOURCE_CAN_SUPPLY_CONTEXT = new Set([
+  "nvidia-dev",
+  "pytorch",
+  "anyscale",
+  "mlcommons",
+  "meta-engineering",
+  "netflix-tech",
+  "aws-ml",
+  "google-research",
+  "jax",
+  "hf-blog",
+  "openai",
+  "deepmind",
+  "cloudflare",
+  "github-ai",
+  "latent-space",
+  "arxiv-infra",
+  "github-releases",
+  "hn-serving",
+  "hn-training"
+]);
+
 function prepareStory(item) {
   const relevance = relevanceScore(item.title, item.summary);
-  const minimum = item.sourceId.startsWith("hn-") ? 6 : 6;
+  const minimum = item.sourceId === "google-news-tech" ? 10 : item.sourceId.startsWith("hn-") ? 7 : 8;
   if (relevance < minimum) return null;
   if (item.sourceId.startsWith("hn-") && relevanceScore(item.title, "") < 5) return null;
+  const combinedText = `${item.title} ${item.summary}`;
+  if (!AI_CONTEXT_PATTERN.test(combinedText)) return null;
+  if (!STRONG_INFRA_PATTERN.test(combinedText)) return null;
+  if (!SOURCE_CAN_SUPPLY_CONTEXT.has(item.sourceId) && !TITLE_INFRA_PATTERN.test(item.title)) return null;
 
   const category = classifyStory(item.title, item.summary, item.sourceCategory);
   const recency = recencyBoost(item.publishedAt, NOW);
@@ -427,7 +624,7 @@ function prepareStory(item) {
       publisherBonus = 0;
     }
   }
-  const visualBonus = item.image ? 20 : 0;
+  const visualBonus = item.image && item.sourceId !== "github-releases" ? 20 : 0;
   const score =
     Math.round((relevance + item.sourceTier + recency + (item.engagement || 0) + publisherBonus + visualBonus) * 10) / 10;
   return {
@@ -440,7 +637,8 @@ function prepareStory(item) {
     sourceId: item.sourceId,
     sourceShort: item.sourceShort,
     category,
-    categoryLabel: CATEGORY_META[category]?.label || "云与平台",
+    categoryLabel: CATEGORY_META[category]?.label || "平台工程",
+    formatLabel: formatLabelFor(item, category),
     relevance,
     score
   };
@@ -486,18 +684,19 @@ const TITLE_STOP_WORDS = new Set([
 function titleTokens(title) {
   return new Set(
     titleKey(title)
+      .replace(/\bv(?=\d)/g, "")
       .split(" ")
-      .filter((token) => token.length > 1 && !TITLE_STOP_WORDS.has(token))
+      .filter((token) => (token.length > 1 || /^\d$/.test(token)) && !TITLE_STOP_WORDS.has(token))
   );
 }
 
 function nearDuplicate(a, b) {
-  if (a.category !== b.category) return false;
   const left = titleTokens(a.title);
   const right = titleTokens(b.title);
   if (left.size < 3 || right.size < 3) return false;
   let shared = 0;
   for (const token of left) if (right.has(token)) shared += 1;
+  if (a.category !== b.category && Math.min(left.size, right.size) > 4) return false;
   return shared >= 3 && shared / Math.min(left.size, right.size) >= 0.5;
 }
 
@@ -507,6 +706,24 @@ function clusterStories(stories) {
     if (!clusters.some((existing) => nearDuplicate(existing, story))) clusters.push(story);
   }
   return clusters;
+}
+
+function selectStories(stories) {
+  const sourceCounts = new Map();
+  const categoryCounts = new Map();
+  const selected = [];
+
+  for (const story of stories) {
+    const sourceCount = sourceCounts.get(story.sourceId) || 0;
+    const categoryCount = categoryCounts.get(story.category) || 0;
+    if (sourceCount >= (SOURCE_LIMITS.get(story.sourceId) ?? MAX_STORIES)) continue;
+    if (categoryCount >= (CATEGORY_LIMITS.get(story.category) ?? MAX_STORIES)) continue;
+    selected.push(story);
+    sourceCounts.set(story.sourceId, sourceCount + 1);
+    categoryCounts.set(story.category, categoryCount + 1);
+    if (selected.length >= MAX_STORIES) break;
+  }
+  return selected;
 }
 
 function categoryBreakdown(stories) {
@@ -540,6 +757,13 @@ function cleanTranslation(text) {
     .replace(/^(显示|展示)\s*HN\s*[：:]/i, "Show HN：")
     .replace(/GPU\s*队列/gi, "GPU 集群")
     .replace(/法学硕士/g, "大语言模型")
+    .replace(/大型语言模型/g, "大语言模型")
+    .replace(/多模式/g, "多模态")
+    .replace(/令牌/g, "Token")
+    .replace(/骆驼\s*\.?\s*cpp/gi, "llama.cpp")
+    .replace(/原型-v/gi, "proto-v")
+    .replace(/大语言模型培训/g, "大语言模型训练")
+    .replace(/LLM\s*培训/g, "LLM 训练")
     .replace(/(\d+(?:\.\d+)?)B\s*美元/g, (_, amount) => `${Number(amount) * 10} 亿美元`)
     .replace(/\u200b/g, "")
     .trim();
@@ -627,7 +851,7 @@ function chineseEventTitle(titleZh) {
 }
 
 function fallbackChineseSummary(story, titleZh) {
-  return `据${story.source}报道，${chineseEventTitle(titleZh)}。该动态属于「${story.categoryLabel}」方向，${story.lens}`;
+  return `据${story.source}介绍，${chineseEventTitle(titleZh)}。从工程视角看，${story.lens}`;
 }
 
 async function enrichStoriesWithChinese(payload, previousPayload) {
@@ -664,7 +888,8 @@ async function enrichStoriesWithChinese(payload, previousPayload) {
     story.summaryZh = summaryZh;
     story.keyPointsZh = [
       `核心动态：${eventZh}。`,
-      `影响判断：${story.lens}`
+      `技术看点：${story.lens}`,
+      `工程问题：${story.questionZh || "这项改动在你的负载、硬件与 SLA 下是否仍然成立？"}`
     ];
     story.translationVersion = TRANSLATION_VERSION;
   }
@@ -683,9 +908,11 @@ export function buildNewsPayload(results) {
   }));
 
   const allStories = results.flatMap((result) => result.items.map(prepareStory).filter(Boolean));
-  const stories = clusterStories(dedupeStories(allStories))
-    .sort((a, b) => b.score - a.score || new Date(b.publishedAt) - new Date(a.publishedAt))
-    .slice(0, MAX_STORIES);
+  const stories = selectStories(
+    clusterStories(dedupeStories(allStories)).sort(
+      (a, b) => b.score - a.score || new Date(b.publishedAt) - new Date(a.publishedAt)
+    )
+  );
 
   if (stories.length < 5) {
     throw new Error(`Only ${stories.length} relevant stories were collected; keeping the previous snapshot.`);
@@ -697,7 +924,7 @@ export function buildNewsPayload(results) {
   );
 
   return {
-    version: 3,
+    version: 6,
     generatedAt: NOW.toISOString(),
     latestPublishedAt: latestPublished,
     siteUrl: SITE_URL,
@@ -713,7 +940,8 @@ export function buildNewsPayload(results) {
     stories: stories.map((story) => ({
       ...story,
       id: storyId(story.url),
-      lens: CATEGORY_META[story.category]?.lens || ""
+      lens: CATEGORY_META[story.category]?.lens || "",
+      questionZh: CATEGORY_META[story.category]?.question || ""
     }))
   };
 }
@@ -737,10 +965,10 @@ function renderRss(payload) {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI Infra Daily · 基础设施日报</title>
+    <title>AI Infra Daily · 工程与学习日报</title>
     <link>${payload.siteUrl}</link>
     <atom:link href="${payload.siteUrl}/feed.xml" rel="self" type="application/rss+xml" />
-    <description>每日自动整理的 AI 基础设施、算力、推理、训练与数据中心新闻。</description>
+    <description>面向 AI Infra 工程师的每日中文技术解读：系统论文、开源版本、内核与推理优化、训练集群、网络存储和平台工程。</description>
     <language>zh-CN</language>
     <lastBuildDate>${new Date(payload.generatedAt).toUTCString()}</lastBuildDate>
     <ttl>60</ttl>

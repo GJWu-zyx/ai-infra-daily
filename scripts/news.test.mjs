@@ -22,10 +22,17 @@ test("normalizes tracking URLs and rejects unsafe protocols", () => {
 });
 
 test("scores AI infrastructure stories above generic model stories", () => {
-  const infra = relevanceScore("Inside a gigawatt AI data center with liquid cooling and NVLink");
+  const infra = relevanceScore("Inside a vLLM kernel: KV cache, CUDA graphs and HBM memory bandwidth");
   const generic = relevanceScore("A new prompt gallery for creative teams");
   assert.ok(infra > generic);
-  assert.ok(infra > 20);
+  assert.ok(infra > 40);
+});
+
+test("penalizes funding and market stories for an engineering audience", () => {
+  const infraFunding = relevanceScore("vLLM startup raises $50 million in funding round");
+  const market = relevanceScore("HBM market forecast and Nvidia market share");
+  assert.ok(infraFunding < 10);
+  assert.ok(market < 10);
 });
 
 test("does not confuse unrelated HBM acronyms with high-bandwidth memory", () => {
@@ -35,8 +42,8 @@ test("does not confuse unrelated HBM acronyms with high-bandwidth memory", () =>
 
 test("classifies common infrastructure subjects", () => {
   assert.equal(classifyStory("vLLM cuts KV cache latency for model serving"), "inference");
-  assert.equal(classifyStory("Liquid cooling and power grid constraints for AI datacenters"), "datacenter");
-  assert.equal(classifyStory("New GPU accelerator doubles HBM memory bandwidth"), "compute");
+  assert.equal(classifyStory("NCCL all-reduce and RDMA topology for GPU clusters"), "datacenter");
+  assert.equal(classifyStory("Triton CUDA kernel doubles HBM memory bandwidth"), "compute");
   assert.equal(classifyStory("Distributed training cluster with checkpoint orchestration"), "training");
 });
 

@@ -542,6 +542,20 @@ main {
   font-weight: 800;
 }
 
+.format-tag {
+  display: inline-flex;
+  align-items: center;
+  min-height: 23px;
+  padding: 2px 7px;
+  border-radius: 3px;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.025em;
+}
+
 .category-tag[data-category="inference"] {
   color: var(--signal-dark);
 }
@@ -1495,7 +1509,7 @@ main {
 
 .reader__points {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
   margin: 25px 0;
   padding: 22px 0;

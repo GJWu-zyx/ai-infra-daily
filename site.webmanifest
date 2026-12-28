@@ -1,7 +1,7 @@
 {
-  "name": "AI Infra Daily · 基础设施日报",
+  "name": "AI Infra Daily · 工程与学习日报",
   "short_name": "INFRA/DAILY",
-  "description": "每日自动整理的 AI 基础设施新闻与信号。",
+  "description": "面向 AI Infra 工程师的每日技术论文、开源版本、工程实践与系统解读。",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f3f4ef",

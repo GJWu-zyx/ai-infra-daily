@@ -1,282 +1,282 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI Infra Daily · 基础设施日报</title>
+    <title>AI Infra Daily · 工程与学习日报</title>
     <link>https://GJWu-zyx.github.io/ai-infra-daily</link>
     <atom:link href="https://GJWu-zyx.github.io/ai-infra-daily/feed.xml" rel="self" type="application/rss+xml" />
-    <description>每日自动整理的 AI 基础设施、算力、推理、训练与数据中心新闻。</description>
+    <description>面向 AI Infra 工程师的每日中文技术解读：系统论文、开源版本、内核与推理优化、训练集群、网络存储和平台工程。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 12:11:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:21:35 GMT</lastBuildDate>
     <ttl>60</ttl>
     <item>
-      <title>SK海力士“HBM4E”开发完成并开始量产</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-e233aa066def</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-e233aa066def</guid>
-      <pubDate>Sat, 26 Dec 2026 23:35:01 GMT</pubDate>
-      <category>芯片与算力</category>
-      <source url="https://news.google.com/">SK hynix</source>
-      <description>据SK hynix报道，SK海力士“HBM4E”开发完成并开始量产。该动态属于「芯片与算力」方向，加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。</description>
+      <title>超越预填充解码：通过 TEPD 分解扩展开放权重多模态 LLM</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-004b0485ead9</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-004b0485ead9</guid>
+      <pubDate>Wed, 23 Dec 2026 20:11:04 GMT</pubDate>
+      <category>推理优化</category>
+      <source url="https://blog.cloudflare.com/">Cloudflare Blog</source>
+      <description>标准的预填充解码分解不足以为大规模的多模态大语言模型提供服务。以下是我们如何分解分词器和视觉编码器，以实现更高效的路由和更大的吞吐量。</description>
     </item>
     <item>
-      <title>SK海力士利用八层芯片将HBM产量提高50%</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-ace47c7711fb</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-ace47c7711fb</guid>
-      <pubDate>Mon, 28 Dec 2026 01:08:41 GMT</pubDate>
-      <category>芯片与算力</category>
-      <source url="https://news.google.com/">매일경제</source>
-      <description>据매일경제报道，SK海力士利用八层芯片将HBM产量提高50%。该动态属于「芯片与算力」方向，加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。</description>
+      <title>性能分析：将 CUDA 图形内核映射到完全限定的 PyTorch 层名称</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-9033160e44f0</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-9033160e44f0</guid>
+      <pubDate>Wed, 16 Dec 2026 18:50:09 GMT</pubDate>
+      <category>GPU 与内核</category>
+      <source url="https://pytorch.org/blog/">PyTorch Blog</source>
+      <description>如果您在 SGLang、TensorRT-LLM 或 vLLM 中调整性能，您可能会看到一个充满内核的分析器跟踪，但没有提示每个内核来自哪个 PyTorch 层。这...</description>
     </item>
     <item>
-      <title>液体冷却成为印度建设可持续人工智能基础设施的关键</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-a744364a510d</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-a744364a510d</guid>
-      <pubDate>Mon, 28 Dec 2026 11:27:30 GMT</pubDate>
-      <category>数据中心</category>
-      <source url="https://news.google.com/">Times Now</source>
-      <description>据Times Now报道，液体冷却成为印度建设可持续人工智能基础设施的关键。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。</description>
+      <title>Rivus：退出 HBM？以本地 GPU 速度提供无限远程 CPU KV 缓存</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-5a42f74fb69b</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-5a42f74fb69b</guid>
+      <pubDate>Thu, 24 Dec 2026 07:12:50 GMT</pubDate>
+      <category>GPU 与内核</category>
+      <source url="https://arxiv.org/list/cs.DC/recent">arXiv Systems</source>
+      <description>我们推出了 Rivus，一种分布式 KV 缓存框架，它以接近 GPU 的速度为远程 CPU KV 缓存提供服务。 Rivus 通过具有三个关键功能的复杂数据平面实现了这一目标：(1) 消除由 PagedAttention 引起的 RDMA 传输碎片，(2) 通过预填充计算重叠分层远程传输，以及 (3) 最小化……</description>
     </item>
     <item>
-      <title>Epoch AI 估计 NVIDIA 的 AI 芯片使用了全球 EUV 产能的 6-9%，其中 HBM 贡献了约 60% 的增长</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-45f6f999d72d</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-45f6f999d72d</guid>
-      <pubDate>Mon, 28 Dec 2026 04:17:05 GMT</pubDate>
-      <category>芯片与算力</category>
-      <source url="https://news.google.com/">XenoSpectrum</source>
-      <description>据XenoSpectrum报道，Epoch AI 估计 NVIDIA 的 AI 芯片使用了全球 EUV 产能的 6-9%，其中 HBM 贡献了约 60% 的增长。该动态属于「芯片与算力」方向，加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。</description>
+      <title>TensorRT-LLM v1.4.0rc8</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-66c4dd02f544</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-66c4dd02f544</guid>
+      <pubDate>Mon, 21 Dec 2026 08:04:29 GMT</pubDate>
+      <category>推理优化</category>
+      <source url="https://github.com/">TensorRT-LLM</source>
+      <description>已知问题要点 具有 CPU 卸载功能的 MiniMax-H3 视频生成可能会产生与不带卸载功能的运行略有不同的输出。当请求超出启用分块预填充的 KV 缓存容量时，使用默认 KV 缓存管理器 V2 提供服务可能会崩溃并停止服务所有请求。使用默认 KV 缓存管理器 V2 的服务器启动...</description>
     </item>
     <item>
-      <title>非洲在人工智能基础设施建设竞赛中的优势</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-37100d7c4e88</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-37100d7c4e88</guid>
-      <pubDate>Mon, 28 Dec 2026 11:19:04 GMT</pubDate>
-      <category>数据中心</category>
-      <source url="https://news.google.com/">ORF Middle East</source>
-      <description>据ORF Middle East报道，非洲在人工智能基础设施建设竞赛中的优势。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。</description>
+      <title>使用更加模块化的 Dynamo 在其自己的容器中运行任何推理引擎</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-d956c71f85e9</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-d956c71f85e9</guid>
+      <pubDate>Fri, 18 Dec 2026 17:00:00 GMT</pubDate>
+      <category>推理优化</category>
+      <source url="https://developer.nvidia.com/blog/">NVIDIA Technical Blog</source>
+      <description>vLLM、SGLang 或 NVIDIA TensorRT-LLM 中的优化可以帮助相同的 GPU 每秒生成更多Token。用户获得的收益有多少取决于……</description>
     </item>
     <item>
-      <title>vLLM 0.36 添加了另一种比较 GPU 集群以进行托管推理的方法</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-c2680bba0625</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-c2680bba0625</guid>
-      <pubDate>Sun, 27 Dec 2026 04:21:49 GMT</pubDate>
-      <category>推理与服务</category>
-      <source url="https://news.google.com/">Daily Host News</source>
-      <description>据Daily Host News报道，vLLM 0.36 添加了另一种比较 GPU 集群以进行托管推理的方法。该动态属于「推理与服务」方向，模型服务效率、延迟与单位推理成本正在被重新定义。</description>
+      <title>用于 LLM 推理的 RTX 4090：24 GB GDDR6X 的适用范围</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-1ae2dd7550b6</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-1ae2dd7550b6</guid>
+      <pubDate>Mon, 28 Dec 2026 08:07:19 GMT</pubDate>
+      <category>推理优化</category>
+      <source url="https://news.google.com/">OrcaRouter</source>
+      <description>据OrcaRouter介绍，用于 LLM 推理的 RTX 4090：24 GB GDDR6X 的适用范围。从工程视角看，重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。</description>
+    </item>
+    <item>
+      <title>QVAC 网格基准与 vLLM 和 SGLang：C++ 架构、Sidecar 和限制</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-dfc5af83a0d9</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-dfc5af83a0d9</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <category>开源项目</category>
+      <source url="https://news.google.com/">GitHub</source>
+      <description>据GitHub介绍，QVAC 网格基准与 vLLM 和 SGLang：C++ 架构、Sidecar 和限制。从工程视角看，重点看实现路径、依赖变化、性能数据、接口兼容与可复现实验。</description>
+    </item>
+    <item>
+      <title>TensorBridge：将微型 FP4 权重桥接到 FP8 张量核心，以提供 LLM 服务</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-f2b837c08ff6</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-f2b837c08ff6</guid>
+      <pubDate>Wed, 23 Dec 2026 16:50:37 GMT</pubDate>
+      <category>推理优化</category>
+      <source url="https://arxiv.org/list/cs.DC/recent">arXiv Systems</source>
+      <description>低位 LLM 服务越来越多地针对 W4A8 执行，其中 4 位权重减少内存流量，而 8 位激活保留高吞吐量 Tensor Core 路径。对于这种机制来说，NVFP4 是一种有吸引力的检查点格式，因为它的 E2M1 有效负载和 16 组 E4M3 尺度比粗整数 W4 格式更好地保持精度。然而，部署的 GPU...</description>
     </item>
     <item>
       <title>Show HN：Stoker – 针对 AMD RDNA3 GPU 优化的开源 LLM 推理引擎</title>
       <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-ea0c2d476e72</link>
       <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-ea0c2d476e72</guid>
       <pubDate>Sun, 27 Dec 2026 13:39:26 GMT</pubDate>
-      <category>推理与服务</category>
-      <source url="https://news.ycombinator.com/">Hacker News · Serving</source>
-      <description>据Hacker News · Serving报道，Show HN：Stoker – 针对 AMD RDNA3 GPU 优化的开源 LLM 推理引擎。该动态属于「推理与服务」方向，模型服务效率、延迟与单位推理成本正在被重新定义。</description>
-    </item>
-    <item>
-      <title>Omdia 预计 2027 年 Nvidia 的 HBM 需求份额将从 71% 下降至 43%</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-d9ab8b36d990</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-d9ab8b36d990</guid>
-      <pubDate>Sun, 27 Dec 2026 20:35:46 GMT</pubDate>
-      <category>芯片与算力</category>
-      <source url="https://news.google.com/">MLQ.ai</source>
-      <description>据MLQ.ai报道，Omdia 预计 2027 年 Nvidia 的 HBM 需求份额将从 71% 下降至 43%。该动态属于「芯片与算力」方向，加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。</description>
-    </item>
-    <item>
-      <title>L&amp;T 在 1.56 亿美元的人工智能基础设施领域推出了 NVIDIA 支持的 LTN Compute</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-09c51bb46450</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-09c51bb46450</guid>
-      <pubDate>Mon, 28 Dec 2026 11:07:55 GMT</pubDate>
-      <category>数据中心</category>
-      <source url="https://news.google.com/">Dealroom</source>
-      <description>据Dealroom报道，L&amp;T 在 1.56 亿美元的人工智能基础设施领域推出了 NVIDIA 支持的 LTN Compute。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。</description>
-    </item>
-    <item>
-      <title>中国计划在2027年扩大人工智能基础设施</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-a92f2066fdba</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-a92f2066fdba</guid>
-      <pubDate>Mon, 28 Dec 2026 04:05:12 GMT</pubDate>
-      <category>数据中心</category>
-      <source url="https://news.google.com/">Tech Wire Asia</source>
-      <description>据Tech Wire Asia报道，中国计划在2027年扩大人工智能基础设施。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。</description>
-    </item>
-    <item>
-      <title>中国人工智能数据中心的繁荣正在吸引非科技公司和债务</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-74a07d3e7126</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-74a07d3e7126</guid>
-      <pubDate>Mon, 28 Dec 2026 11:03:15 GMT</pubDate>
-      <category>数据中心</category>
-      <source url="https://news.google.com/">Rest of World</source>
-      <description>据Rest of World报道，中国人工智能数据中心的繁荣正在吸引非科技公司和债务。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。</description>
-    </item>
-    <item>
-      <title>HBM 市场如何发展，AI 市场如何发展</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-d1987c25f31c</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-d1987c25f31c</guid>
-      <pubDate>Mon, 21 Dec 2026 18:09:06 GMT</pubDate>
-      <category>芯片与算力</category>
-      <source url="https://www.nextplatform.com/">The Next Platform</source>
-      <description>据The Next Platform报道，HBM 市场如何发展，AI 市场如何发展。该动态属于「芯片与算力」方向，加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。</description>
-    </item>
-    <item>
-      <title>中国威恒启元融资数亿元人民币用于人工智能推理芯片</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-e72199dc9482</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-e72199dc9482</guid>
-      <pubDate>Mon, 28 Dec 2026 11:59:59 GMT</pubDate>
-      <category>推理与服务</category>
-      <source url="https://news.google.com/">Dealroom</source>
-      <description>据Dealroom报道，中国威恒启元融资数亿元人民币用于人工智能推理芯片。该动态属于「推理与服务」方向，模型服务效率、延迟与单位推理成本正在被重新定义。</description>
-    </item>
-    <item>
-      <title>HBM市场：到2027年价格将上涨50-90%，Nvidia份额将下降</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-50affb7ea4f1</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-50affb7ea4f1</guid>
-      <pubDate>Sun, 27 Dec 2026 09:01:44 GMT</pubDate>
-      <category>芯片与算力</category>
-      <source url="https://news.google.com/">HiTech.Expert</source>
-      <description>据HiTech.Expert报道，HBM市场：到2027年价格将上涨50-90%，Nvidia份额将下降。该动态属于「芯片与算力」方向，加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。</description>
-    </item>
-    <item>
-      <title>随着英伟达主导地位的衰落，三星瞄准 HBM 桂冠</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-45eec3bdf913</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-45eec3bdf913</guid>
-      <pubDate>Sun, 27 Dec 2026 05:04:27 GMT</pubDate>
-      <category>芯片与算力</category>
-      <source url="https://news.google.com/">Korea JoongAng Daily</source>
-      <description>据Korea JoongAng Daily报道，随着英伟达主导地位的衰落，三星瞄准 HBM 桂冠。该动态属于「芯片与算力」方向，加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。</description>
-    </item>
-    <item>
-      <title>斯旺西正在考虑人工智能设施提案，福尔河市议员希望暂停人工智能数据中心许可</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-241d563e34e6</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-241d563e34e6</guid>
-      <pubDate>Mon, 28 Dec 2026 06:41:09 GMT</pubDate>
-      <category>数据中心</category>
-      <source url="https://news.google.com/">Fall River Reporter</source>
-      <description>据Fall River Reporter报道，斯旺西正在考虑人工智能设施提案，福尔河市议员希望暂停人工智能数据中心许可。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。</description>
-    </item>
-    <item>
-      <title>随着云提供商构建定制芯片，Nvidia Vera Rubin 宣称 AI 推理成本降低了 10 倍</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-518aed3c3457</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-518aed3c3457</guid>
-      <pubDate>Sun, 27 Dec 2026 08:32:25 GMT</pubDate>
-      <category>芯片与算力</category>
-      <source url="https://news.google.com/">Windows Forum</source>
-      <description>据Windows Forum报道，随着云提供商构建定制芯片，Nvidia Vera Rubin 宣称 AI 推理成本降低了 10 倍。该动态属于「芯片与算力」方向，加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。</description>
-    </item>
-    <item>
-      <title>黑客正在将人工智能基础设施变成目标</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-5ac620036bd8</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-5ac620036bd8</guid>
-      <pubDate>Sun, 27 Dec 2026 13:28:30 GMT</pubDate>
-      <category>数据中心</category>
-      <source url="https://news.google.com/">Israel Defense</source>
-      <description>据Israel Defense报道，黑客正在将人工智能基础设施变成目标。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。</description>
-    </item>
-    <item>
-      <title>Intel GPU D270 支持 Qwen4 每秒输出近 1,000 个令牌</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-37f82f959ce8</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-37f82f959ce8</guid>
-      <pubDate>Sun, 27 Dec 2026 08:01:18 GMT</pubDate>
-      <category>芯片与算力</category>
-      <source url="https://news.google.com/">news.lavx.hu</source>
-      <description>据news.lavx.hu报道，Intel GPU D270 支持 Qwen4 每秒输出近 1,000 个令牌。该动态属于「芯片与算力」方向，加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。</description>
-    </item>
-    <item>
-      <title>韩国长城人工智能数据中心将新增 5191 亿韩元扩建；入选第十三届地区基金项目</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-0b1f561ec14c</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-0b1f561ec14c</guid>
-      <pubDate>Mon, 28 Dec 2026 01:55:00 GMT</pubDate>
-      <category>数据中心</category>
-      <source url="https://news.google.com/">BigGo Finance</source>
-      <description>据BigGo Finance报道，韩国长城人工智能数据中心将新增 5191 亿韩元扩建；入选第十三届地区基金项目。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。</description>
-    </item>
-    <item>
-      <title>三星收购、LG 打造：人工智能数据中心冷却的两种途径</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-48f85f0fcecf</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-48f85f0fcecf</guid>
-      <pubDate>Mon, 28 Dec 2026 01:24:14 GMT</pubDate>
-      <category>数据中心</category>
-      <source url="https://news.google.com/">한국금융신문</source>
-      <description>据한국금융신문报道，三星收购、LG 打造：人工智能数据中心冷却的两种途径。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。</description>
-    </item>
-    <item>
-      <title>超越预填充解码：通过 TEPD 分解扩展开放权重多模式 LLM</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-004b0485ead9</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-004b0485ead9</guid>
-      <pubDate>Wed, 23 Dec 2026 20:11:04 GMT</pubDate>
-      <category>推理与服务</category>
-      <source url="https://blog.cloudflare.com/">Cloudflare Blog</source>
-      <description>标准的预填充解码分解不足以为大规模的多模式大语言模型提供服务。以下是我们如何分解分词器和视觉编码器，以实现更高效的路由和更大的吞吐量。</description>
-    </item>
-    <item>
-      <title>BitMEX 联合创始人 Hayes 公布了 FLOP（人工智能推理专用区块链）的设计细节</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-954c37f7d423</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-954c37f7d423</guid>
-      <pubDate>Sun, 27 Dec 2026 16:54:00 GMT</pubDate>
-      <category>推理与服务</category>
-      <source url="https://news.google.com/">BigGo Finance</source>
-      <description>据BigGo Finance报道，BitMEX 联合创始人 Hayes 公布了 FLOP（人工智能推理专用区块链）的设计细节。该动态属于「推理与服务」方向，模型服务效率、延迟与单位推理成本正在被重新定义。</description>
-    </item>
-    <item>
-      <title>Hitachi Vantara 与 Hammerspace 更接近，出售功能更强大的人工智能基础设施</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-189e046fface</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-189e046fface</guid>
-      <pubDate>Tue, 15 Dec 2026 15:33:53 GMT</pubDate>
-      <category>云与平台</category>
-      <source url="https://blocksandfiles.com/">Blocks &amp; Files</source>
-      <description>据Blocks &amp; Files报道，Hitachi Vantara 与 Hammerspace 更接近，出售功能更强大的人工智能基础设施。该动态属于「云与平台」方向，平台层正在把稀缺算力变成更可调度、更可观测的生产资源。</description>
-    </item>
-    <item>
-      <title>随着 AI、HPC 工作负载需求的增长，NetApp 构建了 Lustre 存储</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-a17ebb833eb5</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-a17ebb833eb5</guid>
-      <pubDate>Fri, 18 Dec 2026 15:10:52 GMT</pubDate>
-      <category>云与平台</category>
-      <source url="https://www.nextplatform.com/">The Next Platform</source>
-      <description>据The Next Platform报道，随着 AI、HPC 工作负载需求的增长，NetApp 构建了 Lustre 存储。该动态属于「云与平台」方向，平台层正在把稀缺算力变成更可调度、更可观测的生产资源。</description>
-    </item>
-    <item>
-      <title>每日协调 · 12 月 26 日星期六：当专家平衡遇到 LoRA 时，vLLM 0.36.0 拒绝启动</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-cf5f627098b7</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-cf5f627098b7</guid>
-      <pubDate>Sun, 27 Dec 2026 03:50:03 GMT</pubDate>
-      <category>推理与服务</category>
-      <source url="https://news.google.com/">Buttondown</source>
-      <description>据Buttondown报道，每日协调 · 12 月 26 日星期六：当专家平衡遇到 LoRA 时，vLLM 0.36.0 拒绝启动。该动态属于「推理与服务」方向，模型服务效率、延迟与单位推理成本正在被重新定义。</description>
-    </item>
-    <item>
-      <title>印度支持旨在作为在轨人工智能数据中心的卫星</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-f5d027a73e84</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-f5d027a73e84</guid>
-      <pubDate>Sun, 27 Dec 2026 12:03:02 GMT</pubDate>
-      <category>数据中心</category>
-      <source url="https://news.google.com/">NextGen Defense</source>
-      <description>据NextGen Defense报道，印度支持旨在作为在轨人工智能数据中心的卫星。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。</description>
+      <category>GPU 与内核</category>
+      <source url="https://news.ycombinator.com/">Hacker News · Inference</source>
+      <description>据Hacker News · Inference介绍，Show HN：Stoker – 针对 AMD RDNA3 GPU 优化的开源 LLM 推理引擎。从工程视角看，重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。</description>
     </item>
     <item>
       <title>Show HN：我为 DeepSeek Flash 4.1 构建了一个自定义推理引擎以击败 vLLM</title>
       <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-54db04f4fac4</link>
       <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-54db04f4fac4</guid>
       <pubDate>Mon, 21 Dec 2026 21:33:10 GMT</pubDate>
-      <category>推理与服务</category>
-      <source url="https://news.ycombinator.com/">Hacker News · Serving</source>
+      <category>推理优化</category>
+      <source url="https://news.ycombinator.com/">Hacker News · Inference</source>
       <description>过去一个月我一直在开发一个名为 White Whale 的自定义推理引擎。它的目标是 DeepSeek V4.1 Flash 的 Diffbot EXL3 3bpw 检查点与我调整的 vLLM 堆栈 (https://github.com/theogravity/deepseek-flash-v4.1-dual-rtx-...) 相同，目标是超越它，现在已准备好用于生产使用。 https://github.com/theogravity/white-whale 它是用 Rust 和最新的 CUDA 从头开始构建的，它有一个自定义仪表板…</description>
     </item>
     <item>
-      <title>以内存为中心的设计帮助人工智能数据中心更智能地工作，而不是更困难</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-b479d076bda1</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-b479d076bda1</guid>
-      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
-      <category>数据中心</category>
-      <source url="https://www.nextplatform.com/">The Next Platform</source>
-      <description>据The Next Platform报道，以内存为中心的设计帮助人工智能数据中心更智能地工作，而不是更困难。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。</description>
+      <title>vLLM v0.36.0</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-75e94c9f0abb</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-75e94c9f0abb</guid>
+      <pubDate>Fri, 25 Dec 2026 10:21:27 GMT</pubDate>
+      <category>开源项目</category>
+      <source url="https://github.com/">vLLM</source>
+      <description>v0.36.0 亮点 此版本包含来自 427 名贡献者的 1,055 项提交（107 名新贡献者）！新模型和多模态支持：跨 NVIDIA、AMD ROCm 和 Intel XPU 的 Qwen4 MoE，采用 RedHat NVFP4 和 DGX Spark 配方（#71659、#71866、#60650、#74366）； Amazon-FMR Ergo 在 NVIDIA 和 AMD MI350X/MI355X 上，带有 Hopper Humming MXFP4xBlockFP8，融合…</description>
     </item>
     <item>
-      <title>AWS在北美公有云对象存储领域处于领先地位</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-d48f35a1abae</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-d48f35a1abae</guid>
-      <pubDate>Tue, 22 Dec 2026 16:59:00 GMT</pubDate>
-      <category>云与平台</category>
-      <source url="https://blocksandfiles.com/">Blocks &amp; Files</source>
-      <description>据Blocks &amp; Files报道，AWS在北美公有云对象存储领域处于领先地位。该动态属于「云与平台」方向，平台层正在把稀缺算力变成更可调度、更可观测的生产资源。</description>
+      <title>SluiceKV：在 LLM 服务中协调 KV 缓存 I/O 和 GPU 准入</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-d0ac47491ca3</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-d0ac47491ca3</guid>
+      <pubDate>Wed, 23 Dec 2026 17:32:51 GMT</pubDate>
+      <category>推理优化</category>
+      <source url="https://arxiv.org/list/cs.DC/recent">arXiv Systems</source>
+      <description>大语言模型服务系统使用分层键值 (KV) 缓存来减少第一个Token (TTFT) 的时间。从 SSD 获取 KV 状态可能比重新计算慢。预取超时允许 SGLang 重新计算丢失的 KV 状态，但阻塞读取仍然可以获取服务器丢弃的页面。即使及时获取的页面也可能在使用前从 DRAM 中逐出。...</description>
+    </item>
+    <item>
+      <title>适用于大语言模型的高吞吐量和内存高效推理和服务引擎</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-65e32dabe8c3</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-65e32dabe8c3</guid>
+      <pubDate>Thu, 24 Dec 2026 05:03:53 GMT</pubDate>
+      <category>推理优化</category>
+      <source url="https://news.ycombinator.com/">Hacker News · Inference</source>
+      <description>据Hacker News · Inference介绍，适用于大语言模型的高吞吐量和内存高效推理和服务引擎。从工程视角看，重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。</description>
+    </item>
+    <item>
+      <title>随着 AI、HPC 工作负载需求的增长，NetApp 构建了 Lustre 存储</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-a17ebb833eb5</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-a17ebb833eb5</guid>
+      <pubDate>Fri, 18 Dec 2026 15:10:52 GMT</pubDate>
+      <category>集群与网络</category>
+      <source url="https://www.nextplatform.com/">The Next Platform</source>
+      <description>据The Next Platform介绍，随着 AI、HPC 工作负载需求的增长，NetApp 构建了 Lustre 存储。从工程视角看，重点看拓扑、拥塞控制、集合通信、存储吞吐和故障域设计。</description>
+    </item>
+    <item>
+      <title>macOS 上用于文本、语音和带内存的大语言模型的开源本地 AI</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-4b502bee879e</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-4b502bee879e</guid>
+      <pubDate>Mon, 21 Dec 2026 18:55:13 GMT</pubDate>
+      <category>开源项目</category>
+      <source url="https://aws.amazon.com/blogs/machine-learning/">AWS ML Blog</source>
+      <description>cross-app-local-ai 是一款开源原生 macOS 应用程序，可通过单个热键为任何应用程序带来文本生成、语音转文本和文本转语音功能。所有三种 AI 功能都可以完全在设备上运行，并可选配 Amazon Bedrock 云推理。每个应用程序的记忆系统会随着时间的推移了解您的写作偏好。</description>
+    </item>
+    <item>
+      <title>在运行的语音服务内捕获 CUDA 图中的扩散轨迹</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-dee52541956e</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-dee52541956e</guid>
+      <pubDate>Fri, 18 Dec 2026 21:55:35 GMT</pubDate>
+      <category>GPU 与内核</category>
+      <source url="https://pytorch.org/blog/">PyTorch Blog</source>
+      <description>TL;DR torch.cuda.graph 在独立基准测试中使用起来很简单。当我们将捕获的图表移动到一个服务中，而其他工作在其他线程上运行时，我们更惨痛的教训就来了……</description>
+    </item>
+    <item>
+      <title>NVIDIA TensorRT LLM 在 NVIDIA Vera Rubin 上提供最快的 MLPerf v6.1 RL 训练</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-165670d1e591</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-165670d1e591</guid>
+      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
+      <category>GPU 与内核</category>
+      <source url="https://developer.nvidia.com/blog/">NVIDIA Technical Blog</source>
+      <description>在 MLPerf Training v6.1 中，使用 NVIDIA TensorRT LLM 作为推出引擎的提交在 NVIDIA Vera Rubin 上训练的最快时间分别为 56、64 和...</description>
+    </item>
+    <item>
+      <title>对冻结的 552B 稀疏 MoE 的 Batch-1 服务进行分析：带宽墙、路由专家正交性和几何感知近似</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-bbb3bd7c8e5d</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-bbb3bd7c8e5d</guid>
+      <pubDate>Wed, 23 Dec 2026 11:53:33 GMT</pubDate>
+      <category>论文与基准</category>
+      <source url="https://arxiv.org/list/cs.DC/recent">arXiv Systems</source>
+      <description>以批量大小 1 提供冻结的 552B 稀疏专家混合 (MoE) 模型，并具有冷提示和严格的尾部保证（1 秒窗口中最慢的 5%，p05），暴露了聚合基准测试隐藏的瓶颈。在双路 DDR4 主机（448 GiB RAM；单节点测量速度为 107.6 GB/s，双路理论速度为 145.5 GB/s）上，配备两个 Tesla P40 GPU（48 GB VRAM）和一个...</description>
+    </item>
+    <item>
+      <title>AI 系统的能源基准测试：将 MLPerf Power 和 Redfish 结合在一起</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-580c81b77032</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-580c81b77032</guid>
+      <pubDate>Thu, 17 Dec 2026 15:44:00 GMT</pubDate>
+      <category>论文与基准</category>
+      <source url="https://mlcommons.org/">MLCommons</source>
+      <description>电力正在成为人工智能数据中心的约束力。 MLPerf Power 和 DMTF Redfish 共同提供了一种标准化方法，使用服务器和机架 PDU 中内置的遥测技术，在代表性 AI 工作负载运行时测量能耗。电源工作组解释了该框架，从测量拓扑到一个工作示例……</description>
+    </item>
+    <item>
+      <title>使用 Torch-TensorRT-RTX 减少 RTX GPU 上的扩散模型延迟</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-d1914c6140c3</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-d1914c6140c3</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <category>GPU 与内核</category>
+      <source url="https://developer.nvidia.com/blog/">NVIDIA Technical Blog</source>
+      <description>扩散模型为许多生成式视觉 AI 应用提供支持，包括文本到图像、图像编辑和视频恢复。当扩散工作负载运行在...</description>
+    </item>
+    <item>
+      <title>Godwit：在单代期间燃烧 KV 缓存的模型权重</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-cb029fe6082c</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-cb029fe6082c</guid>
+      <pubDate>Thu, 24 Dec 2026 02:15:27 GMT</pubDate>
+      <category>推理优化</category>
+      <source url="https://arxiv.org/list/cs.DC/recent">arXiv Systems</source>
+      <description>保持权重固定的语言模型有一个硬视野：一旦权重 $W$ 和不断增长的键值 (KV) 缓存填满设备内存 $M$，生成就会停止。我们研究了 Godwit 耐力推理 (GEI)，其中具有嵌套子配置的模型在单代过程中仅向下燃烧自己的权重，并将释放的内存交给……</description>
+    </item>
+    <item>
+      <title>使用类 Strassen 矩阵乘法算法更快地推理和训练大语言模型</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-e5f689bbf479</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-e5f689bbf479</guid>
+      <pubDate>Thu, 24 Dec 2026 04:21:23 GMT</pubDate>
+      <category>论文与基准</category>
+      <source url="https://arxiv.org/list/cs.DC/recent">arXiv Systems</source>
+      <description>矩阵乘法 (matmul) 是大语言模型 (LLM) 的构建模块。实现三次 matmul 算法的最先进的 matmul 库可实现接近硬件峰值吞吐量。由于 matmul 是大语言模型训练和推理的主要瓶颈，为了实现更多的性能提升，我们需要有效地实现……</description>
+    </item>
+    <item>
+      <title>PlateauTree：Ascend NPU 上的硬件平铺对齐草稿树推测解码</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-b4527867db3c</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-b4527867db3c</guid>
+      <pubDate>Thu, 24 Dec 2026 07:51:21 GMT</pubDate>
+      <category>推理优化</category>
+      <source url="https://arxiv.org/list/cs.DC/recent">arXiv Systems</source>
+      <description>草稿树推测解码提高了线性链上代币的接受度，但很少加速在静态加速器图中运行的现代混合注意力 LLM。统一树扩展跨越矩阵乘法瓦片悬崖并触发 MoE 专家扇出，分支验证与静态分页 KV 和循环状态更新冲突，以及天真的......</description>
+    </item>
+    <item>
+      <title>2KB Token：直接参与共享跨层 KV 缓存</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-6143e9ac902b</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-6143e9ac902b</guid>
+      <pubDate>Thu, 24 Dec 2026 07:40:39 GMT</pubDate>
+      <category>推理优化</category>
+      <source url="https://arxiv.org/list/cs.DC/recent">arXiv Systems</source>
+      <description>长上下文 LLM 推理受到 KV 缓存的瓶颈。在 Qwen3-4B 上，在 bf16 中存储一个Token的键和值需要 147 KB，因此 24 GB GPU 仅在四个并发 32k Token序列（在 Llama-3.1-8B 上为两个）就会耗尽内存。我们将Token 64-72x 的所有层的键和值压缩为单个共享的 2 KB int4 代码并直接处理它......</description>
+    </item>
+    <item>
+      <title>Netflix 模型服务中的推理：从经典 ML 到 LLM</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-947d6f92b604</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-947d6f92b604</guid>
+      <pubDate>Tue, 22 Dec 2026 12:40:56 GMT</pubDate>
+      <category>推理优化</category>
+      <source url="https://news.ycombinator.com/">Hacker News · Inference</source>
+      <description>据Hacker News · Inference介绍，Netflix 模型服务中的推理：从经典 ML 到 LLM。从工程视角看，重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。</description>
+    </item>
+    <item>
+      <title>Mini-infer – 从头开始构建 LLM 推理引擎</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-2dc45b2a8b90</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-2dc45b2a8b90</guid>
+      <pubDate>Fri, 18 Dec 2026 16:51:51 GMT</pubDate>
+      <category>推理优化</category>
+      <source url="https://news.ycombinator.com/">Hacker News · Inference</source>
+      <description>据Hacker News · Inference介绍，Mini-infer – 从头开始构建 LLM 推理引擎。从工程视角看，重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。</description>
+    </item>
+    <item>
+      <title>TrendAI 的网络安全大语言模型训练和长上下文推理</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-621fffd28b4c</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-621fffd28b4c</guid>
+      <pubDate>Mon, 21 Dec 2026 18:57:41 GMT</pubDate>
+      <category>推理优化</category>
+      <source url="https://aws.amazon.com/blogs/machine-learning/">AWS ML Blog</source>
+      <description>了解 TrendAI 和 AWS 前向部署工程如何提高生产网络安全 LLM 的推理质量和长上下文推理效率，将 us-east-1 中的 P95 延迟从 214 秒减少到 25 秒，同时改进每个评估任务的检测。</description>
+    </item>
+    <item>
+      <title>定位量化 KV 缓存中重要的错误</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-95c91fa05e83</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-95c91fa05e83</guid>
+      <pubDate>Wed, 23 Dec 2026 10:36:34 GMT</pubDate>
+      <category>推理优化</category>
+      <source url="https://arxiv.org/list/cs.DC/recent">arXiv Systems</source>
+      <description>对量化键值 (KV) 缓存的两次修正与给定键的误差范数相匹配，但在 100 道数学问题上的准确率分别为 89% 和 5.3%。我们通过仅舍入第一层密钥并在 FP32 中运行该层的注意力来隔离 Qwen2.5-7B 上的差异。共享偏移量取消了精确注意力，但改变了八位浮点（FP8）的舍入方式......</description>
+    </item>
+    <item>
+      <title>FlashAttention fa4-v4.0.0.beta44</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-30002bd2906b</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-30002bd2906b</guid>
+      <pubDate>Wed, 16 Dec 2026 08:14:20 GMT</pubDate>
+      <category>GPU 与内核</category>
+      <source url="https://github.com/">FlashAttention</source>
+      <description>更改内容 [CuTe][Bwd,Sm100] 跳过对角线的因果掩码，并在 2CTA 管道中使用常量簇目的地，作者为 #3200 中的 @Johnsonms [CuTe][Bwd,Sm100] 在计算循环之前具体化 LSE / dPsum smem 地址（因果 2CTA hdim 128），作者为 #3206 中的@Johnsonms [AMD ROCm] 使用 CK 的遗留框架进行多目标构建......</description>
+    </item>
+    <item>
+      <title>PyTorch 和 vLLM 与 Hugging Face 合作开发 Xet 优化的容器镜像</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-304640e1e3dd</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-304640e1e3dd</guid>
+      <pubDate>Fri, 18 Dec 2026 18:57:04 GMT</pubDate>
+      <category>开源项目</category>
+      <source url="https://pytorch.org/blog/">PyTorch Blog</source>
+      <description>TL;DR PyTorch 和 vLLM 正在与 Hugging Face 合作发布 Hugging Face Xet 优化的容器注册表 cr.hf.co，现已向所有人开放。 PyTorch 的 nightly、CI 和...</description>
     </item>
   </channel>
 </rss>

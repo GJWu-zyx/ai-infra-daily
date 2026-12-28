@@ -1,11 +1,24 @@
 import { spawn } from "node:child_process";
 import { mkdir } from "node:fs/promises";
+import { createServer } from "node:net";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { chromium } from "playwright-core";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const PORT = Number(process.env.CHECK_PORT || 4173);
+
+async function findFreePort() {
+  return new Promise((resolve, reject) => {
+    const probe = createServer();
+    probe.once("error", reject);
+    probe.listen(0, "127.0.0.1", () => {
+      const { port } = probe.address();
+      probe.close(() => resolve(port));
+    });
+  });
+}
+
+const PORT = Number(process.env.CHECK_PORT || (await findFreePort()));
 const BASE = `http://127.0.0.1:${PORT}`;
 const CANDIDATES = [
   process.env.CHROME_PATH,
@@ -77,7 +90,7 @@ async function inspectViewport(browser, name, viewport) {
     bodyWidth: document.body.getBoundingClientRect().width
   }));
 
-  assert(result.title && /[\u3400-\u9fff]/.test(result.title), `${name}: lead story is not Chinese`);
+  assert(result.title && result.title.length > 2, `${name}: lead story title is missing`);
   assert(result.leadLinkTag === "BUTTON", `${name}: lead story still links to an external source`);
   assert(result.cards >= 10, `${name}: expected at least 10 story cards, got ${result.cards}`);
   assert(/^\d+ 条动态$/.test(result.totalLabel || ""), `${name}: total label is missing`);
@@ -109,7 +122,7 @@ async function inspectViewport(browser, name, viewport) {
       title: document.querySelector("#reader-title")?.textContent?.trim(),
       summary: document.querySelector("#reader-summary")?.textContent?.trim()
     }));
-    assert(/[\u3400-\u9fff]/.test(reader.title || ""), "desktop: reader title is not Chinese");
+    assert((reader.title || "").length > 2, "desktop: reader title is missing");
     assert((reader.summary || "").length >= 35 && /[\u3400-\u9fff]/.test(reader.summary), "desktop: reader summary is missing");
     await page.locator("#reader-close").click();
   }

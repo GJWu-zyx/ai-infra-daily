@@ -6,21 +6,21 @@
     <meta name="theme-color" content="#f3f4ef" />
     <meta
       name="description"
-      content="AI Infra Daily：每天自动整理全球 AI 基础设施、算力、推理、训练、数据中心与开源生态的重要动态。"
+      content="AI Infra Daily：面向 AI 基础设施工程师，每天整理内核、推理系统、分布式训练、集群网络、平台工程与系统论文。"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="AI Infra Daily · 基础设施日报" />
+    <meta property="og:title" content="AI Infra Daily · 工程与学习日报" />
     <meta
       property="og:description"
-      content="每天读懂算力、推理、训练、数据中心与开源生态的关键变化。"
+      content="面向 AI Infra 工程师的每日技术简报：论文、开源版本、工程博客、性能分析与可复现实践。"
     />
     <meta property="og:url" content="https://GJWu-zyx.github.io/ai-infra-daily/" />
     <link rel="canonical" href="https://GJWu-zyx.github.io/ai-infra-daily/" />
     <link rel="icon" href="./assets/brand/favicon.svg" type="image/svg+xml" />
     <link rel="manifest" href="./site.webmanifest" />
-    <link rel="alternate" type="application/rss+xml" title="AI Infra Daily RSS" href="./feed.xml" />
+    <link rel="alternate" type="application/rss+xml" title="AI Infra Daily 技术 RSS" href="./feed.xml" />
     <link rel="stylesheet" href="./assets/css/styles.css" />
-    <title>AI Infra Daily · 基础设施日报</title>
+    <title>AI Infra Daily · 工程与学习日报</title>
   </head>
   <body>
     <a class="skip-link" href="#news-desk">跳到最新动态</a>
@@ -40,8 +40,8 @@
         <span class="brand__word">INFRA</span><span class="brand__slash">/</span><span class="brand__word">DAILY</span>
       </a>
       <div class="brand__descriptor">
-        <span>AI 基础设施日报</span>
-        <small>COMPUTE · MODELS · NETWORK · ENERGY</small>
+        <span>AI INFRA 工程与学习日报</span>
+        <small>KERNELS · SERVING · TRAINING · CLUSTERS</small>
       </div>
       <nav class="header-actions" aria-label="站点操作">
         <a class="header-action" href="./feed.xml" target="_blank" rel="noopener">
@@ -66,9 +66,9 @@
             <span class="eyebrow__separator" aria-hidden="true"></span>
             <span id="updated-at">正在读取最新快照</span>
           </div>
-          <h1 id="page-title">算力世界的<br /><em>每日信号。</em></h1>
+          <h1 id="page-title">AI INFRA 的<br /><em>每日技术信号。</em></h1>
           <p class="edition-band__intro">
-            从芯片、模型服务到电力与网络，筛出真正影响 AI 基础设施走向的消息。
+            面向 AI Infra 工程师：追踪内核、推理系统、训练集群、网络存储与平台工程的新方法、新实现和实测结果。
           </p>
         </div>
 
@@ -81,7 +81,7 @@
           <div class="edition-stat">
             <span class="edition-stat__index">02</span>
             <strong id="stat-fresh">--</strong>
-            <span>36 小时内</span>
+            <span>24 小时内</span>
           </div>
           <div class="edition-stat">
             <span class="edition-stat__index">03</span>
@@ -107,6 +107,7 @@
           <div class="lead-story__copy">
             <div class="story-meta">
               <span class="category-tag" id="lead-category">头条</span>
+              <span class="format-tag" id="lead-format" hidden></span>
               <span id="lead-source">读取中</span>
               <span aria-hidden="true">·</span>
               <time id="lead-time"></time>
@@ -118,8 +119,8 @@
               采集器正在从全球基础设施媒体、研究机构与开发者社区中筛选最新信号。
             </p>
             <div class="lead-lens">
-              <span>关注方向</span>
-              <p id="lead-lens">正在评估这条消息对算力供给、模型部署与工程效率的影响。</p>
+              <span>技术看点</span>
+              <p id="lead-lens">正在评估这条消息涉及的实现路径、性能约束与可复现实验。</p>
             </div>
             <button class="read-link" id="lead-link" type="button">
               阅读中文摘要
@@ -143,7 +144,7 @@
             <span>DAILY PULSE</span>
             <span>点击分类筛选</span>
           </div>
-          <h2 id="signal-title">今日信号分布</h2>
+          <h2 id="signal-title">今日技术分布</h2>
           <div class="pulse-list" id="category-pulse"></div>
         </div>
         <div class="signal-board__sources">
@@ -159,11 +160,11 @@
         <div class="news-desk__header">
           <div>
             <div class="eyebrow">
-              <span>LATEST INTELLIGENCE</span>
+              <span>ENGINEERING FEED</span>
               <span class="eyebrow__separator" aria-hidden="true"></span>
               <span id="visible-count">0 条动态</span>
             </div>
-            <h2 id="news-title">最新动态</h2>
+            <h2 id="news-title">技术动态</h2>
           </div>
           <div class="view-controls" aria-label="列表控制">
             <label class="search-box" for="story-search">
@@ -173,7 +174,7 @@
                 type="search"
                 inputmode="search"
                 autocomplete="off"
-                placeholder="搜索 GPU、vLLM、电力、HBM…"
+                placeholder="搜索 vLLM、KV Cache、NCCL、CUDA…"
               />
               <button id="search-clear" type="button" aria-label="清空搜索" hidden>
                 <i data-lucide="x" aria-hidden="true"></i>
@@ -217,11 +218,11 @@
     <footer class="site-footer">
       <div class="site-footer__brand">
         <span class="brand__word">INFRA</span><span class="brand__slash">/</span><span class="brand__word">DAILY</span>
-        <p>一个自动更新的 AI 基础设施观察站。</p>
+        <p>面向 AI 基础设施工程师的技术与学习站。</p>
       </div>
       <div class="site-footer__notes">
         <p>
-          本站自动筛选、归类并对标题与摘要进行中文翻译整理；新闻卡片在站内打开中文阅读页，原始出处保留在文末，重要决策请以原始报道为准。
+          本站自动筛除融资、股价与泛政策噪声，优先收录系统论文、开源版本、工程复盘、基准测试和性能优化内容；卡片在站内打开中文技术解读。
         </p>
         <div class="site-footer__links">
           <a href="https://github.com/GJWu-zyx/ai-infra-daily" target="_blank" rel="noopener">
@@ -267,7 +268,7 @@
                 <strong id="reader-source"></strong>
               </div>
               <a class="reader__source-link" id="reader-original-link" target="_blank" rel="noopener noreferrer">
-                <span>查看原始报道（英文）</span>
+                <span>查看原始报道</span>
                 <i data-lucide="external-link" aria-hidden="true"></i>
               </a>
             </footer>
