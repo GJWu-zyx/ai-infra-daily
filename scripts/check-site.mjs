@@ -67,20 +67,22 @@ async function inspectViewport(browser, name, viewport) {
 
   const result = await page.evaluate(() => ({
     title: document.querySelector("#lead-title")?.textContent?.trim(),
-    leadLink: document.querySelector("#lead-link")?.getAttribute("href"),
+    leadLinkTag: document.querySelector("#lead-link")?.tagName,
     cards: document.querySelectorAll(".story-item").length,
     totalLabel: document.querySelector("#visible-count")?.textContent,
     overflow: document.documentElement.scrollWidth - window.innerWidth,
     fallbackCount: document.querySelectorAll(".media-frame.is-fallback").length,
     imageCount: document.querySelectorAll(".media-frame img").length,
+    externalCardLinks: document.querySelectorAll("#story-grid a[target='_blank'], #lead-story a[target='_blank']").length,
     bodyWidth: document.body.getBoundingClientRect().width
   }));
 
-  assert(result.title && result.title.length > 12, `${name}: lead story title is missing`);
-  assert(result.leadLink?.startsWith("https://"), `${name}: lead story link is invalid`);
+  assert(result.title && /[\u3400-\u9fff]/.test(result.title), `${name}: lead story is not Chinese`);
+  assert(result.leadLinkTag === "BUTTON", `${name}: lead story still links to an external source`);
   assert(result.cards >= 10, `${name}: expected at least 10 story cards, got ${result.cards}`);
   assert(/^\d+ 条动态$/.test(result.totalLabel || ""), `${name}: total label is missing`);
   assert(result.overflow <= 1, `${name}: page overflows horizontally by ${result.overflow}px`);
+  assert(result.externalCardLinks === 0, `${name}: cards still link directly to external sites`);
 
   if (name === "desktop") {
     await page.locator('.filter-chip[data-category="inference"]').click();
@@ -100,6 +102,16 @@ async function inspectViewport(browser, name, viewport) {
     await page.locator("#theme-toggle").click();
     await page.locator("#reset-filters").evaluate((button) => button.click());
     await page.waitForTimeout(150);
+
+    await page.locator("#lead-link").click();
+    await page.waitForSelector("#story-reader[open]");
+    const reader = await page.evaluate(() => ({
+      title: document.querySelector("#reader-title")?.textContent?.trim(),
+      summary: document.querySelector("#reader-summary")?.textContent?.trim()
+    }));
+    assert(/[\u3400-\u9fff]/.test(reader.title || ""), "desktop: reader title is not Chinese");
+    assert((reader.summary || "").length >= 35 && /[\u3400-\u9fff]/.test(reader.summary), "desktop: reader summary is missing");
+    await page.locator("#reader-close").click();
   }
 
   const screenshots = path.join(ROOT, "work", "screenshots");
@@ -112,6 +124,11 @@ async function inspectViewport(browser, name, viewport) {
   });
   await page.waitForTimeout(400);
   await page.screenshot({ path: path.join(screenshots, `${name}-news.png`), fullPage: false });
+  await page.locator("#story-grid .story-item:first-child .story-title-button").click();
+  await page.waitForSelector("#story-reader[open]");
+  await page.waitForTimeout(250);
+  await page.screenshot({ path: path.join(screenshots, `${name}-reader.png`), fullPage: false });
+  await page.locator("#reader-close").click();
 
   assert(pageErrors.length === 0, `${name}: page errors: ${pageErrors.join("; ")}`);
   assert(consoleErrors.length === 0, `${name}: console errors: ${consoleErrors.join("; ")}`);

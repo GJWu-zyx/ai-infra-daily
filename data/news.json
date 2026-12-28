@@ -1,21 +1,21 @@
 {
-  "version": 1,
-  "generatedAt": "2026-12-28T11:41:46.059Z",
-  "latestPublishedAt": "2026-12-28T11:27:30.000Z",
-  "siteUrl": "https://GJWu-zyx.github.io",
+  "version": 3,
+  "generatedAt": "2026-12-28T12:03:02.138Z",
+  "latestPublishedAt": "2026-12-28T11:19:04.000Z",
+  "siteUrl": "https://GJWu-zyx.github.io/ai-infra-daily",
   "stats": {
     "stories": 48,
     "sourcesMonitored": 15,
     "sourcesOnline": 15,
-    "fresh24h": 15,
-    "latestPublishedAt": "2026-12-28T11:27:30.000Z"
+    "fresh24h": 12,
+    "latestPublishedAt": "2026-12-28T11:19:04.000Z"
   },
   "categories": [
     {
       "id": "datacenter",
       "label": "数据中心",
-      "count": 16,
-      "share": 33
+      "count": 15,
+      "share": 31
     },
     {
       "id": "inference",
@@ -26,8 +26,8 @@
     {
       "id": "compute",
       "label": "芯片与算力",
-      "count": 10,
-      "share": 21
+      "count": 11,
+      "share": 23
     },
     {
       "id": "platform",
@@ -44,7 +44,7 @@
       "siteUrl": "https://www.nextplatform.com/",
       "status": "ok",
       "fetched": 24,
-      "durationMs": 559
+      "durationMs": 28
     },
     {
       "id": "semianalysis",
@@ -53,7 +53,7 @@
       "siteUrl": "https://semianalysis.com/",
       "status": "ok",
       "fetched": 10,
-      "durationMs": 327
+      "durationMs": 72
     },
     {
       "id": "nvidia",
@@ -62,7 +62,7 @@
       "siteUrl": "https://blogs.nvidia.com/",
       "status": "ok",
       "fetched": 18,
-      "durationMs": 197
+      "durationMs": 35
     },
     {
       "id": "hf-blog",
@@ -71,7 +71,7 @@
       "siteUrl": "https://huggingface.co/blog",
       "status": "ok",
       "fetched": 20,
-      "durationMs": 285
+      "durationMs": 17
     },
     {
       "id": "openai",
@@ -80,7 +80,7 @@
       "siteUrl": "https://openai.com/news/",
       "status": "ok",
       "fetched": 16,
-      "durationMs": 279
+      "durationMs": 143
     },
     {
       "id": "deepmind",
@@ -89,7 +89,7 @@
       "siteUrl": "https://deepmind.google/discover/blog/",
       "status": "ok",
       "fetched": 16,
-      "durationMs": 287
+      "durationMs": 40
     },
     {
       "id": "cloudflare",
@@ -98,7 +98,7 @@
       "siteUrl": "https://blog.cloudflare.com/",
       "status": "ok",
       "fetched": 20,
-      "durationMs": 228
+      "durationMs": 45
     },
     {
       "id": "serve-the-home",
@@ -107,7 +107,7 @@
       "siteUrl": "https://www.servethehome.com/",
       "status": "ok",
       "fetched": 6,
-      "durationMs": 443
+      "durationMs": 35
     },
     {
       "id": "blocks-files",
@@ -116,7 +116,7 @@
       "siteUrl": "https://blocksandfiles.com/",
       "status": "ok",
       "fetched": 20,
-      "durationMs": 1899
+      "durationMs": 52
     },
     {
       "id": "github-ai",
@@ -125,7 +125,7 @@
       "siteUrl": "https://github.blog/ai-and-ml/",
       "status": "ok",
       "fetched": 10,
-      "durationMs": 366
+      "durationMs": 47
     },
     {
       "id": "latent-space",
@@ -134,7 +134,7 @@
       "siteUrl": "https://www.latent.space/",
       "status": "ok",
       "fetched": 16,
-      "durationMs": 514
+      "durationMs": 146
     },
     {
       "id": "arxiv-dc",
@@ -143,7 +143,7 @@
       "siteUrl": "https://arxiv.org/list/cs.DC/recent",
       "status": "empty",
       "fetched": 0,
-      "durationMs": 342
+      "durationMs": 47
     },
     {
       "id": "hn-ai-infra",
@@ -152,7 +152,7 @@
       "siteUrl": "https://news.ycombinator.com/",
       "status": "ok",
       "fetched": 60,
-      "durationMs": 780
+      "durationMs": 67
     },
     {
       "id": "hn-serving",
@@ -161,7 +161,7 @@
       "siteUrl": "https://news.ycombinator.com/",
       "status": "ok",
       "fetched": 60,
-      "durationMs": 677
+      "durationMs": 55
     },
     {
       "id": "google-news-infra",
@@ -169,8 +169,8 @@
       "shortName": "GN",
       "siteUrl": "https://news.google.com/",
       "status": "ok",
-      "fetched": 57,
-      "durationMs": 659
+      "fetched": 55,
+      "durationMs": 63
     }
   ],
   "stories": [
@@ -186,8 +186,16 @@
       "category": "compute",
       "categoryLabel": "芯片与算力",
       "relevance": 20,
-      "score": 66.7,
-      "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
+      "score": 66.6,
+      "id": "e233aa066def",
+      "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。",
+      "titleZh": "SK海力士“HBM4E”开发完成并开始量产",
+      "summaryZh": "据SK hynix报道，SK海力士“HBM4E”开发完成并开始量产。该动态属于「芯片与算力」方向，加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。",
+      "keyPointsZh": [
+        "核心动态：SK海力士“HBM4E”开发完成并开始量产。",
+        "影响判断：加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "SK hynix boosts HBM output 50% with eight-layer chips",
@@ -201,23 +209,16 @@
       "category": "compute",
       "categoryLabel": "芯片与算力",
       "relevance": 27.7,
-      "score": 62,
-      "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
-    },
-    {
-      "title": "Liquid Cooling Emerges As Key To Building Sustainable AI Infrastructure In India",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMnhtVFpkVmlRUXUtVWZyQ3E5MlVQaGtVZ25EaXYtWUJMLWlDdERuTEcyTjBaM1VhdkgxUVAyOUhpYnZsOVJQNDJIbEd6U2Zra2d4Wl9uQmJFVVVtbHg0RUZHWU5YTk9SN2F0YzNndVF4Y1FaNVFxZkhpUWl5cjlWcFc5aTE2clc0RFp4bkhQc2hDdjg3RFZWeDlJMEk4VC0yM2ZrUFd2Tm0wdmgwOFJCQ1ZJaEVTVmNrWm5oM3o0OVRySUZiYmlMTEhETHR1WFB1eEtqanY2REhLYWVubDdiVnIxS2s0NG140gHuAUFVX3lxTE9IV1Q0TWoxZS1lcWFMRTVQVlNUOGJfWXhsdnowMGJMZ2ljR1pPSG90NVFtWmppZ3lvZVVsQWt0RkxtUmt2MjNiVUlLb1R4NGtYcWp3NFJOTWR5dUZmWkZybmptOHphQVdmMGtQMEpTSy1kenQ1cTA1QXdhMEVub0VwOHBlOEQwdmotWVY1X0hCQ2hVQWtuQXhtWWdrdnBxYktfWnYzLUJwMTlKYXZXbkFGeVU3REJxbkpJZ3BXYTZ1azM0WGhIbUJOdWV2Z2lFTWdHVVhicG5MMEtJb0FZdndxZlg2Vi1hMVlxZzI0c3c?oc=5",
-      "publishedAt": "2026-12-28T11:27:30.000Z",
-      "summary": "",
-      "image": "",
-      "source": "Times Now",
-      "sourceId": "google-news-infra",
-      "sourceShort": "TIMES",
-      "category": "datacenter",
-      "categoryLabel": "数据中心",
-      "relevance": 19.8,
-      "score": 58.7,
-      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      "score": 61.8,
+      "id": "ace47c7711fb",
+      "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。",
+      "titleZh": "SK海力士利用八层芯片将HBM产量提高50%",
+      "summaryZh": "据매일경제报道，SK海力士利用八层芯片将HBM产量提高50%。该动态属于「芯片与算力」方向，加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。",
+      "keyPointsZh": [
+        "核心动态：SK海力士利用八层芯片将HBM产量提高50%。",
+        "影响判断：加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Epoch AI Estimates NVIDIA's AI Chips Use 6–9% of Global EUV Capacity, With HBM Behind About 60% of the Growth",
@@ -231,8 +232,16 @@
       "category": "compute",
       "categoryLabel": "芯片与算力",
       "relevance": 20,
-      "score": 55.7,
-      "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
+      "score": 55.5,
+      "id": "45f6f999d72d",
+      "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。",
+      "titleZh": "Epoch AI 估计 NVIDIA 的 AI 芯片使用了全球 EUV 产能的 6-9%，其中 HBM 贡献了约 60% 的增长",
+      "summaryZh": "据XenoSpectrum报道，Epoch AI 估计 NVIDIA 的 AI 芯片使用了全球 EUV 产能的 6-9%，其中 HBM 贡献了约 60% 的增长。该动态属于「芯片与算力」方向，加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。",
+      "keyPointsZh": [
+        "核心动态：Epoch AI 估计 NVIDIA 的 AI 芯片使用了全球 EUV 产能的 6-9%，其中 HBM 贡献了约 60% 的增长。",
+        "影响判断：加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Africa’s Leverage in the Race to Build Its AI Infrastructure",
@@ -246,8 +255,16 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 16.5,
-      "score": 55.3,
-      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      "score": 55.2,
+      "id": "37100d7c4e88",
+      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "titleZh": "非洲在人工智能基础设施建设竞赛中的优势",
+      "summaryZh": "据ORF Middle East报道，非洲在人工智能基础设施建设竞赛中的优势。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "keyPointsZh": [
+        "核心动态：非洲在人工智能基础设施建设竞赛中的优势。",
+        "影响判断：电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "vLLM 0.36 adds another way to compare GPU fleets for managed inference",
@@ -261,8 +278,16 @@
       "category": "inference",
       "categoryLabel": "推理与服务",
       "relevance": 28.6,
-      "score": 53.5,
-      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
+      "score": 53.3,
+      "id": "c2680bba0625",
+      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "titleZh": "vLLM 0.36 添加了另一种比较 GPU 集群以进行托管推理的方法",
+      "summaryZh": "据Daily Host News报道，vLLM 0.36 添加了另一种比较 GPU 集群以进行托管推理的方法。该动态属于「推理与服务」方向，模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "keyPointsZh": [
+        "核心动态：vLLM 0.36 添加了另一种比较 GPU 集群以进行托管推理的方法。",
+        "影响判断：模型服务效率、延迟与单位推理成本正在被重新定义。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Show HN: Stoker – open-source LLM inference engine optimized for AMD RDNA3 GPUs",
@@ -276,8 +301,16 @@
       "category": "inference",
       "categoryLabel": "推理与服务",
       "relevance": 23.1,
-      "score": 52.8,
-      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
+      "score": 52.6,
+      "id": "ea0c2d476e72",
+      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "titleZh": "Show HN：Stoker – 针对 AMD RDNA3 GPU 优化的开源 LLM 推理引擎",
+      "summaryZh": "据Hacker News · Serving报道，Show HN：Stoker – 针对 AMD RDNA3 GPU 优化的开源 LLM 推理引擎。该动态属于「推理与服务」方向，模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "keyPointsZh": [
+        "核心动态：Show HN：Stoker – 针对 AMD RDNA3 GPU 优化的开源 LLM 推理引擎。",
+        "影响判断：模型服务效率、延迟与单位推理成本正在被重新定义。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Omdia sees Nvidia's HBM demand share falling from 71% to 43% in 2027",
@@ -291,8 +324,16 @@
       "category": "compute",
       "categoryLabel": "芯片与算力",
       "relevance": 20,
-      "score": 52.2,
-      "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
+      "score": 52,
+      "id": "d9ab8b36d990",
+      "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。",
+      "titleZh": "Omdia 预计 2027 年 Nvidia 的 HBM 需求份额将从 71% 下降至 43%",
+      "summaryZh": "据MLQ.ai报道，Omdia 预计 2027 年 Nvidia 的 HBM 需求份额将从 71% 下降至 43%。该动态属于「芯片与算力」方向，加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。",
+      "keyPointsZh": [
+        "核心动态：Omdia 预计 2027 年 Nvidia 的 HBM 需求份额将从 71% 下降至 43%。",
+        "影响判断：加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "L&T spins out NVIDIA-backed LTN Compute in $156M AI infrastructure play",
@@ -306,8 +347,16 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 13.2,
-      "score": 51.9,
-      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      "score": 51.8,
+      "id": "09c51bb46450",
+      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "titleZh": "L&T 在 1.56 亿美元的人工智能基础设施领域推出了 NVIDIA 支持的 LTN Compute",
+      "summaryZh": "据Dealroom报道，L&T 在 1.56 亿美元的人工智能基础设施领域推出了 NVIDIA 支持的 LTN Compute。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "keyPointsZh": [
+        "核心动态：L&T 在 1.56 亿美元的人工智能基础设施领域推出了 NVIDIA 支持的 LTN Compute。",
+        "影响判断：电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "China plans to expand AI infrastructure in 2027",
@@ -321,8 +370,16 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 13.2,
-      "score": 48.8,
-      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      "score": 48.6,
+      "id": "a92f2066fdba",
+      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "titleZh": "中国计划在2027年扩大人工智能基础设施",
+      "summaryZh": "据Tech Wire Asia报道，中国计划在2027年扩大人工智能基础设施。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "keyPointsZh": [
+        "核心动态：中国计划在2027年扩大人工智能基础设施。",
+        "影响判断：电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "China’s AI data center boom is drawing in non-tech companies — and debt",
@@ -336,8 +393,16 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 6.6,
-      "score": 48.3,
-      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      "score": 48.2,
+      "id": "74a07d3e7126",
+      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "titleZh": "中国人工智能数据中心的繁荣正在吸引非科技公司和债务",
+      "summaryZh": "据Rest of World报道，中国人工智能数据中心的繁荣正在吸引非科技公司和债务。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "keyPointsZh": [
+        "核心动态：中国人工智能数据中心的繁荣正在吸引非科技公司和债务。",
+        "影响判断：电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "As Goes The HBM Market, So Goes The AI Market",
@@ -352,22 +417,15 @@
       "categoryLabel": "芯片与算力",
       "relevance": 20,
       "score": 48,
-      "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
-    },
-    {
-      "title": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
-      "url": "https://github.com/theogravity/white-whale",
-      "publishedAt": "2026-12-21T21:33:10.000Z",
-      "summary": "I have been working on a custom inference engine for the past month called White Whale.<p>It targets the same Diffbot EXL3 3bpw checkpoint of DeepSeek V4.1 Flash as my tuned vLLM stack (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;deepseek-flash-v4.1-dual-rtx-6000\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;deepseek-flash-v4.1-dual-rtx-...</a>), with the goal of outperforming it, and it is now ready for production use.<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;white-whale\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;white-whale</a><p>It is built from scratch in Rust and the latest CUDA, and it has a custom dashboard that reports an absurd amount of metrics so you can see exactly how it performs.<p>I wanted to answer one question: can someone with very limited knowledge of inference engines build one from scratch with frontier LLMs and outperform vLLM? With the help of Fable, Opus and Astra, I was able to.<p>Who knows if this will be possible again as there&#x27;s news that Anthropic is restricting use of their models for LLM-related work.<p>I also built some demos with it; see the showcase: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;white-whale&#x2F;tree&#x2F;main#showcase\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;white-whale&#x2F;tree&#x2F;main#showcas...</a><p>What it targets:<p>- 2x RTX PRO 6000 Blackwell<p>- 256 GB RAM; 192 GB and 128 GB configurations are supported (slower cold prompts)<p>- Anthropic, OpenAI and DeepSeek-compatible endpoints (I use it through LiteLLM with the Anthropic endpoint)<p>Results against the vLLM stack (same GPUs, same checkpoint, same prompts):<p>- Up to 2.2x faster decode (603 vs 276 tok&#x2F;s, one session at 32k context)<p>- 902 tok&#x2F;s with six sessions at once, and faster in all 30 decode tests (+25% to +118%)<p>- 400k-token context, six sessions: 687 vs 507 tok&#x2F;s (+36%)<p>- Cold prefill 3-9% faster (up to 16.1k tok&#x2F;s)<p>- Six cold 400k-token prompts all answered 20% sooner (156 s vs 195 s)<p>- Cached prompts return about 3x sooner (0.12 s vs 0.40 s on a 505k-token re-send)<p>- Agent tool turns reach the first token 19-22% sooner<p>- Same quality: GSM8K 99.0 vs 98.5%, HumanEval 98.2 vs 97.6%",
-      "image": "",
-      "source": "Hacker News · Serving",
-      "sourceId": "hn-serving",
-      "sourceShort": "HN",
-      "category": "inference",
-      "categoryLabel": "推理与服务",
-      "relevance": 42.4,
-      "score": 47.2,
-      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
+      "id": "d1987c25f31c",
+      "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。",
+      "titleZh": "HBM 市场如何发展，AI 市场如何发展",
+      "summaryZh": "据The Next Platform报道，HBM 市场如何发展，AI 市场如何发展。该动态属于「芯片与算力」方向，加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。",
+      "keyPointsZh": [
+        "核心动态：HBM 市场如何发展，AI 市场如何发展。",
+        "影响判断：加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "HBM market: prices will increase by 50–90% by 2027, Nvidia's share will fall",
@@ -381,8 +439,16 @@
       "category": "compute",
       "categoryLabel": "芯片与算力",
       "relevance": 20,
-      "score": 47,
-      "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
+      "score": 46.8,
+      "id": "50affb7ea4f1",
+      "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。",
+      "titleZh": "HBM市场：到2027年价格将上涨50-90%，Nvidia份额将下降",
+      "summaryZh": "据HiTech.Expert报道，HBM市场：到2027年价格将上涨50-90%，Nvidia份额将下降。该动态属于「芯片与算力」方向，加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。",
+      "keyPointsZh": [
+        "核心动态：HBM市场：到2027年价格将上涨50-90%，Nvidia份额将下降。",
+        "影响判断：加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Samsung eyes HBM crown as Nvidia's dominance wanes",
@@ -396,8 +462,16 @@
       "category": "compute",
       "categoryLabel": "芯片与算力",
       "relevance": 20,
-      "score": 45.2,
-      "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
+      "score": 45.1,
+      "id": "45eec3bdf913",
+      "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。",
+      "titleZh": "随着英伟达主导地位的衰落，三星瞄准 HBM 桂冠",
+      "summaryZh": "据Korea JoongAng Daily报道，随着英伟达主导地位的衰落，三星瞄准 HBM 桂冠。该动态属于「芯片与算力」方向，加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。",
+      "keyPointsZh": [
+        "核心动态：随着英伟达主导地位的衰落，三星瞄准 HBM 桂冠。",
+        "影响判断：加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Fall River councilors want pause on AI data center permits as Swansea weighs AI facility proposal",
@@ -411,8 +485,16 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 6.6,
-      "score": 43.3,
-      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      "score": 43.2,
+      "id": "241d563e34e6",
+      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "titleZh": "斯旺西正在考虑人工智能设施提案，福尔河市议员希望暂停人工智能数据中心许可",
+      "summaryZh": "据Fall River Reporter报道，斯旺西正在考虑人工智能设施提案，福尔河市议员希望暂停人工智能数据中心许可。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "keyPointsZh": [
+        "核心动态：斯旺西正在考虑人工智能设施提案，福尔河市议员希望暂停人工智能数据中心许可。",
+        "影响判断：电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Nvidia Vera Rubin Ships With 10x Lower AI Inference Cost Claim as Cloud Providers Build Custom Chips",
@@ -426,8 +508,16 @@
       "category": "compute",
       "categoryLabel": "芯片与算力",
       "relevance": 16.5,
-      "score": 43.3,
-      "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
+      "score": 43.1,
+      "id": "518aed3c3457",
+      "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。",
+      "titleZh": "随着云提供商构建定制芯片，Nvidia Vera Rubin 宣称 AI 推理成本降低了 10 倍",
+      "summaryZh": "据Windows Forum报道，随着云提供商构建定制芯片，Nvidia Vera Rubin 宣称 AI 推理成本降低了 10 倍。该动态属于「芯片与算力」方向，加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。",
+      "keyPointsZh": [
+        "核心动态：随着云提供商构建定制芯片，Nvidia Vera Rubin 宣称 AI 推理成本降低了 10 倍。",
+        "影响判断：加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Hackers Are Turning AI Infrastructure Into a Target",
@@ -441,8 +531,16 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 13.2,
-      "score": 42.2,
-      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      "score": 42,
+      "id": "5ac620036bd8",
+      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "titleZh": "黑客正在将人工智能基础设施变成目标",
+      "summaryZh": "据Israel Defense报道，黑客正在将人工智能基础设施变成目标。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "keyPointsZh": [
+        "核心动态：黑客正在将人工智能基础设施变成目标。",
+        "影响判断：电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Intel GPU D270 enables Qwen4 at nearly 1,000 output tokens per second",
@@ -456,8 +554,16 @@
       "category": "compute",
       "categoryLabel": "芯片与算力",
       "relevance": 15.4,
-      "score": 41.9,
-      "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
+      "score": 41.8,
+      "id": "37f82f959ce8",
+      "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。",
+      "titleZh": "Intel GPU D270 支持 Qwen4 每秒输出近 1,000 个令牌",
+      "summaryZh": "据news.lavx.hu报道，Intel GPU D270 支持 Qwen4 每秒输出近 1,000 个令牌。该动态属于「芯片与算力」方向，加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。",
+      "keyPointsZh": [
+        "核心动态：Intel GPU D270 支持 Qwen4 每秒输出近 1,000 个令牌。",
+        "影响判断：加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "South Korea's Jangseong AI Data Center to Add ₩519.1 Billion Expansion; Selected as 13th Regional Fund Project",
@@ -471,8 +577,16 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 6.6,
-      "score": 41.2,
-      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      "score": 41,
+      "id": "0b1f561ec14c",
+      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "titleZh": "韩国长城人工智能数据中心将新增 5191 亿韩元扩建；入选第十三届地区基金项目",
+      "summaryZh": "据BigGo Finance报道，韩国长城人工智能数据中心将新增 5191 亿韩元扩建；入选第十三届地区基金项目。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "keyPointsZh": [
+        "核心动态：韩国长城人工智能数据中心将新增 5191 亿韩元扩建；入选第十三届地区基金项目。",
+        "影响判断：电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Samsung Buys, LG Builds: Two Routes Into AI Data Center Cooling",
@@ -486,23 +600,16 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 6.6,
-      "score": 41,
-      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
-    },
-    {
-      "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
-      "url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
-      "publishedAt": "2026-12-19T05:22:59.000Z",
-      "summary": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia&#x27;s Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime. Made one for the Intel Arc Pro B70 too, btw.<p>So you can, let&#x27;s say, boot in Proxmox as a guest via PVH ELF in ~50 ms, or just bare metal. We serve it via our Rust host proxy over &#x2F;dev&#x2F;shm&#x2F; (fronted by Switchyard), which saves good latency.<p>Currently built it for 4 full models end-to-end, including PagedKV COW prefix caching, continuous batching, streaming tool calls, looping, and vision. We also made other unikernel tools on chaOS like a Valkey clone, a blobstore for our infra, and an Anubis clone.<p>Huge thanks to the nvdriver folks, wouldn&#x27;t have been possible without their work, and to the open-source inference and research community and everyone publishing endless open papers, software, and kernel breakdowns.<p>Happy to answer questions, but since most of it is LLM-built, I don&#x27;t understand most of the arcane code myself.<p>Everything is MIT-licensed:<p>- Primary repo (Blackwell): <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-blackwell\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-blackwell</a><p>- Intel Arc Pro B70 repo: <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-battlemage\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-battlemage</a><p>- Base repo for chaOS: <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS</a><p>- GitHub mirrors: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;sub-net&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;sub-net&#x2F;</a><p>- Benchmarks &amp; writeups: <a href=\"https:&#x2F;&#x2F;www.localmaxxing.com&#x2F;en&#x2F;user&#x2F;Sub\" rel=\"nofollow\">https:&#x2F;&#x2F;www.localmaxxing.com&#x2F;en&#x2F;user&#x2F;Sub</a><p>- Built in-house by Sub-Net e.U.: <a href=\"https:&#x2F;&#x2F;sub-net.at\" rel=\"nofollow\">https:&#x2F;&#x2F;sub-net.at</a><p>--<p>Here are the stats the LLM wanted me to post:<p><i>Low-level sm_120a lessons from writing kernels from scratch:</i><p>- Static SASS PDL auditor enforces zero pre-wait LDG.CONSTANT loads before ACQBULK and zero stack spills across every kernel.<p>- On RTX 5090 GDDR7, L2::256B evict_first must match 256 B&#x2F;row (BK=512) 1:1; non-coalesced 16B-64B loads caused 4x-16x overfetch.<p>- For Muse-Glimmer&#x27;s 202,048-token vocab, we boot-pack a 400.8 MiB 2-bit LM-head proxy on-GPU in 2.2 ms, scan all 16 tokens in 423 us via INT8 Tensor Cores (mma.sync.aligned.m16n8k32), and rescore top-128 in exact NVFP4 (-3.5 ms&#x2F;step across target + DFlash-2, zero accuracy drop).<p><i>Blackwell GB202 (chaOS-sn-mc-blackwell, all at 450W cap):</i><p>1. RTX PRO 6000 (96 GB) - Mistral 5 NemoChonk-Nano-95B-A7B (MXFP4&#x2F;MXFP8 + MTP-3..7 + Pixtral-1540 ViT): 395.7 tok&#x2F;s verified solo (257 raw), 16.6K tok&#x2F;s prefill, 1,574 tok&#x2F;s GPU at B=8 (1,060 HTTP), 24.7 ms Ring-0 ViT, 93.3% &#x2F; 98.2% HumanEval-164, 256K ctx + 16 GiB host DDR5 prefix cache.<p>2. RTX PRO 6000 (96 GB) - Qwen3.8-Flash-Next NVFP4 (48L &#x2F; 512E &#x2F; K=10 + Looped T=2 + DFlash-2 + r=16 LoRA + Ring-0 ViT): 386.5 tok&#x2F;s solo (T=1), 9.7K tok&#x2F;s prefill, 17.3 ms Ring-0 ViT, 524K ctx (~2.38M token PagedKV pool), 77.1K 5-needle recall (0.31 s warm).<p>3. RTX 5090 (32 GB) - Meta Muse-Glimmer-1.5-30B-NVFP4 (30B dense + DFlash-2 block_size=16): 16.1-16.5 ms&#x2F;step (1,466 GB&#x2F;s GDDR7 on w_gu), 354.6 tok&#x2F;s verified cold (61.9 ms TTFT, 5.3K prefill), 155&#x2F;164 (94.5%) HumanEval-164 in 59.1 s (685.8 tok&#x2F;s GPU &#x2F; 526.5 E2E), 570 tok&#x2F;s tool calls, 314 tok&#x2F;s at B=4, 128K ctx in 31.0 GiB.<p>4. RTX 5090 (32 GB) - Qwen4-35B-A3B NVFP4 (Looped T=3 + DFlash-2 + Qwen4-VL Ring-0 ViT): 462.6 tok&#x2F;s verified solo, 13.8K tok&#x2F;s prefill, 18.8 ms Ring-0 ViT.<p><i>Intel Arc Pro B70 32 GB (chaOS-sn-mc-battlemage, Xe2-HPG &#x2F; BMG-G31):</i><p>5. Same chaOS Ring-0 OS bare-metal on Arc Pro B70: 119.4 TFLOPS FP16 XMX GEMM (131.6 active), 202.8 TOPS INT8 W8A8; runs Qwen3-4B (57-59 ms) + FLUX.2-klein-4B (MMDiT + LoRA) + 4-ch AlphaVAE in Ring-0 for 512x512 RGBA (18.8 s 20-step CFG=4 + 6-step RGBA, 1.37 s ConceptAttention masks).",
-      "image": "",
-      "source": "Hacker News · Serving",
-      "sourceId": "hn-serving",
-      "sourceShort": "HN",
-      "category": "inference",
-      "categoryLabel": "推理与服务",
-      "relevance": 36.5,
-      "score": 40.5,
-      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
+      "score": 40.8,
+      "id": "48f85f0fcecf",
+      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "titleZh": "三星收购、LG 打造：人工智能数据中心冷却的两种途径",
+      "summaryZh": "据한국금융신문报道，三星收购、LG 打造：人工智能数据中心冷却的两种途径。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "keyPointsZh": [
+        "核心动态：三星收购、LG 打造：人工智能数据中心冷却的两种途径。",
+        "影响判断：电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
@@ -517,22 +624,15 @@
       "categoryLabel": "推理与服务",
       "relevance": 16.1,
       "score": 40.1,
-      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
-    },
-    {
-      "title": "BitMEX Co-Founder Hayes Unveils Design Details for FLOP, an AI Inference-Specialized Blockchain",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45RTFkYktFLUNzelN6ZnFJQVlmOUtjbWdCbDllYXJocWhOVTQtRDV5dkthV2xpamg2am9uQ2lHRGd0S01QNFhaYW15aHd4aF9BQUd2UF9aX01kZUFUb1Y0RzVaSS1RZ3RhVG50LW00SUxEOEhDSGc?oc=5",
-      "publishedAt": "2026-12-27T16:54:00.000Z",
-      "summary": "",
-      "image": "",
-      "source": "BigGo Finance",
-      "sourceId": "google-news-infra",
-      "sourceShort": "BIGGO",
-      "category": "inference",
-      "categoryLabel": "推理与服务",
-      "relevance": 8.8,
-      "score": 39.3,
-      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
+      "id": "004b0485ead9",
+      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "titleZh": "超越预填充解码：通过 TEPD 分解扩展开放权重多模式 LLM",
+      "summaryZh": "标准的预填充解码分解不足以为大规模的多模式大语言模型提供服务。以下是我们如何分解分词器和视觉编码器，以实现更高效的路由和更大的吞吐量。",
+      "keyPointsZh": [
+        "核心动态：超越预填充解码：通过 TEPD 分解扩展开放权重多模式 LLM。",
+        "影响判断：模型服务效率、延迟与单位推理成本正在被重新定义。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Hitachi Vantara gets closer to Hammerspace to sell more capable AI infrastructure",
@@ -547,22 +647,15 @@
       "categoryLabel": "云与平台",
       "relevance": 13.2,
       "score": 38.2,
-      "lens": "平台层正在把稀缺算力变成更可调度、更可观测的生产资源。"
-    },
-    {
-      "title": "The Daily Reconcile · Saturday, December 26: vLLM 0.36.0 refuses to start when expert balancing meets LoRA",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMTlUQlVfajBLU29LWlY0cnlsSENaUUI1RkExOEJhTGQ2VjdlU210X3dTTGdBczBWOFNKenF5eU9zT0ZpOGtGVDVlajJSRm5zOGlDY240VURHRXBmdS0wbVVLUVh3Ni0zQVZQYnhNVmw5a2F4WjlLLUd2THdkVmlaU0Y1LXBjaVhPb2ZUdzMwQXVPQ2V3VUdySlpLelE2MHZrSGc?oc=5",
-      "publishedAt": "2026-12-27T03:50:03.000Z",
-      "summary": "",
-      "image": "",
-      "source": "Buttondown",
-      "sourceId": "google-news-infra",
-      "sourceShort": "BUTTO",
-      "category": "inference",
-      "categoryLabel": "推理与服务",
-      "relevance": 12.1,
-      "score": 36.8,
-      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
+      "id": "189e046fface",
+      "lens": "平台层正在把稀缺算力变成更可调度、更可观测的生产资源。",
+      "titleZh": "Hitachi Vantara 与 Hammerspace 更接近，出售功能更强大的人工智能基础设施",
+      "summaryZh": "据Blocks & Files报道，Hitachi Vantara 与 Hammerspace 更接近，出售功能更强大的人工智能基础设施。该动态属于「云与平台」方向，平台层正在把稀缺算力变成更可调度、更可观测的生产资源。",
+      "keyPointsZh": [
+        "核心动态：Hitachi Vantara 与 Hammerspace 更接近，出售功能更强大的人工智能基础设施。",
+        "影响判断：平台层正在把稀缺算力变成更可调度、更可观测的生产资源。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "NetApp Builds Out Lustre Storage As AI, HPC Workload Demands Grow",
@@ -577,7 +670,38 @@
       "categoryLabel": "云与平台",
       "relevance": 8.8,
       "score": 36.8,
-      "lens": "平台层正在把稀缺算力变成更可调度、更可观测的生产资源。"
+      "id": "a17ebb833eb5",
+      "lens": "平台层正在把稀缺算力变成更可调度、更可观测的生产资源。",
+      "titleZh": "随着 AI、HPC 工作负载需求的增长，NetApp 构建了 Lustre 存储",
+      "summaryZh": "据The Next Platform报道，随着 AI、HPC 工作负载需求的增长，NetApp 构建了 Lustre 存储。该动态属于「云与平台」方向，平台层正在把稀缺算力变成更可调度、更可观测的生产资源。",
+      "keyPointsZh": [
+        "核心动态：随着 AI、HPC 工作负载需求的增长，NetApp 构建了 Lustre 存储。",
+        "影响判断：平台层正在把稀缺算力变成更可调度、更可观测的生产资源。"
+      ],
+      "translationVersion": 2
+    },
+    {
+      "title": "The Daily Reconcile · Saturday, December 26: vLLM 0.36.0 refuses to start when expert balancing meets LoRA",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMTlUQlVfajBLU29LWlY0cnlsSENaUUI1RkExOEJhTGQ2VjdlU210X3dTTGdBczBWOFNKenF5eU9zT0ZpOGtGVDVlajJSRm5zOGlDY240VURHRXBmdS0wbVVLUVh3Ni0zQVZQYnhNVmw5a2F4WjlLLUd2THdkVmlaU0Y1LXBjaVhPb2ZUdzMwQXVPQ2V3VUdySlpLelE2MHZrSGc?oc=5",
+      "publishedAt": "2026-12-27T03:50:03.000Z",
+      "summary": "",
+      "image": "",
+      "source": "Buttondown",
+      "sourceId": "google-news-infra",
+      "sourceShort": "BUTTO",
+      "category": "inference",
+      "categoryLabel": "推理与服务",
+      "relevance": 12.1,
+      "score": 36.6,
+      "id": "cf5f627098b7",
+      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "titleZh": "每日协调 · 12 月 26 日星期六：当专家平衡遇到 LoRA 时，vLLM 0.36.0 拒绝启动",
+      "summaryZh": "据Buttondown报道，每日协调 · 12 月 26 日星期六：当专家平衡遇到 LoRA 时，vLLM 0.36.0 拒绝启动。该动态属于「推理与服务」方向，模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "keyPointsZh": [
+        "核心动态：每日协调 · 12 月 26 日星期六：当专家平衡遇到 LoRA 时，vLLM 0.36.0 拒绝启动。",
+        "影响判断：模型服务效率、延迟与单位推理成本正在被重新定义。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "India Backs Satellite Designed to Work as AI Data Center in Orbit",
@@ -591,8 +715,39 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 6.6,
-      "score": 35,
-      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      "score": 34.8,
+      "id": "f5d027a73e84",
+      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "titleZh": "印度支持旨在作为在轨人工智能数据中心的卫星",
+      "summaryZh": "据NextGen Defense报道，印度支持旨在作为在轨人工智能数据中心的卫星。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "keyPointsZh": [
+        "核心动态：印度支持旨在作为在轨人工智能数据中心的卫星。",
+        "影响判断：电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      ],
+      "translationVersion": 2
+    },
+    {
+      "title": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
+      "url": "https://github.com/theogravity/white-whale",
+      "publishedAt": "2026-12-21T21:33:10.000Z",
+      "summary": "I have been working on a custom inference engine for the past month called White Whale. It targets the same Diffbot EXL3 3bpw checkpoint of DeepSeek V4.1 Flash as my tuned vLLM stack ( https://github.com/theogravity/deepseek-flash-v4.1-dual-rtx-... ), with the goal of outperforming it, and it is now ready for production use. https://github.com/theogravity/white-whale It is built from scratch in Rust and the latest CUDA, and it has a custom dashboard that reports an absurd amount of metrics so you can see exactly…",
+      "image": "",
+      "source": "Hacker News · Serving",
+      "sourceId": "hn-serving",
+      "sourceShort": "HN",
+      "category": "inference",
+      "categoryLabel": "推理与服务",
+      "relevance": 29.9,
+      "score": 34.7,
+      "id": "54db04f4fac4",
+      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "titleZh": "Show HN：我为 DeepSeek Flash 4.1 构建了一个自定义推理引擎以击败 vLLM",
+      "summaryZh": "过去一个月我一直在开发一个名为 White Whale 的自定义推理引擎。它的目标是 DeepSeek V4.1 Flash 的 Diffbot EXL3 3bpw 检查点与我调整的 vLLM 堆栈 (https://github.com/theogravity/deepseek-flash-v4.1-dual-rtx-...) 相同，目标是超越它，现在已准备好用于生产使用。 https://github.com/theogravity/white-whale 它是用 Rust 和最新的 CUDA 从头开始构建的，它有一个自定义仪表板…",
+      "keyPointsZh": [
+        "核心动态：Show HN：我为 DeepSeek Flash 4.1 构建了一个自定义推理引擎以击败 vLLM。",
+        "影响判断：模型服务效率、延迟与单位推理成本正在被重新定义。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Memory-Centric Design Helps AI Datacenters Work Smarter, Not Harder",
@@ -607,7 +762,15 @@
       "categoryLabel": "数据中心",
       "relevance": 6.6,
       "score": 34.6,
-      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      "id": "b479d076bda1",
+      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "titleZh": "以内存为中心的设计帮助人工智能数据中心更智能地工作，而不是更困难",
+      "summaryZh": "据The Next Platform报道，以内存为中心的设计帮助人工智能数据中心更智能地工作，而不是更困难。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "keyPointsZh": [
+        "核心动态：以内存为中心的设计帮助人工智能数据中心更智能地工作，而不是更困难。",
+        "影响判断：电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "AWS top dog in North American public cloud object storage",
@@ -622,7 +785,15 @@
       "categoryLabel": "云与平台",
       "relevance": 8.8,
       "score": 33.8,
-      "lens": "平台层正在把稀缺算力变成更可调度、更可观测的生产资源。"
+      "id": "d48f35a1abae",
+      "lens": "平台层正在把稀缺算力变成更可调度、更可观测的生产资源。",
+      "titleZh": "AWS在北美公有云对象存储领域处于领先地位",
+      "summaryZh": "据Blocks & Files报道，AWS在北美公有云对象存储领域处于领先地位。该动态属于「云与平台」方向，平台层正在把稀缺算力变成更可调度、更可观测的生产资源。",
+      "keyPointsZh": [
+        "核心动态：AWS在北美公有云对象存储领域处于领先地位。",
+        "影响判断：平台层正在把稀缺算力变成更可调度、更可观测的生产资源。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "How did public storage businesses do this quarter?",
@@ -637,7 +808,15 @@
       "categoryLabel": "云与平台",
       "relevance": 8.8,
       "score": 33.8,
-      "lens": "平台层正在把稀缺算力变成更可调度、更可观测的生产资源。"
+      "id": "339e34c1186d",
+      "lens": "平台层正在把稀缺算力变成更可调度、更可观测的生产资源。",
+      "titleZh": "公共存储业务本季度表现如何？",
+      "summaryZh": "据Blocks & Files报道，公共存储业务本季度表现如何。该动态属于「云与平台」方向，平台层正在把稀缺算力变成更可调度、更可观测的生产资源。",
+      "keyPointsZh": [
+        "核心动态：公共存储业务本季度表现如何。",
+        "影响判断：平台层正在把稀缺算力变成更可调度、更可观测的生产资源。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Kioxia's orbital SSD: Storage physician, cure thyself",
@@ -652,7 +831,15 @@
       "categoryLabel": "云与平台",
       "relevance": 8.8,
       "score": 33.8,
-      "lens": "平台层正在把稀缺算力变成更可调度、更可观测的生产资源。"
+      "id": "37d08220cfab",
+      "lens": "平台层正在把稀缺算力变成更可调度、更可观测的生产资源。",
+      "titleZh": "Kioxia 轨道式 SSD：存储医生，治愈你自己",
+      "summaryZh": "据Blocks & Files报道，Kioxia 轨道式 SSD：存储医生，治愈你自己。该动态属于「云与平台」方向，平台层正在把稀缺算力变成更可调度、更可观测的生产资源。",
+      "keyPointsZh": [
+        "核心动态：Kioxia 轨道式 SSD：存储医生，治愈你自己。",
+        "影响判断：平台层正在把稀缺算力变成更可调度、更可观测的生产资源。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Storage news ticker - 18 December",
@@ -667,7 +854,15 @@
       "categoryLabel": "云与平台",
       "relevance": 8.8,
       "score": 33.8,
-      "lens": "平台层正在把稀缺算力变成更可调度、更可观测的生产资源。"
+      "id": "8a5c4c1eee72",
+      "lens": "平台层正在把稀缺算力变成更可调度、更可观测的生产资源。",
+      "titleZh": "存储新闻行情 - 12 月 18 日",
+      "summaryZh": "据Blocks & Files报道，存储新闻行情 - 12 月 18 日。该动态属于「云与平台」方向，平台层正在把稀缺算力变成更可调度、更可观测的生产资源。",
+      "keyPointsZh": [
+        "核心动态：存储新闻行情 - 12 月 18 日。",
+        "影响判断：平台层正在把稀缺算力变成更可调度、更可观测的生产资源。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "KV Cacher Tensormesh raises cash",
@@ -682,7 +877,15 @@
       "categoryLabel": "推理与服务",
       "relevance": 8.8,
       "score": 33.8,
-      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
+      "id": "67db42cd52a4",
+      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "titleZh": "KV Hide Tensormesh 筹集现金",
+      "summaryZh": "据Blocks & Files报道，KV Hide Tensormesh 筹集现金。该动态属于「推理与服务」方向，模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "keyPointsZh": [
+        "核心动态：KV Hide Tensormesh 筹集现金。",
+        "影响判断：模型服务效率、延迟与单位推理成本正在被重新定义。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Morocco engages Orange Maroc on AI infrastructure, cloud computing and sovereign data hosting",
@@ -696,8 +899,16 @@
       "category": "platform",
       "categoryLabel": "云与平台",
       "relevance": 13.2,
-      "score": 33.7,
-      "lens": "平台层正在把稀缺算力变成更可调度、更可观测的生产资源。"
+      "score": 33.5,
+      "id": "a7b6331a4b73",
+      "lens": "平台层正在把稀缺算力变成更可调度、更可观测的生产资源。",
+      "titleZh": "摩洛哥与 Orange Maroc 合作开发人工智能基础设施、云计算和主权数据托管",
+      "summaryZh": "据Tech Review Africa报道，摩洛哥与 Orange Maroc 合作开发人工智能基础设施、云计算和主权数据托管。该动态属于「云与平台」方向，平台层正在把稀缺算力变成更可调度、更可观测的生产资源。",
+      "keyPointsZh": [
+        "核心动态：摩洛哥与 Orange Maroc 合作开发人工智能基础设施、云计算和主权数据托管。",
+        "影响判断：平台层正在把稀缺算力变成更可调度、更可观测的生产资源。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Shanghai's StartLux bars Anthropic from its AI inference code",
@@ -711,8 +922,16 @@
       "category": "inference",
       "categoryLabel": "推理与服务",
       "relevance": 8.8,
-      "score": 31.2,
-      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
+      "score": 31.1,
+      "id": "3724de2ee21f",
+      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "titleZh": "上海 StartLux 禁止 Anthropic 参与其人工智能推理代码",
+      "summaryZh": "据MLQ.ai报道，上海 StartLux 禁止 Anthropic 参与其人工智能推理代码。该动态属于「推理与服务」方向，模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "keyPointsZh": [
+        "核心动态：上海 StartLux 禁止 Anthropic 参与其人工智能推理代码。",
+        "影响判断：模型服务效率、延迟与单位推理成本正在被重新定义。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Lame-Duck Officials Rush AI Data Center Deals in Four States",
@@ -726,8 +945,16 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 6.6,
-      "score": 31.1,
-      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      "score": 30.9,
+      "id": "b75b6679c0c1",
+      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "titleZh": "跛脚鸭官员催促四个州的人工智能数据中心交易",
+      "summaryZh": "据AI Weekly报道，跛脚鸭官员催促四个州的人工智能数据中心交易。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "keyPointsZh": [
+        "核心动态：跛脚鸭官员催促四个州的人工智能数据中心交易。",
+        "影响判断：电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
@@ -742,13 +969,44 @@
       "categoryLabel": "芯片与算力",
       "relevance": 7.7,
       "score": 30.7,
-      "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
+      "id": "eb17e396c005",
+      "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。",
+      "titleZh": "🔬 用于生物学的 GPU — Adrian Veres 和 Sam Sinai，Dyno Therapeutics",
+      "summaryZh": "人工智能模型可以为生物学家做的最有价值的事情是什么？萨姆·西奈（Sam Sinai）有一个很好的答案。给他们留个实验吧。 Sam 和 Adrian Veres 早在成为联合创始人之前就已经是室友了。在 Dyno Therapeutics，他们花了数年时间进行欺骗……",
+      "keyPointsZh": [
+        "核心动态：🔬 用于生物学的 GPU — Adrian Veres 和 Sam Sinai，Dyno Therapeutics。",
+        "影响判断：加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
+      ],
+      "translationVersion": 2
+    },
+    {
+      "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
+      "url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
+      "publishedAt": "2026-12-19T05:22:59.000Z",
+      "summary": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia's Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime. Made one for the Intel Arc Pro B70 too, btw. So you can, let's say, boot in Proxmox as a guest via PVH ELF in ~50 ms, or just bare metal. We serve it via our Rust host proxy over /dev/shm/ (fronted by Switchyard), which saves good latency. Currently built it for 4 full models end-to-end, including PagedKV COW prefix…",
+      "image": "",
+      "source": "Hacker News · Serving",
+      "sourceId": "hn-serving",
+      "sourceShort": "HN",
+      "category": "compute",
+      "categoryLabel": "芯片与算力",
+      "relevance": 23,
+      "score": 27,
+      "id": "4750a80762e7",
+      "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。",
+      "titleZh": "Show HN：Nvidia 或 B70 上的裸机 Ring-0 Rust LLM 引擎（无 Linux，无 CUDA）",
+      "summaryZh": "我们构建了一个裸机 Rust Ring-0 unikernel (chaOS)，可通过 VFIO PCIe 直通直接与 Nvidia 的 Blackwell GB202 GPU 通信，无需 Linux 客户操作系统、Nvidia 内核模块或 CUDA 运行时。顺便说一句，也为 Intel Arc Pro B70 制作了一款。因此，您可以在大约 50 毫秒内通过 PVH ELF 以访客身份启动 Proxmox，或者只是裸机。我们通过 /dev/shm/ 上的 Rust 主机代理（由 Switchyard 负责）提供服务，这可以节省良好的延迟。目前为 4…",
+      "keyPointsZh": [
+        "核心动态：Show HN：Nvidia 或 B70 上的裸机 Ring-0 Rust LLM 引擎（无 Linux，无 CUDA）。",
+        "影响判断：加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "SoftBank pauses SB Energy IPO, casting doubt on $500B Ohio AI data center",
       "url": "https://news.ycombinator.com/item?id=51050933",
       "publishedAt": "2026-12-25T16:17:03.000Z",
-      "summary": "Three AI infrastructure stories converged this week, and together they point to how circular some of the sector&#x27;s capital backing has become.<p>SoftBank paused the IPO of SB Energy, the unit developing what was billed as the world&#x27;s largest AI data center: an 8-gigawatt, $500 billion complex in Ohio. That listing was central to financing the project. Without it, OpenAI&#x27;s 20-year, $430 billion lease on the site and Nvidia&#x27;s credit backstop of up to $105 billion are resting on financing that hasn&#x27;t fully materialized, because SB Energy itself can&#x27;t yet raise what it needs to build.<p>Separately, Tesla delivered its first Cybercab to a private buyer this week, even though the commercial rollout of the rest of the fleet still depends on regulatory approval that has not been granted.<p>And SK Hynix, sitting on a record $62 billion quarterly profit driven almost entirely by AI memory demand, approved a $10 billion fund to invest back into AI and semiconductor ventures, making a major supplier also an investor in its own demand chain.<p>Individually these look like routine infrastructure, product, and capital-allocation news. Together, they suggest a pattern worth watching: backstops, approvals, and capital increasingly trace back to the same narrow set of balance sheets and relationships, rather than independent, external verification.",
+      "summary": "Three AI infrastructure stories converged this week, and together they point to how circular some of the sector's capital backing has become. SoftBank paused the IPO of SB Energy, the unit developing what was billed as the world's largest AI data center: an 8-gigawatt, $500 billion complex in Ohio. That listing was central to financing the project. Without it, OpenAI's 20-year, $430 billion lease on the site and Nvidia's credit backstop of up to $105 billion are resting on financing that hasn't fully…",
       "image": "",
       "source": "Hacker News",
       "sourceId": "hn-ai-infra",
@@ -756,8 +1014,16 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 15.6,
-      "score": 25.8,
-      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      "score": 25.7,
+      "id": "7b379192927e",
+      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "titleZh": "软银暂停 SB Energy IPO，对 5000 亿美元的俄亥俄州人工智能数据中心产生怀疑",
+      "summaryZh": "本周，三个人工智能基础设施故事汇聚在一起，它们共同表明了该行业的一些资本支持已经变得多么循环。软银暂停了 SB Energy 的 IPO，该公司开发号称全球最大的人工智能数据中心：位于俄亥俄州的一座 8 吉瓦、价值 5000 亿美元的综合设施。此次上市对于该项目的融资至关重要。如果没有它，OpenAI 在该网站上的 20 年 4300 亿美元租约和 Nvidia 高达 1050 亿美元的信贷支持都将依赖于尚未完全...",
+      "keyPointsZh": [
+        "核心动态：软银暂停 SB Energy IPO，对 5000 亿美元的俄亥俄州人工智能数据中心产生怀疑。",
+        "影响判断：电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Old ASRock Bitcoin Mining Motherboard Gets A Second Life, Becomes A 72GB VRAM Local AI Inference Server To Process 600K Emails, All For Just $1,600",
@@ -771,8 +1037,16 @@
       "category": "inference",
       "categoryLabel": "推理与服务",
       "relevance": 8.8,
-      "score": 25.3,
-      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
+      "score": 25.1,
+      "id": "83049b5afa63",
+      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "titleZh": "旧华擎比特币挖矿主板获得第二次生命，成为 72GB VRAM 本地 AI 推理服务器，可处理 60 万封电子邮件，全部仅需 1,600 美元",
+      "summaryZh": "据Wccftech报道，旧华擎比特币挖矿主板获得第二次生命，成为 72GB VRAM 本地 AI 推理服务器，可处理 60 万封电子邮件，全部仅需 1,600 美元。该动态属于「推理与服务」方向，模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "keyPointsZh": [
+        "核心动态：旧华擎比特币挖矿主板获得第二次生命，成为 72GB VRAM 本地 AI 推理服务器，可处理 60 万封电子邮件，全部仅需 1,600 美元。",
+        "影响判断：模型服务效率、延迟与单位推理成本正在被重新定义。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
@@ -787,7 +1061,15 @@
       "categoryLabel": "推理与服务",
       "relevance": 20.9,
       "score": 24.5,
-      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
+      "id": "947d6f92b604",
+      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "titleZh": "Netflix 模型服务中的推理：从经典 ML 到 LLM",
+      "summaryZh": "据Hacker News · Serving报道，Netflix 模型服务中的推理：从经典 ML 到 LLM。该动态属于「推理与服务」方向，模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "keyPointsZh": [
+        "核心动态：Netflix 模型服务中的推理：从经典 ML 到 LLM。",
+        "影响判断：模型服务效率、延迟与单位推理成本正在被重新定义。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "HybridInference: A Hybrid LLM Inference Gateway for Local GPUs and Cloud APIs",
@@ -802,7 +1084,15 @@
       "categoryLabel": "云与平台",
       "relevance": 19.8,
       "score": 23.8,
-      "lens": "平台层正在把稀缺算力变成更可调度、更可观测的生产资源。"
+      "id": "0b6fd22ed3d5",
+      "lens": "平台层正在把稀缺算力变成更可调度、更可观测的生产资源。",
+      "titleZh": "HybridInference：适用于本地 GPU 和云 API 的混合 LLM 推理网关",
+      "summaryZh": "据Hacker News · Serving报道，HybridInference：适用于本地 GPU 和云 API 的混合 LLM 推理网关。该动态属于「云与平台」方向，平台层正在把稀缺算力变成更可调度、更可观测的生产资源。",
+      "keyPointsZh": [
+        "核心动态：HybridInference：适用于本地 GPU 和云 API 的混合 LLM 推理网关。",
+        "影响判断：平台层正在把稀缺算力变成更可调度、更可观测的生产资源。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Ericsson signs AI infrastructure deals but leaves customers and values undisclosed",
@@ -816,8 +1106,16 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 13.2,
-      "score": 23.5,
-      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      "score": 23.4,
+      "id": "f5b4c04a4a37",
+      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "titleZh": "爱立信签署人工智能基础设施协议，但未披露客户和价值",
+      "summaryZh": "据Superpower Daily报道，爱立信签署人工智能基础设施协议，但未披露客户和价值。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "keyPointsZh": [
+        "核心动态：爱立信签署人工智能基础设施协议，但未披露客户和价值。",
+        "影响判断：电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "A high-throughput and memory-efficient inference and serving engine for LLMs",
@@ -832,7 +1130,15 @@
       "categoryLabel": "推理与服务",
       "relevance": 17.6,
       "score": 21.2,
-      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
+      "id": "65e32dabe8c3",
+      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "titleZh": "适用于大语言模型的高吞吐量和内存高效推理和服务引擎",
+      "summaryZh": "据Hacker News · Serving报道，适用于大语言模型的高吞吐量和内存高效推理和服务引擎。该动态属于「推理与服务」方向，模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "keyPointsZh": [
+        "核心动态：适用于大语言模型的高吞吐量和内存高效推理和服务引擎。",
+        "影响判断：模型服务效率、延迟与单位推理成本正在被重新定义。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "vLLM’s Rust and Python frontends handle disabled thinking differently",
@@ -846,8 +1152,16 @@
       "category": "inference",
       "categoryLabel": "推理与服务",
       "relevance": 12.1,
-      "score": 21,
-      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
+      "score": 20.8,
+      "id": "f23764a1a2b8",
+      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "titleZh": "vLLM 的 Rust 和 Python 前端以不同的方式处理残疾思维",
+      "summaryZh": "据Superpower Daily报道，vLLM 的 Rust 和 Python 前端以不同的方式处理残疾思维。该动态属于「推理与服务」方向，模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "keyPointsZh": [
+        "核心动态：vLLM 的 Rust 和 Python 前端以不同的方式处理残疾思维。",
+        "影响判断：模型服务效率、延迟与单位推理成本正在被重新定义。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Dragaš: EPCG postponing decision on AI data center, but does not give up on project",
@@ -861,8 +1175,16 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 9.9,
-      "score": 19.7,
-      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      "score": 19.5,
+      "id": "926c6631ce14",
+      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "titleZh": "Dragaš：EPCG推迟关于人工智能数据中心的决定，但不会放弃项目",
+      "summaryZh": "据Balkan Green Energy News报道，Dragaš：EPCG推迟关于人工智能数据中心的决定，但不会放弃项目。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "keyPointsZh": [
+        "核心动态：Dragaš：EPCG推迟关于人工智能数据中心的决定，但不会放弃项目。",
+        "影响判断：电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "All the latest updates on AI data centers",
@@ -876,8 +1198,39 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 6.6,
-      "score": 18.1,
-      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      "score": 18,
+      "id": "af7b74235bff",
+      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "titleZh": "人工智能数据中心的所有最新更新",
+      "summaryZh": "据The Verge报道，人工智能数据中心的所有最新更新。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。",
+      "keyPointsZh": [
+        "核心动态：人工智能数据中心的所有最新更新。",
+        "影响判断：电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
+      ],
+      "translationVersion": 2
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "publishedAt": "2026-12-17T19:24:18.000Z",
+      "summary": "",
+      "image": "",
+      "source": "Hugging Face",
+      "sourceId": "hf-blog",
+      "sourceShort": "HF",
+      "category": "inference",
+      "categoryLabel": "推理与服务",
+      "relevance": 12.1,
+      "score": 17.1,
+      "id": "826ff95d406e",
+      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "titleZh": "向 Molmo 3 的 vLLM 添加分段和无文本指向",
+      "summaryZh": "据Hugging Face报道，向 Molmo 3 的 vLLM 添加分段和无文本指向。该动态属于「推理与服务」方向，模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "keyPointsZh": [
+        "核心动态：向 Molmo 3 的 vLLM 添加分段和无文本指向。",
+        "影响判断：模型服务效率、延迟与单位推理成本正在被重新定义。"
+      ],
+      "translationVersion": 2
     },
     {
       "title": "Optically Connected Multi-Stack HBM Modules for LLM Training and Inference (2025) [pdf]",
@@ -891,8 +1244,39 @@
       "category": "inference",
       "categoryLabel": "推理与服务",
       "relevance": 12.1,
-      "score": 17.1,
-      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
+      "score": 16.9,
+      "id": "38060e1e5a7d",
+      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "titleZh": "用于 LLM 训练和推理的光连接多堆栈 HBM 模块 (2025) [pdf]",
+      "summaryZh": "据Hacker News · Serving报道，用于 LLM 训练和推理的光连接多堆栈 HBM 模块 (2025) [pdf]。该动态属于「推理与服务」方向，模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "keyPointsZh": [
+        "核心动态：用于 LLM 训练和推理的光连接多堆栈 HBM 模块 (2025) [pdf]。",
+        "影响判断：模型服务效率、延迟与单位推理成本正在被重新定义。"
+      ],
+      "translationVersion": 2
+    },
+    {
+      "title": "No More Engine Support: Turning Any PyTorch Model into Fast LLM Inference",
+      "url": "https://arxiv.org/abs/2612.18018",
+      "publishedAt": "2026-12-17T23:35:02.000Z",
+      "summary": "Hacker News discussion · 3 points · 0 comments",
+      "image": "",
+      "source": "Hacker News · Serving",
+      "sourceId": "hn-serving",
+      "sourceShort": "HN",
+      "category": "inference",
+      "categoryLabel": "推理与服务",
+      "relevance": 12.1,
+      "score": 16.4,
+      "id": "d10d9a548525",
+      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "titleZh": "不再有引擎支持：将任何 PyTorch 模型转变为快速 LLM 推理",
+      "summaryZh": "据Hacker News · Serving报道，不再有引擎支持：将任何 PyTorch 模型转变为快速 LLM 推理。该动态属于「推理与服务」方向，模型服务效率、延迟与单位推理成本正在被重新定义。",
+      "keyPointsZh": [
+        "核心动态：不再有引擎支持：将任何 PyTorch 模型转变为快速 LLM 推理。",
+        "影响判断：模型服务效率、延迟与单位推理成本正在被重新定义。"
+      ],
+      "translationVersion": 2
     }
   ]
 }

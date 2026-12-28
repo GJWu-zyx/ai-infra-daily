@@ -1,4 +1,5 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { XMLParser } from "fast-xml-parser";
@@ -13,6 +14,7 @@ import {
   recencyBoost,
   relevanceScore,
   titleKey,
+  truncate,
   xmlValue
 } from "./lib/news.mjs";
 
@@ -22,7 +24,10 @@ const OUTPUT_DIR = path.join(ROOT, "data");
 const NOW = process.env.COLLECT_NOW ? new Date(process.env.COLLECT_NOW) : new Date();
 const MAX_AGE_DAYS = 14;
 const MAX_STORIES = 48;
-const USER_AGENT = "AI-Infra-Daily/1.0 (+https://GJWu-zyx.github.io)";
+const SITE_URL = "https://GJWu-zyx.github.io/ai-infra-daily";
+const USER_AGENT = `AI-Infra-Daily/1.0 (+${SITE_URL})`;
+const TRANSLATE_ENDPOINT = "https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=auto&tl=zh-CN";
+const TRANSLATION_VERSION = 2;
 const PUBLISHER_BONUS = new Map([
   ["reuters.com", 6],
   ["bloomberg.com", 5],
@@ -349,7 +354,9 @@ async function fetchFeedSource(source) {
             title: normalizeWhitespace(hit.title),
             url,
             publishedAt: publishedAt.toISOString(),
-            summary: normalizeWhitespace(hit.story_text || `Hacker News discussion · ${hit.points || 0} points · ${hit.num_comments || 0} comments`),
+            summary: hit.story_text
+              ? formatExcerpt(hit.story_text, 520)
+              : `Hacker News discussion · ${hit.points || 0} points · ${hit.num_comments || 0} comments`,
             image: "",
             source: source.name,
             sourceId: source.id,
@@ -515,6 +522,154 @@ function categoryBreakdown(stories) {
     .sort((a, b) => b.count - a.count);
 }
 
+function storyId(url) {
+  return createHash("sha1").update(url).digest("hex").slice(0, 12);
+}
+
+function wait(milliseconds) {
+  return new Promise((resolve) => setTimeout(resolve, milliseconds));
+}
+
+function needsTranslation(text) {
+  return /[A-Za-z]{3}/.test(text || "");
+}
+
+function cleanTranslation(text) {
+  return normalizeWhitespace(text)
+    .replace(/^["“”'‘’]+|["“”'‘’]+$/g, "")
+    .replace(/^(显示|展示)\s*HN\s*[：:]/i, "Show HN：")
+    .replace(/GPU\s*队列/gi, "GPU 集群")
+    .replace(/法学硕士/g, "大语言模型")
+    .replace(/(\d+(?:\.\d+)?)B\s*美元/g, (_, amount) => `${Number(amount) * 10} 亿美元`)
+    .replace(/\u200b/g, "")
+    .trim();
+}
+
+function packTranslationTexts(texts, maxItems = 8, maxChars = 1200) {
+  const chunks = [];
+  let current = [];
+  let currentChars = 0;
+
+  for (const text of texts) {
+    const length = text.length + 32;
+    if (current.length && (current.length >= maxItems || currentChars + length > maxChars)) {
+      chunks.push(current);
+      current = [];
+      currentChars = 0;
+    }
+    current.push(text);
+    currentChars += length;
+  }
+  if (current.length) chunks.push(current);
+  return chunks;
+}
+
+function parseTranslationResponse(raw) {
+  const payload = JSON.parse(raw);
+  if (!Array.isArray(payload)) return [];
+  return payload.map((row) => {
+    if (Array.isArray(row)) return cleanTranslation(row[0]);
+    return typeof row === "string" ? cleanTranslation(row) : "";
+  });
+}
+
+async function requestTranslationChunk(chunk) {
+  const url = new URL(TRANSLATE_ENDPOINT);
+  for (const text of chunk) url.searchParams.append("q", text);
+
+  let lastError;
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    try {
+      const response = await fetchWithTimeout(url, {
+        timeoutMs: 25000,
+        accept: "application/json"
+      });
+      const translations = parseTranslationResponse(await response.text());
+      if (translations.length !== chunk.length || translations.some((value) => !value)) {
+        throw new Error(`translation count mismatch (${translations.length}/${chunk.length})`);
+      }
+      return translations;
+    } catch (error) {
+      lastError = error;
+      if (attempt < 2) await wait(600 * (attempt + 1));
+    }
+  }
+  throw lastError;
+}
+
+async function translateTexts(texts) {
+  const unique = [...new Set(texts.map((text) => normalizeWhitespace(text)).filter(needsTranslation))];
+  const translated = new Map();
+
+  for (const chunk of packTranslationTexts(unique)) {
+    try {
+      const values = await requestTranslationChunk(chunk);
+      chunk.forEach((text, index) => translated.set(text, values[index]));
+    } catch (error) {
+      console.warn(`[translate] Batch failed (${error.message}); retrying individually.`);
+      for (const text of chunk) {
+        try {
+          const [value] = await requestTranslationChunk([text]);
+          translated.set(text, value);
+        } catch (singleError) {
+          console.warn(`[translate] Skipped one item: ${singleError.message}`);
+        }
+        await wait(180);
+      }
+    }
+    await wait(220);
+  }
+  return translated;
+}
+
+function chineseEventTitle(titleZh) {
+  return titleZh.replace(/[。.!！?？；;：:\s]+$/g, "");
+}
+
+function fallbackChineseSummary(story, titleZh) {
+  return `据${story.source}报道，${chineseEventTitle(titleZh)}。该动态属于「${story.categoryLabel}」方向，${story.lens}`;
+}
+
+async function enrichStoriesWithChinese(payload, previousPayload) {
+  const previousById = new Map((previousPayload?.stories || []).map((story) => [story.id, story]));
+  const storyItems = payload.stories;
+  const pending = storyItems.filter((story) => {
+    const previous = previousById.get(story.id);
+    return previous?.translationVersion !== TRANSLATION_VERSION || !previous?.titleZh || !previous?.summaryZh;
+  });
+
+  const texts = [];
+  for (const story of pending) {
+    texts.push(story.title);
+    if (story.summary && story.summary.length >= 45 && !/^Hacker News discussion/i.test(story.summary)) {
+      texts.push(story.summary.slice(0, 520));
+    }
+  }
+  const translations = await translateTexts(texts);
+
+  for (const story of storyItems) {
+    const cached = previousById.get(story.id);
+    const previous = cached?.translationVersion === TRANSLATION_VERSION ? cached : null;
+    const titleZh = cleanTranslation(previous?.titleZh || translations.get(normalizeWhitespace(story.title)) || story.title);
+    const translatedSummary = story.summary && story.summary.length >= 45
+      ? translations.get(normalizeWhitespace(story.summary.slice(0, 520)))
+      : "";
+    const summaryZh = cleanTranslation(
+      previous?.summaryZh ||
+      (translatedSummary ? truncate(translatedSummary, 280) : fallbackChineseSummary(story, titleZh))
+    );
+    const eventZh = chineseEventTitle(titleZh);
+
+    story.titleZh = titleZh;
+    story.summaryZh = summaryZh;
+    story.keyPointsZh = [
+      `核心动态：${eventZh}。`,
+      `影响判断：${story.lens}`
+    ];
+    story.translationVersion = TRANSLATION_VERSION;
+  }
+}
+
 export function buildNewsPayload(results) {
   const sourceStats = results.map(({ source, items, status, error, durationMs }) => ({
     id: source.id,
@@ -542,10 +697,10 @@ export function buildNewsPayload(results) {
   );
 
   return {
-    version: 1,
+    version: 3,
     generatedAt: NOW.toISOString(),
     latestPublishedAt: latestPublished,
-    siteUrl: "https://GJWu-zyx.github.io",
+    siteUrl: SITE_URL,
     stats: {
       stories: stories.length,
       sourcesMonitored: sourceStats.length,
@@ -557,6 +712,7 @@ export function buildNewsPayload(results) {
     sources: sourceStats,
     stories: stories.map((story) => ({
       ...story,
+      id: storyId(story.url),
       lens: CATEGORY_META[story.category]?.lens || ""
     }))
   };
@@ -567,13 +723,13 @@ function renderRss(payload) {
     .slice(0, 30)
     .map(
       (story) => `    <item>
-      <title>${escapeXml(story.title)}</title>
-      <link>${escapeXml(story.url)}</link>
-      <guid isPermaLink="true">${escapeXml(story.url)}</guid>
+      <title>${escapeXml(story.titleZh || story.title)}</title>
+      <link>${escapeXml(`${payload.siteUrl}/#story-${story.id}`)}</link>
+      <guid isPermaLink="true">${escapeXml(`${payload.siteUrl}/#story-${story.id}`)}</guid>
       <pubDate>${new Date(story.publishedAt).toUTCString()}</pubDate>
       <category>${escapeXml(story.categoryLabel)}</category>
       <source url="${escapeXml(payload.sources.find((source) => source.id === story.sourceId)?.siteUrl || payload.siteUrl)}">${escapeXml(story.source)}</source>
-      <description>${escapeXml(story.summary || story.lens || story.title)}</description>
+      <description>${escapeXml(story.summaryZh || story.summary || story.lens || story.title)}</description>
     </item>`
     )
     .join("\n");
@@ -622,6 +778,13 @@ async function main() {
   }
 
   const payload = buildNewsPayload(results);
+  let previousPayload = null;
+  try {
+    previousPayload = JSON.parse(await readFile(path.join(OUTPUT_DIR, "news.json"), "utf8"));
+  } catch {
+    previousPayload = null;
+  }
+  await enrichStoriesWithChinese(payload, previousPayload);
   await mkdir(OUTPUT_DIR, { recursive: true });
   await writeFile(path.join(OUTPUT_DIR, "news.json"), `${JSON.stringify(payload, null, 2)}\n`, "utf8");
   await writeFile(path.join(ROOT, "feed.xml"), renderRss(payload), "utf8");

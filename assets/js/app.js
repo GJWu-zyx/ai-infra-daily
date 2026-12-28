@@ -142,7 +142,7 @@ function attachImage(container, story, fallbackLabel = "AI INFRA") {
   const image = document.createElement("img");
   image.src = story.image;
   image.alt = "";
-  image.loading = container.closest(".lead-story") ? "eager" : "lazy";
+  image.loading = container.closest(".lead-story, .reader") ? "eager" : "lazy";
   image.decoding = "async";
   image.referrerPolicy = "no-referrer";
   image.addEventListener("error", () => container.classList.add("is-fallback"), { once: true });
@@ -165,24 +165,89 @@ function renderMeta(story) {
   return meta;
 }
 
+function displayTitle(story) {
+  return story.titleZh || story.title;
+}
+
+function displaySummary(story) {
+  return story.summaryZh || story.summary || story.lens || "该消息暂无更多摘要内容。";
+}
+
+function attachStoryOpen(button, story, label = "") {
+  button.type = "button";
+  if (label) button.setAttribute("aria-label", label);
+  button.addEventListener("click", () => openStory(story));
+  return button;
+}
+
+function openStory(story, { updateHash = true } = {}) {
+  if (!story || !dom.reader) return;
+
+  attachImage(dom.readerMedia, story);
+  dom.readerMeta.replaceChildren(buildCategoryTag(story), createElement("span", "", story.source), createElement("span", "", "·"));
+  const date = createElement("time", "", new Intl.DateTimeFormat("zh-CN", {
+    timeZone: "Asia/Shanghai",
+    year: "numeric",
+    month: "long",
+    day: "numeric"
+  }).format(new Date(story.publishedAt)));
+  date.dateTime = story.publishedAt;
+  dom.readerMeta.append(date);
+  dom.readerTitle.textContent = displayTitle(story);
+  dom.readerOriginal.textContent = `原文标题：${story.title}`;
+  dom.readerOriginal.hidden = !story.title || story.title === displayTitle(story);
+  dom.readerSummary.textContent = displaySummary(story);
+  dom.readerPoints.replaceChildren();
+
+  const points = story.keyPointsZh?.length
+    ? story.keyPointsZh
+    : [`核心动态：${displayTitle(story)}`, `影响判断：${story.lens || "值得持续关注的基础设施信号。"}`];
+  for (const point of points) {
+    const item = createElement("div", "reader__point");
+    const separator = point.indexOf("：");
+    if (separator > 0) {
+      item.append(createElement("span", "", point.slice(0, separator)), createElement("p", "", point.slice(separator + 1)));
+    } else {
+      item.append(createElement("p", "", point));
+    }
+    dom.readerPoints.append(item);
+  }
+
+  dom.readerSource.textContent = `${story.source} · ${formatStoryDate(story.publishedAt)}`;
+  setExternalLink(dom.readerOriginalLink, story.url);
+  dom.reader.showModal();
+  document.body.classList.add("reader-open");
+  if (updateHash) {
+    history.replaceState(null, "", `${location.pathname}${location.search}#story-${story.id}`);
+  }
+  refreshIcons(dom.reader);
+}
+
+function closeStory() {
+  if (!dom.reader?.open) return;
+  dom.reader.close();
+}
+
 function renderLead(story) {
   const media = dom.leadMedia;
   attachImage(media, story);
   const badge = createElement("span", "media-frame__badge", `LEAD / ${story.categoryLabel}`);
   media.append(badge);
+  media.onclick = () => openStory(story);
+  media.setAttribute("aria-label", `阅读中文摘要：${displayTitle(story)}`);
 
   dom.leadCategory.textContent = story.categoryLabel;
   dom.leadCategory.dataset.category = story.category;
   dom.leadSource.textContent = story.source;
   dom.leadTime.textContent = relativeTime(story.publishedAt);
   dom.leadTime.dateTime = story.publishedAt;
-  dom.leadTitle.textContent = "";
-  const titleLink = createElement("a", "", story.title);
-  setExternalLink(titleLink, story.url);
-  dom.leadTitle.append(titleLink);
-  dom.leadSummary.textContent = story.summary || "点击阅读原文，查看完整报道与技术细节。";
+  const titleButton = dom.leadTitle.querySelector("button") || createElement("button", "story-title-button");
+  titleButton.textContent = displayTitle(story);
+  titleButton.onclick = () => openStory(story);
+  dom.leadTitle.replaceChildren(titleButton);
+  dom.leadSummary.textContent = displaySummary(story);
   dom.leadLens.textContent = story.lens || "值得持续关注的基础设施信号。";
-  setExternalLink(dom.leadLink, story.url);
+  dom.leadLink.onclick = () => openStory(story);
 }
 
 function renderTopStories(stories) {
@@ -198,9 +263,9 @@ function renderTopStories(stories) {
     const body = createElement("div");
     body.append(renderMeta(story));
     const heading = createElement("h3");
-    const link = createElement("a", "", story.title);
-    setExternalLink(link, story.url);
-    heading.append(link);
+    const button = createElement("button", "story-title-button", displayTitle(story));
+    attachStoryOpen(button, story, `阅读中文摘要：${displayTitle(story)}`);
+    heading.append(button);
     body.append(heading);
     const sourceRow = createElement("div", "top-story__source");
     sourceRow.append(createElement("span", "", story.source), createElement("span", "", `R${Math.round(story.relevance)}`));
@@ -283,7 +348,9 @@ function filteredStories() {
   let stories = state.data.stories.filter((story) => {
     if (state.category !== "all" && story.category !== state.category) return false;
     if (!query) return true;
-    return `${story.title} ${story.summary} ${story.source} ${story.categoryLabel}`.toLowerCase().includes(query);
+    return `${story.title} ${story.titleZh || ""} ${story.summary} ${story.summaryZh || ""} ${story.source} ${story.categoryLabel}`
+      .toLowerCase()
+      .includes(query);
   });
 
   stories = [...stories].sort((a, b) => {
@@ -297,20 +364,19 @@ function buildStoryCard(story, index) {
   const article = createElement("article", "story-item");
   article.style.animationDelay = `${Math.min(index, 8) * 35}ms`;
 
-  const mediaLink = createElement("a", "media-frame story-item__media");
-  setExternalLink(mediaLink, story.url);
-  mediaLink.setAttribute("aria-label", story.title);
-  attachImage(mediaLink, story);
-  article.append(mediaLink);
+  const mediaButton = createElement("button", "media-frame story-item__media");
+  attachStoryOpen(mediaButton, story, `阅读中文摘要：${displayTitle(story)}`);
+  attachImage(mediaButton, story);
+  article.append(mediaButton);
   article.append(renderMeta(story));
 
   const heading = createElement("h3");
-  const titleLink = createElement("a", "", story.title);
-  setExternalLink(titleLink, story.url);
-  heading.append(titleLink);
+  const titleButton = createElement("button", "story-title-button", displayTitle(story));
+  attachStoryOpen(titleButton, story, `阅读中文摘要：${displayTitle(story)}`);
+  heading.append(titleButton);
   article.append(heading);
 
-  article.append(createElement("p", "story-item__summary", story.summary || story.lens || "打开原文查看完整内容。"));
+  article.append(createElement("p", "story-item__summary", displaySummary(story)));
 
   const footer = createElement("div", "story-item__footer");
   const source = createElement("div", "story-item__source");
@@ -319,10 +385,9 @@ function buildStoryCard(story, index) {
   const date = createElement("time", "", formatStoryDate(story.publishedAt));
   date.dateTime = story.publishedAt;
   date.title = relativeTime(story.publishedAt);
-  const arrow = createElement("a", "story-item__arrow");
-  setExternalLink(arrow, story.url);
-  arrow.setAttribute("aria-label", `阅读 ${story.title}`);
-  arrow.append(icon("arrow-up-right"));
+  const arrow = createElement("button", "story-item__arrow");
+  attachStoryOpen(arrow, story, `阅读中文摘要：${displayTitle(story)}`);
+  arrow.append(icon("book-open-text"));
   footer.append(source, date, arrow);
   article.append(footer);
 
@@ -430,6 +495,17 @@ function bindEvents() {
     renderStories();
   });
 
+  dom.readerClose.addEventListener("click", closeStory);
+  dom.reader.addEventListener("click", (event) => {
+    if (event.target === dom.reader) closeStory();
+  });
+  dom.reader.addEventListener("close", () => {
+    document.body.classList.remove("reader-open");
+    if (location.hash.startsWith("#story-")) {
+      history.replaceState(null, "", `${location.pathname}${location.search}`);
+    }
+  });
+
   const theme = localStorage.getItem("infra-daily-theme");
   const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
   applyTheme(theme || (prefersDark ? "dark" : "light"));
@@ -455,7 +531,7 @@ function populateStaticChrome() {
   dom.statStories.textContent = String(state.data.stats.stories).padStart(2, "0");
   dom.statFresh.textContent = String(state.data.stats.fresh24h).padStart(2, "0");
   dom.statSources.textContent = `${state.data.stats.sourcesOnline}/${state.data.stats.sourcesMonitored}`;
-  dom.tickerStory.textContent = state.data.stories.slice(0, 3).map((story) => story.title).join("  ///  ");
+  dom.tickerStory.textContent = state.data.stories.slice(0, 3).map(displayTitle).join("  ///  ");
 }
 
 function renderAll() {
@@ -468,6 +544,9 @@ function renderAll() {
   readUrlState();
   updateFilterUi();
   renderStories();
+  const linkedId = location.hash.match(/^#story-(.+)$/)?.[1];
+  const linkedStory = linkedId ? stories.find((story) => story.id === linkedId) : null;
+  if (linkedStory) openStory(linkedStory, { updateHash: false });
 }
 
 function showLoadError(error) {
@@ -475,7 +554,8 @@ function showLoadError(error) {
   dom.leadTitle.textContent = "新闻快照暂时无法读取";
   dom.leadSummary.textContent = "页面已经加载，但数据文件暂时不可用。请稍后刷新，或直接访问 GitHub 仓库查看采集状态。";
   dom.leadLens.textContent = "采集任务每天北京时间 08:30 自动运行。";
-  dom.leadLink.href = "https://github.com/GJWu-zyx/GJWu-zyx.github.io/actions";
+  dom.leadLink.replaceChildren(createElement("span", "", "查看运行状态"));
+  dom.leadLink.onclick = () => window.open("https://github.com/GJWu-zyx/ai-infra-daily/actions", "_blank", "noopener");
   dom.leadSource.textContent = "SYSTEM";
   dom.leadCategory.textContent = "OFFLINE";
   dom.leadCategory.removeAttribute("data-category");
@@ -512,7 +592,17 @@ async function init() {
     emptyState: "empty-state",
     resetFilters: "reset-filters",
     loadMore: "load-more",
-    loadStatus: "load-status"
+    loadStatus: "load-status",
+    reader: "story-reader",
+    readerClose: "reader-close",
+    readerMedia: "reader-media",
+    readerMeta: "reader-meta",
+    readerTitle: "reader-title",
+    readerOriginal: "reader-original",
+    readerSummary: "reader-summary",
+    readerPoints: "reader-points",
+    readerSource: "reader-source",
+    readerOriginalLink: "reader-original-link"
   };
   for (const [key, id] of Object.entries(ids)) dom[key] = document.getElementById(id);
   dom.sortButtons = [...document.querySelectorAll("[data-sort]")];

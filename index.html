@@ -14,8 +14,8 @@
       property="og:description"
       content="每天读懂算力、推理、训练、数据中心与开源生态的关键变化。"
     />
-    <meta property="og:url" content="https://GJWu-zyx.github.io/" />
-    <link rel="canonical" href="https://GJWu-zyx.github.io/" />
+    <meta property="og:url" content="https://GJWu-zyx.github.io/ai-infra-daily/" />
+    <link rel="canonical" href="https://GJWu-zyx.github.io/ai-infra-daily/" />
     <link rel="icon" href="./assets/brand/favicon.svg" type="image/svg+xml" />
     <link rel="manifest" href="./site.webmanifest" />
     <link rel="alternate" type="application/rss+xml" title="AI Infra Daily RSS" href="./feed.xml" />
@@ -98,12 +98,12 @@
 
       <section class="featured" aria-label="今日焦点">
         <article class="lead-story" id="lead-story">
-          <div class="media-frame lead-story__media" id="lead-media">
+          <button class="media-frame lead-story__media" id="lead-media" type="button" aria-label="阅读今日头条中文摘要">
             <div class="media-fallback" aria-hidden="true">
               <span>AI INFRA</span>
               <small>DAILY SIGNAL</small>
             </div>
-          </div>
+          </button>
           <div class="lead-story__copy">
             <div class="story-meta">
               <span class="category-tag" id="lead-category">头条</span>
@@ -111,7 +111,9 @@
               <span aria-hidden="true">·</span>
               <time id="lead-time"></time>
             </div>
-            <h2 id="lead-title"><a href="#news-desk">正在整理今日头条…</a></h2>
+            <h2 id="lead-title">
+              <button class="story-title-button" type="button">正在整理今日头条…</button>
+            </h2>
             <p class="lead-story__summary" id="lead-summary">
               采集器正在从全球基础设施媒体、研究机构与开发者社区中筛选最新信号。
             </p>
@@ -119,10 +121,10 @@
               <span>关注方向</span>
               <p id="lead-lens">正在评估这条消息对算力供给、模型部署与工程效率的影响。</p>
             </div>
-            <a class="read-link" id="lead-link" href="#news-desk">
-              阅读原文
-              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-            </a>
+            <button class="read-link" id="lead-link" type="button">
+              阅读中文摘要
+              <i data-lucide="book-open-text" aria-hidden="true"></i>
+            </button>
           </div>
         </article>
 
@@ -219,10 +221,10 @@
       </div>
       <div class="site-footer__notes">
         <p>
-          标题与摘要来自原始发布方，本站自动筛选与归类，不保证完整性；重要决策请以原文为准。
+          本站自动筛选、归类并对标题与摘要进行中文翻译整理；新闻卡片在站内打开中文阅读页，原始出处保留在文末，重要决策请以原始报道为准。
         </p>
         <div class="site-footer__links">
-          <a href="https://github.com/GJWu-zyx/GJWu-zyx.github.io" target="_blank" rel="noopener">
+          <a href="https://github.com/GJWu-zyx/ai-infra-daily" target="_blank" rel="noopener">
             <i data-lucide="github" aria-hidden="true"></i>
             查看源码
           </a>
@@ -234,6 +236,45 @@
         </div>
       </div>
     </footer>
+
+    <dialog class="reader" id="story-reader" aria-labelledby="reader-title">
+      <div class="reader__shell">
+        <header class="reader__bar">
+          <span><i data-lucide="book-open-text" aria-hidden="true"></i>INFRA DAILY / 中文阅读</span>
+          <button class="reader__close" id="reader-close" type="button" aria-label="关闭中文摘要">
+            <i data-lucide="x" aria-hidden="true"></i>
+          </button>
+        </header>
+        <article class="reader__article">
+          <div class="media-frame reader__media" id="reader-media">
+            <div class="media-fallback" aria-hidden="true">
+              <span>AI</span>
+              <small>DAILY SIGNAL</small>
+            </div>
+          </div>
+          <div class="reader__content">
+            <div class="story-meta" id="reader-meta"></div>
+            <h2 id="reader-title"></h2>
+            <p class="reader__original" id="reader-original" lang="en"></p>
+            <section class="reader__summary" aria-labelledby="reader-summary-label">
+              <span id="reader-summary-label">中文摘要</span>
+              <p id="reader-summary"></p>
+            </section>
+            <div class="reader__points" id="reader-points"></div>
+            <footer class="reader__footer">
+              <div>
+                <span>信源</span>
+                <strong id="reader-source"></strong>
+              </div>
+              <a class="reader__source-link" id="reader-original-link" target="_blank" rel="noopener noreferrer">
+                <span>查看原始报道（英文）</span>
+                <i data-lucide="external-link" aria-hidden="true"></i>
+              </a>
+            </footer>
+          </div>
+        </article>
+      </div>
+    </dialog>
 
     <noscript>
       <div class="noscript">这个页面需要启用 JavaScript 来加载每日新闻数据。</div>

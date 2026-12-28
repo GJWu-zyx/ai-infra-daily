@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://GJWu-zyx.github.io/sitemap.xml
+Sitemap: https://GJWu-zyx.github.io/ai-infra-daily/sitemap.xml
