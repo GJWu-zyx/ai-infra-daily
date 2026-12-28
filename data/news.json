@@ -1,27 +1,27 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T11:33:49.752Z",
-  "latestPublishedAt": "2026-12-28T11:19:04.000Z",
+  "generatedAt": "2026-12-28T11:41:46.059Z",
+  "latestPublishedAt": "2026-12-28T11:27:30.000Z",
   "siteUrl": "https://GJWu-zyx.github.io",
   "stats": {
     "stories": 48,
     "sourcesMonitored": 15,
     "sourcesOnline": 15,
-    "fresh24h": 13,
-    "latestPublishedAt": "2026-12-28T11:19:04.000Z"
+    "fresh24h": 15,
+    "latestPublishedAt": "2026-12-28T11:27:30.000Z"
   },
   "categories": [
     {
       "id": "datacenter",
       "label": "数据中心",
-      "count": 15,
-      "share": 31
+      "count": 16,
+      "share": 33
     },
     {
       "id": "inference",
       "label": "推理与服务",
-      "count": 15,
-      "share": 31
+      "count": 14,
+      "share": 29
     },
     {
       "id": "compute",
@@ -44,7 +44,7 @@
       "siteUrl": "https://www.nextplatform.com/",
       "status": "ok",
       "fetched": 24,
-      "durationMs": 22
+      "durationMs": 559
     },
     {
       "id": "semianalysis",
@@ -53,7 +53,7 @@
       "siteUrl": "https://semianalysis.com/",
       "status": "ok",
       "fetched": 10,
-      "durationMs": 69
+      "durationMs": 327
     },
     {
       "id": "nvidia",
@@ -62,7 +62,7 @@
       "siteUrl": "https://blogs.nvidia.com/",
       "status": "ok",
       "fetched": 18,
-      "durationMs": 41
+      "durationMs": 197
     },
     {
       "id": "hf-blog",
@@ -71,7 +71,7 @@
       "siteUrl": "https://huggingface.co/blog",
       "status": "ok",
       "fetched": 20,
-      "durationMs": 28
+      "durationMs": 285
     },
     {
       "id": "openai",
@@ -80,7 +80,7 @@
       "siteUrl": "https://openai.com/news/",
       "status": "ok",
       "fetched": 16,
-      "durationMs": 151
+      "durationMs": 279
     },
     {
       "id": "deepmind",
@@ -89,7 +89,7 @@
       "siteUrl": "https://deepmind.google/discover/blog/",
       "status": "ok",
       "fetched": 16,
-      "durationMs": 35
+      "durationMs": 287
     },
     {
       "id": "cloudflare",
@@ -98,7 +98,7 @@
       "siteUrl": "https://blog.cloudflare.com/",
       "status": "ok",
       "fetched": 20,
-      "durationMs": 45
+      "durationMs": 228
     },
     {
       "id": "serve-the-home",
@@ -107,7 +107,7 @@
       "siteUrl": "https://www.servethehome.com/",
       "status": "ok",
       "fetched": 6,
-      "durationMs": 37
+      "durationMs": 443
     },
     {
       "id": "blocks-files",
@@ -116,7 +116,7 @@
       "siteUrl": "https://blocksandfiles.com/",
       "status": "ok",
       "fetched": 20,
-      "durationMs": 54
+      "durationMs": 1899
     },
     {
       "id": "github-ai",
@@ -125,7 +125,7 @@
       "siteUrl": "https://github.blog/ai-and-ml/",
       "status": "ok",
       "fetched": 10,
-      "durationMs": 47
+      "durationMs": 366
     },
     {
       "id": "latent-space",
@@ -134,7 +134,7 @@
       "siteUrl": "https://www.latent.space/",
       "status": "ok",
       "fetched": 16,
-      "durationMs": 156
+      "durationMs": 514
     },
     {
       "id": "arxiv-dc",
@@ -143,7 +143,7 @@
       "siteUrl": "https://arxiv.org/list/cs.DC/recent",
       "status": "empty",
       "fetched": 0,
-      "durationMs": 47
+      "durationMs": 342
     },
     {
       "id": "hn-ai-infra",
@@ -152,7 +152,7 @@
       "siteUrl": "https://news.ycombinator.com/",
       "status": "ok",
       "fetched": 60,
-      "durationMs": 56
+      "durationMs": 780
     },
     {
       "id": "hn-serving",
@@ -161,7 +161,7 @@
       "siteUrl": "https://news.ycombinator.com/",
       "status": "ok",
       "fetched": 60,
-      "durationMs": 64
+      "durationMs": 677
     },
     {
       "id": "google-news-infra",
@@ -169,8 +169,8 @@
       "shortName": "GN",
       "siteUrl": "https://news.google.com/",
       "status": "ok",
-      "fetched": 55,
-      "durationMs": 62
+      "fetched": 57,
+      "durationMs": 659
     }
   ],
   "stories": [
@@ -186,7 +186,7 @@
       "category": "compute",
       "categoryLabel": "芯片与算力",
       "relevance": 20,
-      "score": 66.8,
+      "score": 66.7,
       "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
     },
     {
@@ -203,6 +203,21 @@
       "relevance": 27.7,
       "score": 62,
       "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
+    },
+    {
+      "title": "Liquid Cooling Emerges As Key To Building Sustainable AI Infrastructure In India",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMnhtVFpkVmlRUXUtVWZyQ3E5MlVQaGtVZ25EaXYtWUJMLWlDdERuTEcyTjBaM1VhdkgxUVAyOUhpYnZsOVJQNDJIbEd6U2Zra2d4Wl9uQmJFVVVtbHg0RUZHWU5YTk9SN2F0YzNndVF4Y1FaNVFxZkhpUWl5cjlWcFc5aTE2clc0RFp4bkhQc2hDdjg3RFZWeDlJMEk4VC0yM2ZrUFd2Tm0wdmgwOFJCQ1ZJaEVTVmNrWm5oM3o0OVRySUZiYmlMTEhETHR1WFB1eEtqanY2REhLYWVubDdiVnIxS2s0NG140gHuAUFVX3lxTE9IV1Q0TWoxZS1lcWFMRTVQVlNUOGJfWXhsdnowMGJMZ2ljR1pPSG90NVFtWmppZ3lvZVVsQWt0RkxtUmt2MjNiVUlLb1R4NGtYcWp3NFJOTWR5dUZmWkZybmptOHphQVdmMGtQMEpTSy1kenQ1cTA1QXdhMEVub0VwOHBlOEQwdmotWVY1X0hCQ2hVQWtuQXhtWWdrdnBxYktfWnYzLUJwMTlKYXZXbkFGeVU3REJxbkpJZ3BXYTZ1azM0WGhIbUJOdWV2Z2lFTWdHVVhicG5MMEtJb0FZdndxZlg2Vi1hMVlxZzI0c3c?oc=5",
+      "publishedAt": "2026-12-28T11:27:30.000Z",
+      "summary": "",
+      "image": "",
+      "source": "Times Now",
+      "sourceId": "google-news-infra",
+      "sourceShort": "TIMES",
+      "category": "datacenter",
+      "categoryLabel": "数据中心",
+      "relevance": 19.8,
+      "score": 58.7,
+      "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
     },
     {
       "title": "Epoch AI Estimates NVIDIA's AI Chips Use 6–9% of Global EUV Capacity, With HBM Behind About 60% of the Growth",
@@ -231,7 +246,7 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 16.5,
-      "score": 55.4,
+      "score": 55.3,
       "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
     },
     {
@@ -246,7 +261,7 @@
       "category": "inference",
       "categoryLabel": "推理与服务",
       "relevance": 28.6,
-      "score": 53.6,
+      "score": 53.5,
       "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
     },
     {
@@ -276,7 +291,7 @@
       "category": "compute",
       "categoryLabel": "芯片与算力",
       "relevance": 20,
-      "score": 52.3,
+      "score": 52.2,
       "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
     },
     {
@@ -291,7 +306,7 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 13.2,
-      "score": 52,
+      "score": 51.9,
       "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
     },
     {
@@ -321,7 +336,7 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 6.6,
-      "score": 48.4,
+      "score": 48.3,
       "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
     },
     {
@@ -366,7 +381,7 @@
       "category": "compute",
       "categoryLabel": "芯片与算力",
       "relevance": 20,
-      "score": 47.1,
+      "score": 47,
       "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
     },
     {
@@ -381,7 +396,7 @@
       "category": "compute",
       "categoryLabel": "芯片与算力",
       "relevance": 20,
-      "score": 45.3,
+      "score": 45.2,
       "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
     },
     {
@@ -396,7 +411,7 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 6.6,
-      "score": 43.4,
+      "score": 43.3,
       "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
     },
     {
@@ -426,7 +441,7 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 13.2,
-      "score": 42.3,
+      "score": 42.2,
       "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
     },
     {
@@ -441,7 +456,7 @@
       "category": "compute",
       "categoryLabel": "芯片与算力",
       "relevance": 15.4,
-      "score": 42,
+      "score": 41.9,
       "lens": "加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。"
     },
     {
@@ -456,7 +471,7 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 6.6,
-      "score": 41.3,
+      "score": 41.2,
       "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
     },
     {
@@ -502,6 +517,21 @@
       "categoryLabel": "推理与服务",
       "relevance": 16.1,
       "score": 40.1,
+      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
+    },
+    {
+      "title": "BitMEX Co-Founder Hayes Unveils Design Details for FLOP, an AI Inference-Specialized Blockchain",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45RTFkYktFLUNzelN6ZnFJQVlmOUtjbWdCbDllYXJocWhOVTQtRDV5dkthV2xpamg2am9uQ2lHRGd0S01QNFhaYW15aHd4aF9BQUd2UF9aX01kZUFUb1Y0RzVaSS1RZ3RhVG50LW00SUxEOEhDSGc?oc=5",
+      "publishedAt": "2026-12-27T16:54:00.000Z",
+      "summary": "",
+      "image": "",
+      "source": "BigGo Finance",
+      "sourceId": "google-news-infra",
+      "sourceShort": "BIGGO",
+      "category": "inference",
+      "categoryLabel": "推理与服务",
+      "relevance": 8.8,
+      "score": 39.3,
       "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
     },
     {
@@ -580,21 +610,6 @@
       "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
     },
     {
-      "title": "Morocco engages Orange Maroc on AI infrastructure, cloud computing and sovereign data hosting",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTUNDMlNucG5MWHNLclFWVjMtanB2WDNwWlhLZUpMbjNieEpVSDFSZ3JNVXdkVk45b1gyNFpNOG5FS1g0cmNKNzBjYXlsUEo2bUVqcmw3VXdpczdTZ0VKR2pUUFdnZWFYdmxvYnpBb2VxSnBsYmE1WDg2eHBNNnhJQ2NMTzJfMWhaN3pIVTd5LUhFLTlZRGU5ZW9xV1lkckc5UUxQRk9NRWpWODRsMkdKbXFkT204ZDhnVGJjS2hGLUNoTmZ1UGVGaFQ0QQ?oc=5",
-      "publishedAt": "2026-12-26T18:34:15.000Z",
-      "summary": "",
-      "image": "",
-      "source": "Tech Review Africa",
-      "sourceId": "google-news-infra",
-      "sourceShort": "TECHR",
-      "category": "platform",
-      "categoryLabel": "云与平台",
-      "relevance": 13.2,
-      "score": 33.8,
-      "lens": "平台层正在把稀缺算力变成更可调度、更可观测的生产资源。"
-    },
-    {
       "title": "AWS top dog in North American public cloud object storage",
       "url": "https://www.blocksandfiles.com/public-cloud/2026/12/22/aws-top-dog-in-north-american-public-cloud-object-storage/5317732",
       "publishedAt": "2026-12-22T16:59:00.000Z",
@@ -670,6 +685,21 @@
       "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
     },
     {
+      "title": "Morocco engages Orange Maroc on AI infrastructure, cloud computing and sovereign data hosting",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTUNDMlNucG5MWHNLclFWVjMtanB2WDNwWlhLZUpMbjNieEpVSDFSZ3JNVXdkVk45b1gyNFpNOG5FS1g0cmNKNzBjYXlsUEo2bUVqcmw3VXdpczdTZ0VKR2pUUFdnZWFYdmxvYnpBb2VxSnBsYmE1WDg2eHBNNnhJQ2NMTzJfMWhaN3pIVTd5LUhFLTlZRGU5ZW9xV1lkckc5UUxQRk9NRWpWODRsMkdKbXFkT204ZDhnVGJjS2hGLUNoTmZ1UGVGaFQ0QQ?oc=5",
+      "publishedAt": "2026-12-26T18:34:15.000Z",
+      "summary": "",
+      "image": "",
+      "source": "Tech Review Africa",
+      "sourceId": "google-news-infra",
+      "sourceShort": "TECHR",
+      "category": "platform",
+      "categoryLabel": "云与平台",
+      "relevance": 13.2,
+      "score": 33.7,
+      "lens": "平台层正在把稀缺算力变成更可调度、更可观测的生产资源。"
+    },
+    {
       "title": "Shanghai's StartLux bars Anthropic from its AI inference code",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaDJ1NnBXbWNvY1lWMkxCMnJ2YjNZV1dYS3g3a2VoRnlRX3JiTmdqNUpRRXlzd0JPelJacGVfQnJYeGpqYk9YZVJGc1o5RHJQU1d6WEp5bjNJYjZ5TG1vNlk5NkR3TGNWandJNDR6S0J2YnhmYWVjM1F2bHFKc0tNLVJidUdFREVQ?oc=5",
       "publishedAt": "2026-12-26T22:54:53.000Z",
@@ -681,7 +711,7 @@
       "category": "inference",
       "categoryLabel": "推理与服务",
       "relevance": 8.8,
-      "score": 31.3,
+      "score": 31.2,
       "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
     },
     {
@@ -696,7 +726,7 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 6.6,
-      "score": 31.2,
+      "score": 31.1,
       "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
     },
     {
@@ -726,7 +756,7 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 15.6,
-      "score": 25.9,
+      "score": 25.8,
       "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
     },
     {
@@ -741,7 +771,7 @@
       "category": "inference",
       "categoryLabel": "推理与服务",
       "relevance": 8.8,
-      "score": 25.4,
+      "score": 25.3,
       "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
     },
     {
@@ -786,7 +816,7 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 13.2,
-      "score": 23.6,
+      "score": 23.5,
       "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
     },
     {
@@ -846,7 +876,7 @@
       "category": "datacenter",
       "categoryLabel": "数据中心",
       "relevance": 6.6,
-      "score": 18.2,
+      "score": 18.1,
       "lens": "电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。"
     },
     {
@@ -862,36 +892,6 @@
       "categoryLabel": "推理与服务",
       "relevance": 12.1,
       "score": 17.1,
-      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
-    },
-    {
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "publishedAt": "2026-12-17T19:24:18.000Z",
-      "summary": "",
-      "image": "",
-      "source": "Hugging Face",
-      "sourceId": "hf-blog",
-      "sourceShort": "HF",
-      "category": "inference",
-      "categoryLabel": "推理与服务",
-      "relevance": 12.1,
-      "score": 17.1,
-      "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
-    },
-    {
-      "title": "No More Engine Support: Turning Any PyTorch Model into Fast LLM Inference",
-      "url": "https://arxiv.org/abs/2612.18018",
-      "publishedAt": "2026-12-17T23:35:02.000Z",
-      "summary": "Hacker News discussion · 3 points · 0 comments",
-      "image": "",
-      "source": "Hacker News · Serving",
-      "sourceId": "hn-serving",
-      "sourceShort": "HN",
-      "category": "inference",
-      "categoryLabel": "推理与服务",
-      "relevance": 12.1,
-      "score": 16.4,
       "lens": "模型服务效率、延迟与单位推理成本正在被重新定义。"
     }
   ]

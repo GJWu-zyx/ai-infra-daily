@@ -6,7 +6,7 @@
     <atom:link href="https://GJWu-zyx.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>每日自动整理的 AI 基础设施、算力、推理、训练与数据中心新闻。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:33:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:41:46 GMT</lastBuildDate>
     <ttl>60</ttl>
     <item>
       <title>SK hynix Completes Development and Begins Mass Production of ‘HBM4E’</title>
@@ -25,6 +25,15 @@
       <category>芯片与算力</category>
       <source url="https://news.google.com/">매일경제</source>
       <description>加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。</description>
+    </item>
+    <item>
+      <title>Liquid Cooling Emerges As Key To Building Sustainable AI Infrastructure In India</title>
+      <link>https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMnhtVFpkVmlRUXUtVWZyQ3E5MlVQaGtVZ25EaXYtWUJMLWlDdERuTEcyTjBaM1VhdkgxUVAyOUhpYnZsOVJQNDJIbEd6U2Zra2d4Wl9uQmJFVVVtbHg0RUZHWU5YTk9SN2F0YzNndVF4Y1FaNVFxZkhpUWl5cjlWcFc5aTE2clc0RFp4bkhQc2hDdjg3RFZWeDlJMEk4VC0yM2ZrUFd2Tm0wdmgwOFJCQ1ZJaEVTVmNrWm5oM3o0OVRySUZiYmlMTEhETHR1WFB1eEtqanY2REhLYWVubDdiVnIxS2s0NG140gHuAUFVX3lxTE9IV1Q0TWoxZS1lcWFMRTVQVlNUOGJfWXhsdnowMGJMZ2ljR1pPSG90NVFtWmppZ3lvZVVsQWt0RkxtUmt2MjNiVUlLb1R4NGtYcWp3NFJOTWR5dUZmWkZybmptOHphQVdmMGtQMEpTSy1kenQ1cTA1QXdhMEVub0VwOHBlOEQwdmotWVY1X0hCQ2hVQWtuQXhtWWdrdnBxYktfWnYzLUJwMTlKYXZXbkFGeVU3REJxbkpJZ3BXYTZ1azM0WGhIbUJOdWV2Z2lFTWdHVVhicG5MMEtJb0FZdndxZlg2Vi1hMVlxZzI0c3c?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMnhtVFpkVmlRUXUtVWZyQ3E5MlVQaGtVZ25EaXYtWUJMLWlDdERuTEcyTjBaM1VhdkgxUVAyOUhpYnZsOVJQNDJIbEd6U2Zra2d4Wl9uQmJFVVVtbHg0RUZHWU5YTk9SN2F0YzNndVF4Y1FaNVFxZkhpUWl5cjlWcFc5aTE2clc0RFp4bkhQc2hDdjg3RFZWeDlJMEk4VC0yM2ZrUFd2Tm0wdmgwOFJCQ1ZJaEVTVmNrWm5oM3o0OVRySUZiYmlMTEhETHR1WFB1eEtqanY2REhLYWVubDdiVnIxS2s0NG140gHuAUFVX3lxTE9IV1Q0TWoxZS1lcWFMRTVQVlNUOGJfWXhsdnowMGJMZ2ljR1pPSG90NVFtWmppZ3lvZVVsQWt0RkxtUmt2MjNiVUlLb1R4NGtYcWp3NFJOTWR5dUZmWkZybmptOHphQVdmMGtQMEpTSy1kenQ1cTA1QXdhMEVub0VwOHBlOEQwdmotWVY1X0hCQ2hVQWtuQXhtWWdrdnBxYktfWnYzLUJwMTlKYXZXbkFGeVU3REJxbkpJZ3BXYTZ1azM0WGhIbUJOdWV2Z2lFTWdHVVhicG5MMEtJb0FZdndxZlg2Vi1hMVlxZzI0c3c?oc=5</guid>
+      <pubDate>Mon, 28 Dec 2026 11:27:30 GMT</pubDate>
+      <category>数据中心</category>
+      <source url="https://news.google.com/">Times Now</source>
+      <description>电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。</description>
     </item>
     <item>
       <title>Epoch AI Estimates NVIDIA&apos;s AI Chips Use 6–9% of Global EUV Capacity, With HBM Behind About 60% of the Growth</title>
@@ -207,6 +216,15 @@
       <description>Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.</description>
     </item>
     <item>
+      <title>BitMEX Co-Founder Hayes Unveils Design Details for FLOP, an AI Inference-Specialized Blockchain</title>
+      <link>https://news.google.com/rss/articles/CBMidkFVX3lxTE45RTFkYktFLUNzelN6ZnFJQVlmOUtjbWdCbDllYXJocWhOVTQtRDV5dkthV2xpamg2am9uQ2lHRGd0S01QNFhaYW15aHd4aF9BQUd2UF9aX01kZUFUb1Y0RzVaSS1RZ3RhVG50LW00SUxEOEhDSGc?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMidkFVX3lxTE45RTFkYktFLUNzelN6ZnFJQVlmOUtjbWdCbDllYXJocWhOVTQtRDV5dkthV2xpamg2am9uQ2lHRGd0S01QNFhaYW15aHd4aF9BQUd2UF9aX01kZUFUb1Y0RzVaSS1RZ3RhVG50LW00SUxEOEhDSGc?oc=5</guid>
+      <pubDate>Sun, 27 Dec 2026 16:54:00 GMT</pubDate>
+      <category>推理与服务</category>
+      <source url="https://news.google.com/">BigGo Finance</source>
+      <description>模型服务效率、延迟与单位推理成本正在被重新定义。</description>
+    </item>
+    <item>
       <title>Hitachi Vantara gets closer to Hammerspace to sell more capable AI infrastructure</title>
       <link>https://www.blocksandfiles.com/data-management/2026/12/15/hitachi-vantara-gets-closer-to-hammerspace-to-sell-more-capable-ai-infrastructure/5316746</link>
       <guid isPermaLink="true">https://www.blocksandfiles.com/data-management/2026/12/15/hitachi-vantara-gets-closer-to-hammerspace-to-sell-more-capable-ai-infrastructure/5316746</guid>
@@ -252,28 +270,10 @@
       <description>PARTNER CONTENT: A new center of gravity</description>
     </item>
     <item>
-      <title>Morocco engages Orange Maroc on AI infrastructure, cloud computing and sovereign data hosting</title>
-      <link>https://news.google.com/rss/articles/CBMiywFBVV95cUxNTUNDMlNucG5MWHNLclFWVjMtanB2WDNwWlhLZUpMbjNieEpVSDFSZ3JNVXdkVk45b1gyNFpNOG5FS1g0cmNKNzBjYXlsUEo2bUVqcmw3VXdpczdTZ0VKR2pUUFdnZWFYdmxvYnpBb2VxSnBsYmE1WDg2eHBNNnhJQ2NMTzJfMWhaN3pIVTd5LUhFLTlZRGU5ZW9xV1lkckc5UUxQRk9NRWpWODRsMkdKbXFkT204ZDhnVGJjS2hGLUNoTmZ1UGVGaFQ0QQ?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiywFBVV95cUxNTUNDMlNucG5MWHNLclFWVjMtanB2WDNwWlhLZUpMbjNieEpVSDFSZ3JNVXdkVk45b1gyNFpNOG5FS1g0cmNKNzBjYXlsUEo2bUVqcmw3VXdpczdTZ0VKR2pUUFdnZWFYdmxvYnpBb2VxSnBsYmE1WDg2eHBNNnhJQ2NMTzJfMWhaN3pIVTd5LUhFLTlZRGU5ZW9xV1lkckc5UUxQRk9NRWpWODRsMkdKbXFkT204ZDhnVGJjS2hGLUNoTmZ1UGVGaFQ0QQ?oc=5</guid>
-      <pubDate>Sat, 26 Dec 2026 18:34:15 GMT</pubDate>
-      <category>云与平台</category>
-      <source url="https://news.google.com/">Tech Review Africa</source>
-      <description>平台层正在把稀缺算力变成更可调度、更可观测的生产资源。</description>
-    </item>
-    <item>
       <title>AWS top dog in North American public cloud object storage</title>
       <link>https://www.blocksandfiles.com/public-cloud/2026/12/22/aws-top-dog-in-north-american-public-cloud-object-storage/5317732</link>
       <guid isPermaLink="true">https://www.blocksandfiles.com/public-cloud/2026/12/22/aws-top-dog-in-north-american-public-cloud-object-storage/5317732</guid>
       <pubDate>Tue, 22 Dec 2026 16:59:00 GMT</pubDate>
-      <category>云与平台</category>
-      <source url="https://blocksandfiles.com/">Blocks &amp; Files</source>
-      <description>平台层正在把稀缺算力变成更可调度、更可观测的生产资源。</description>
-    </item>
-    <item>
-      <title>How did public storage businesses do this quarter?</title>
-      <link>https://www.blocksandfiles.com/flash/2026/12/21/how-did-public-storage-businesses-do-this-quarter/5317974</link>
-      <guid isPermaLink="true">https://www.blocksandfiles.com/flash/2026/12/21/how-did-public-storage-businesses-do-this-quarter/5317974</guid>
-      <pubDate>Mon, 21 Dec 2026 16:02:46 GMT</pubDate>
       <category>云与平台</category>
       <source url="https://blocksandfiles.com/">Blocks &amp; Files</source>
       <description>平台层正在把稀缺算力变成更可调度、更可观测的生产资源。</description>
