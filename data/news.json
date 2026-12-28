@@ -1,6 +1,6 @@
 {
   "version": 6,
-  "generatedAt": "2026-12-28T13:21:35.690Z",
+  "generatedAt": "2026-12-28T13:26:24.900Z",
   "latestPublishedAt": "2026-12-28T08:07:19.000Z",
   "siteUrl": "https://GJWu-zyx.github.io/ai-infra-daily",
   "stats": {
@@ -62,7 +62,7 @@
       "siteUrl": "https://developer.nvidia.com/blog/",
       "status": "ok",
       "fetched": 28,
-      "durationMs": 147
+      "durationMs": 212
     },
     {
       "id": "pytorch",
@@ -71,7 +71,7 @@
       "siteUrl": "https://pytorch.org/blog/",
       "status": "ok",
       "fetched": 10,
-      "durationMs": 30
+      "durationMs": 1033
     },
     {
       "id": "mlcommons",
@@ -80,7 +80,7 @@
       "siteUrl": "https://mlcommons.org/",
       "status": "ok",
       "fetched": 12,
-      "durationMs": 47
+      "durationMs": 193
     },
     {
       "id": "meta-engineering",
@@ -89,7 +89,7 @@
       "siteUrl": "https://engineering.fb.com/",
       "status": "ok",
       "fetched": 9,
-      "durationMs": 42
+      "durationMs": 198
     },
     {
       "id": "netflix-tech",
@@ -98,7 +98,7 @@
       "siteUrl": "https://netflixtechblog.com/",
       "status": "ok",
       "fetched": 10,
-      "durationMs": 39
+      "durationMs": 343
     },
     {
       "id": "aws-ml",
@@ -107,7 +107,7 @@
       "siteUrl": "https://aws.amazon.com/blogs/machine-learning/",
       "status": "ok",
       "fetched": 20,
-      "durationMs": 171
+      "durationMs": 280
     },
     {
       "id": "google-research",
@@ -116,7 +116,7 @@
       "siteUrl": "https://research.google/blog/",
       "status": "ok",
       "fetched": 24,
-      "durationMs": 56
+      "durationMs": 517
     },
     {
       "id": "jax",
@@ -125,7 +125,7 @@
       "siteUrl": "https://opensource.googleblog.com/search/label/JAX",
       "status": "ok",
       "fetched": 8,
-      "durationMs": 68
+      "durationMs": 657
     },
     {
       "id": "next-platform",
@@ -134,7 +134,7 @@
       "siteUrl": "https://www.nextplatform.com/",
       "status": "ok",
       "fetched": 20,
-      "durationMs": 73
+      "durationMs": 645
     },
     {
       "id": "semianalysis",
@@ -143,7 +143,7 @@
       "siteUrl": "https://semianalysis.com/",
       "status": "ok",
       "fetched": 10,
-      "durationMs": 174
+      "durationMs": 299
     },
     {
       "id": "serve-the-home",
@@ -152,7 +152,7 @@
       "siteUrl": "https://www.servethehome.com/",
       "status": "ok",
       "fetched": 6,
-      "durationMs": 74
+      "durationMs": 722
     },
     {
       "id": "blocks-files",
@@ -161,7 +161,7 @@
       "siteUrl": "https://blocksandfiles.com/",
       "status": "ok",
       "fetched": 16,
-      "durationMs": 91
+      "durationMs": 1272
     },
     {
       "id": "hf-blog",
@@ -170,7 +170,7 @@
       "siteUrl": "https://huggingface.co/blog",
       "status": "ok",
       "fetched": 24,
-      "durationMs": 85
+      "durationMs": 366
     },
     {
       "id": "openai",
@@ -179,7 +179,7 @@
       "siteUrl": "https://openai.com/news/",
       "status": "ok",
       "fetched": 14,
-      "durationMs": 227
+      "durationMs": 468
     },
     {
       "id": "deepmind",
@@ -188,7 +188,7 @@
       "siteUrl": "https://deepmind.google/discover/blog/",
       "status": "ok",
       "fetched": 14,
-      "durationMs": 80
+      "durationMs": 556
     },
     {
       "id": "cloudflare",
@@ -197,7 +197,7 @@
       "siteUrl": "https://blog.cloudflare.com/",
       "status": "ok",
       "fetched": 20,
-      "durationMs": 93
+      "durationMs": 572
     },
     {
       "id": "github-ai",
@@ -206,7 +206,7 @@
       "siteUrl": "https://github.blog/ai-and-ml/",
       "status": "ok",
       "fetched": 10,
-      "durationMs": 94
+      "durationMs": 547
     },
     {
       "id": "latent-space",
@@ -215,7 +215,7 @@
       "siteUrl": "https://www.latent.space/",
       "status": "ok",
       "fetched": 18,
-      "durationMs": 290
+      "durationMs": 698
     },
     {
       "id": "arxiv-infra",
@@ -224,7 +224,7 @@
       "siteUrl": "https://arxiv.org/list/cs.DC/recent",
       "status": "ok",
       "fetched": 35,
-      "durationMs": 101
+      "durationMs": 537
     },
     {
       "id": "github-releases",
@@ -233,7 +233,7 @@
       "siteUrl": "https://github.com/",
       "status": "ok",
       "fetched": 25,
-      "durationMs": 496
+      "durationMs": 3711
     },
     {
       "id": "hn-serving",
@@ -242,7 +242,7 @@
       "siteUrl": "https://news.ycombinator.com/",
       "status": "ok",
       "fetched": 60,
-      "durationMs": 119
+      "durationMs": 5968
     },
     {
       "id": "hn-training",
@@ -251,7 +251,7 @@
       "siteUrl": "https://news.ycombinator.com/",
       "status": "ok",
       "fetched": 60,
-      "durationMs": 133
+      "durationMs": 5112
     },
     {
       "id": "google-news-tech",
@@ -260,7 +260,7 @@
       "siteUrl": "https://news.google.com/",
       "status": "ok",
       "fetched": 55,
-      "durationMs": 129
+      "durationMs": 980
     }
   ],
   "stories": [

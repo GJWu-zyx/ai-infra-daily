@@ -6,7 +6,7 @@
     <atom:link href="https://GJWu-zyx.github.io/ai-infra-daily/feed.xml" rel="self" type="application/rss+xml" />
     <description>面向 AI Infra 工程师的每日中文技术解读：系统论文、开源版本、内核与推理优化、训练集群、网络存储和平台工程。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:21:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:26:24 GMT</lastBuildDate>
     <ttl>60</ttl>
     <item>
       <title>超越预填充解码：通过 TEPD 分解扩展开放权重多模态 LLM</title>
