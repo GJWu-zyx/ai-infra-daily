@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f3f4ef" />
+    <meta
+      name="description"
+      content="AI Infra Daily：每天自动整理全球 AI 基础设施、算力、推理、训练、数据中心与开源生态的重要动态。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="AI Infra Daily · 基础设施日报" />
+    <meta
+      property="og:description"
+      content="每天读懂算力、推理、训练、数据中心与开源生态的关键变化。"
+    />
+    <meta property="og:url" content="https://GJWu-zyx.github.io/" />
+    <link rel="canonical" href="https://GJWu-zyx.github.io/" />
+    <link rel="icon" href="./assets/brand/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link rel="alternate" type="application/rss+xml" title="AI Infra Daily RSS" href="./feed.xml" />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <title>AI Infra Daily · 基础设施日报</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#news-desk">跳到最新动态</a>
+
+    <div class="signal-strip" aria-label="站点状态">
+      <div class="signal-strip__inner">
+        <span class="signal-strip__label"><span class="status-dot" aria-hidden="true"></span>AUTO BRIEF</span>
+        <span>每日北京时间 08:30 自动更新</span>
+        <span class="signal-strip__divider" aria-hidden="true">/</span>
+        <span id="next-sync">下次同步时间计算中</span>
+        <span class="signal-strip__ticker" id="ticker-story" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="AI Infra Daily 首页">
+        <span class="brand__word">INFRA</span><span class="brand__slash">/</span><span class="brand__word">DAILY</span>
+      </a>
+      <div class="brand__descriptor">
+        <span>AI 基础设施日报</span>
+        <small>COMPUTE · MODELS · NETWORK · ENERGY</small>
+      </div>
+      <nav class="header-actions" aria-label="站点操作">
+        <a class="header-action" href="./feed.xml" target="_blank" rel="noopener">
+          <i data-lucide="rss" aria-hidden="true"></i>
+          <span>RSS</span>
+        </a>
+        <a class="header-action" href="#news-desk">
+          <i data-lucide="layout-grid" aria-hidden="true"></i>
+          <span>最新</span>
+        </a>
+        <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="切换深浅色主题">
+          <i data-lucide="moon" aria-hidden="true"></i>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="edition-band" aria-labelledby="page-title">
+        <div class="edition-band__copy">
+          <div class="eyebrow">
+            <span id="edition-date">VOL. ----</span>
+            <span class="eyebrow__separator" aria-hidden="true"></span>
+            <span id="updated-at">正在读取最新快照</span>
+          </div>
+          <h1 id="page-title">算力世界的<br /><em>每日信号。</em></h1>
+          <p class="edition-band__intro">
+            从芯片、模型服务到电力与网络，筛出真正影响 AI 基础设施走向的消息。
+          </p>
+        </div>
+
+        <div class="edition-stats" aria-label="今日收录概览">
+          <div class="edition-stat">
+            <span class="edition-stat__index">01</span>
+            <strong id="stat-stories">--</strong>
+            <span>今日精选</span>
+          </div>
+          <div class="edition-stat">
+            <span class="edition-stat__index">02</span>
+            <strong id="stat-fresh">--</strong>
+            <span>36 小时内</span>
+          </div>
+          <div class="edition-stat">
+            <span class="edition-stat__index">03</span>
+            <strong id="stat-sources">--</strong>
+            <span>在线信源</span>
+          </div>
+          <div class="edition-stat">
+            <span class="edition-stat__index">04</span>
+            <strong>08:30</strong>
+            <span>北京时间更新</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="featured" aria-label="今日焦点">
+        <article class="lead-story" id="lead-story">
+          <div class="media-frame lead-story__media" id="lead-media">
+            <div class="media-fallback" aria-hidden="true">
+              <span>AI INFRA</span>
+              <small>DAILY SIGNAL</small>
+            </div>
+          </div>
+          <div class="lead-story__copy">
+            <div class="story-meta">
+              <span class="category-tag" id="lead-category">头条</span>
+              <span id="lead-source">读取中</span>
+              <span aria-hidden="true">·</span>
+              <time id="lead-time"></time>
+            </div>
+            <h2 id="lead-title"><a href="#news-desk">正在整理今日头条…</a></h2>
+            <p class="lead-story__summary" id="lead-summary">
+              采集器正在从全球基础设施媒体、研究机构与开发者社区中筛选最新信号。
+            </p>
+            <div class="lead-lens">
+              <span>关注方向</span>
+              <p id="lead-lens">正在评估这条消息对算力供给、模型部署与工程效率的影响。</p>
+            </div>
+            <a class="read-link" id="lead-link" href="#news-desk">
+              阅读原文
+              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </article>
+
+        <aside class="top-stories" aria-label="焦点次条">
+          <div class="section-kicker">
+            <span>FOCUS / 02—05</span>
+            <span>编辑排序</span>
+          </div>
+          <ol class="top-stories__list" id="top-stories"></ol>
+        </aside>
+      </section>
+
+      <section class="signal-board" aria-labelledby="signal-title">
+        <div class="signal-board__pulse">
+          <div class="section-kicker section-kicker--inverse">
+            <span>DAILY PULSE</span>
+            <span>点击分类筛选</span>
+          </div>
+          <h2 id="signal-title">今日信号分布</h2>
+          <div class="pulse-list" id="category-pulse"></div>
+        </div>
+        <div class="signal-board__sources">
+          <div class="section-kicker section-kicker--inverse">
+            <span>SOURCE WATCH</span>
+            <span id="source-summary">同步中</span>
+          </div>
+          <div class="source-watch" id="source-watch" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="news-desk" id="news-desk" aria-labelledby="news-title">
+        <div class="news-desk__header">
+          <div>
+            <div class="eyebrow">
+              <span>LATEST INTELLIGENCE</span>
+              <span class="eyebrow__separator" aria-hidden="true"></span>
+              <span id="visible-count">0 条动态</span>
+            </div>
+            <h2 id="news-title">最新动态</h2>
+          </div>
+          <div class="view-controls" aria-label="列表控制">
+            <label class="search-box" for="story-search">
+              <i data-lucide="search" aria-hidden="true"></i>
+              <input
+                id="story-search"
+                type="search"
+                inputmode="search"
+                autocomplete="off"
+                placeholder="搜索 GPU、vLLM、电力、HBM…"
+              />
+              <button id="search-clear" type="button" aria-label="清空搜索" hidden>
+                <i data-lucide="x" aria-hidden="true"></i>
+              </button>
+            </label>
+            <div class="sort-control" role="group" aria-label="排序方式">
+              <button type="button" data-sort="score" aria-pressed="true">
+                <i data-lucide="sparkles" aria-hidden="true"></i>
+                综合
+              </button>
+              <button type="button" data-sort="date" aria-pressed="false">
+                <i data-lucide="clock-3" aria-hidden="true"></i>
+                最新
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-row">
+          <div class="category-filters" id="category-filters" role="group" aria-label="按分类筛选"></div>
+        </div>
+
+        <div class="story-grid" id="story-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span>NO SIGNAL</span>
+          <h3>没有匹配的动态</h3>
+          <p>换一个关键词，或清除当前筛选条件。</p>
+          <button class="button-primary" id="reset-filters" type="button">清除筛选</button>
+        </div>
+
+        <div class="load-more">
+          <button class="button-secondary" id="load-more" type="button">
+            <span>加载更多</span>
+            <i data-lucide="arrow-down" aria-hidden="true"></i>
+          </button>
+          <span id="load-status"></span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__brand">
+        <span class="brand__word">INFRA</span><span class="brand__slash">/</span><span class="brand__word">DAILY</span>
+        <p>一个自动更新的 AI 基础设施观察站。</p>
+      </div>
+      <div class="site-footer__notes">
+        <p>
+          标题与摘要来自原始发布方，本站自动筛选与归类，不保证完整性；重要决策请以原文为准。
+        </p>
+        <div class="site-footer__links">
+          <a href="https://github.com/GJWu-zyx/GJWu-zyx.github.io" target="_blank" rel="noopener">
+            <i data-lucide="github" aria-hidden="true"></i>
+            查看源码
+          </a>
+          <a href="./feed.xml" target="_blank" rel="noopener">
+            <i data-lucide="rss" aria-hidden="true"></i>
+            订阅 RSS
+          </a>
+          <span>UTC+8 · DAILY</span>
+        </div>
+      </div>
+    </footer>
+
+    <noscript>
+      <div class="noscript">这个页面需要启用 JavaScript 来加载每日新闻数据。</div>
+    </noscript>
+
+    <script src="./assets/vendor/lucide.min.js"></script>
+    <script type="module" src="./assets/js/app.js"></script>
+  </body>
+</html>

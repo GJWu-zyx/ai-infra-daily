@@ -1,0 +1,17 @@
+{
+  "name": "AI Infra Daily · 基础设施日报",
+  "short_name": "INFRA/DAILY",
+  "description": "每日自动整理的 AI 基础设施新闻与信号。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f4ef",
+  "theme_color": "#ff4f1f",
+  "icons": [
+    {
+      "src": "./assets/brand/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
