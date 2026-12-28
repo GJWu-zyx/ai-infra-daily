@@ -6,7 +6,7 @@
     <atom:link href="https://GJWu-zyx.github.io/ai-infra-daily/feed.xml" rel="self" type="application/rss+xml" />
     <description>每日自动整理的 AI 基础设施、算力、推理、训练与数据中心新闻。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 12:03:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:11:55 GMT</lastBuildDate>
     <ttl>60</ttl>
     <item>
       <title>SK海力士“HBM4E”开发完成并开始量产</title>
@@ -25,6 +25,15 @@
       <category>芯片与算力</category>
       <source url="https://news.google.com/">매일경제</source>
       <description>据매일경제报道，SK海力士利用八层芯片将HBM产量提高50%。该动态属于「芯片与算力」方向，加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。</description>
+    </item>
+    <item>
+      <title>液体冷却成为印度建设可持续人工智能基础设施的关键</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-a744364a510d</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-a744364a510d</guid>
+      <pubDate>Mon, 28 Dec 2026 11:27:30 GMT</pubDate>
+      <category>数据中心</category>
+      <source url="https://news.google.com/">Times Now</source>
+      <description>据Times Now报道，液体冷却成为印度建设可持续人工智能基础设施的关键。该动态属于「数据中心」方向，电力、散热与网络成为 AI 工厂选址和扩容速度的核心变量。</description>
     </item>
     <item>
       <title>Epoch AI 估计 NVIDIA 的 AI 芯片使用了全球 EUV 产能的 6-9%，其中 HBM 贡献了约 60% 的增长</title>
@@ -108,6 +117,15 @@
       <description>据The Next Platform报道，HBM 市场如何发展，AI 市场如何发展。该动态属于「芯片与算力」方向，加速器供给、内存带宽与互连能力仍是算力扩张的硬约束。</description>
     </item>
     <item>
+      <title>中国威恒启元融资数亿元人民币用于人工智能推理芯片</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-e72199dc9482</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-e72199dc9482</guid>
+      <pubDate>Mon, 28 Dec 2026 11:59:59 GMT</pubDate>
+      <category>推理与服务</category>
+      <source url="https://news.google.com/">Dealroom</source>
+      <description>据Dealroom报道，中国威恒启元融资数亿元人民币用于人工智能推理芯片。该动态属于「推理与服务」方向，模型服务效率、延迟与单位推理成本正在被重新定义。</description>
+    </item>
+    <item>
       <title>HBM市场：到2027年价格将上涨50-90%，Nvidia份额将下降</title>
       <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-50affb7ea4f1</link>
       <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-50affb7ea4f1</guid>
@@ -189,6 +207,15 @@
       <description>标准的预填充解码分解不足以为大规模的多模式大语言模型提供服务。以下是我们如何分解分词器和视觉编码器，以实现更高效的路由和更大的吞吐量。</description>
     </item>
     <item>
+      <title>BitMEX 联合创始人 Hayes 公布了 FLOP（人工智能推理专用区块链）的设计细节</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-954c37f7d423</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-954c37f7d423</guid>
+      <pubDate>Sun, 27 Dec 2026 16:54:00 GMT</pubDate>
+      <category>推理与服务</category>
+      <source url="https://news.google.com/">BigGo Finance</source>
+      <description>据BigGo Finance报道，BitMEX 联合创始人 Hayes 公布了 FLOP（人工智能推理专用区块链）的设计细节。该动态属于「推理与服务」方向，模型服务效率、延迟与单位推理成本正在被重新定义。</description>
+    </item>
+    <item>
       <title>Hitachi Vantara 与 Hammerspace 更接近，出售功能更强大的人工智能基础设施</title>
       <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-189e046fface</link>
       <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-189e046fface</guid>
@@ -250,33 +277,6 @@
       <category>云与平台</category>
       <source url="https://blocksandfiles.com/">Blocks &amp; Files</source>
       <description>据Blocks &amp; Files报道，AWS在北美公有云对象存储领域处于领先地位。该动态属于「云与平台」方向，平台层正在把稀缺算力变成更可调度、更可观测的生产资源。</description>
-    </item>
-    <item>
-      <title>公共存储业务本季度表现如何？</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-339e34c1186d</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-339e34c1186d</guid>
-      <pubDate>Mon, 21 Dec 2026 16:02:46 GMT</pubDate>
-      <category>云与平台</category>
-      <source url="https://blocksandfiles.com/">Blocks &amp; Files</source>
-      <description>据Blocks &amp; Files报道，公共存储业务本季度表现如何。该动态属于「云与平台」方向，平台层正在把稀缺算力变成更可调度、更可观测的生产资源。</description>
-    </item>
-    <item>
-      <title>Kioxia 轨道式 SSD：存储医生，治愈你自己</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-37d08220cfab</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-37d08220cfab</guid>
-      <pubDate>Mon, 21 Dec 2026 13:48:00 GMT</pubDate>
-      <category>云与平台</category>
-      <source url="https://blocksandfiles.com/">Blocks &amp; Files</source>
-      <description>据Blocks &amp; Files报道，Kioxia 轨道式 SSD：存储医生，治愈你自己。该动态属于「云与平台」方向，平台层正在把稀缺算力变成更可调度、更可观测的生产资源。</description>
-    </item>
-    <item>
-      <title>存储新闻行情 - 12 月 18 日</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-8a5c4c1eee72</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-8a5c4c1eee72</guid>
-      <pubDate>Fri, 18 Dec 2026 16:14:08 GMT</pubDate>
-      <category>云与平台</category>
-      <source url="https://blocksandfiles.com/">Blocks &amp; Files</source>
-      <description>据Blocks &amp; Files报道，存储新闻行情 - 12 月 18 日。该动态属于「云与平台」方向，平台层正在把稀缺算力变成更可调度、更可观测的生产资源。</description>
     </item>
   </channel>
 </rss>
