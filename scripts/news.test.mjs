@@ -35,6 +35,13 @@ test("penalizes funding and market stories for an engineering audience", () => {
   assert.ok(market < 10);
 });
 
+test("scores and filters Chinese engineering content", () => {
+  const infra = relevanceScore("蚂蚁联合平头哥完成多模态 MoE 推理优化，单卡吞吐显著提升");
+  const funding = relevanceScore("某大模型公司完成 5 亿元融资，估值创新高");
+  assert.ok(infra > 40);
+  assert.ok(funding < 10);
+});
+
 test("does not confuse unrelated HBM acronyms with high-bandwidth memory", () => {
   assert.ok(relevanceScore("HBM Nigeria trains 120 people in vocational skills") < 6);
   assert.ok(relevanceScore("SK hynix begins HBM4E memory production for AI chips") >= 20);
@@ -45,6 +52,7 @@ test("classifies common infrastructure subjects", () => {
   assert.equal(classifyStory("NCCL all-reduce and RDMA topology for GPU clusters"), "datacenter");
   assert.equal(classifyStory("Triton CUDA kernel doubles HBM memory bandwidth"), "compute");
   assert.equal(classifyStory("Distributed training cluster with checkpoint orchestration"), "training");
+  assert.equal(classifyStory("vLLM 推理框架通过 KV 缓存优化降低首 Token 延迟"), "inference");
 });
 
 test("extracts safe feed images", () => {

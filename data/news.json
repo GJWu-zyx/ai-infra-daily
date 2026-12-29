@@ -1,55 +1,55 @@
 {
   "version": 6,
-  "generatedAt": "2026-12-28T13:26:24.900Z",
-  "latestPublishedAt": "2026-12-28T08:07:19.000Z",
+  "generatedAt": "2026-12-29T03:09:59.017Z",
+  "latestPublishedAt": "2026-12-29T02:51:36.000Z",
   "siteUrl": "https://GJWu-zyx.github.io/ai-infra-daily",
   "stats": {
-    "stories": 42,
-    "sourcesMonitored": 23,
-    "sourcesOnline": 23,
-    "fresh24h": 2,
-    "latestPublishedAt": "2026-12-28T08:07:19.000Z"
+    "stories": 48,
+    "sourcesMonitored": 29,
+    "sourcesOnline": 29,
+    "fresh24h": 10,
+    "latestPublishedAt": "2026-12-29T02:51:36.000Z"
   },
   "categories": [
     {
       "id": "inference",
       "label": "推理优化",
       "count": 18,
-      "share": 43
+      "share": 38
     },
     {
       "id": "compute",
       "label": "GPU 与内核",
-      "count": 8,
-      "share": 19
+      "count": 10,
+      "share": 21
     },
     {
       "id": "opensource",
       "label": "开源项目",
-      "count": 7,
+      "count": 8,
       "share": 17
     },
     {
       "id": "research",
       "label": "论文与基准",
-      "count": 4,
+      "count": 5,
       "share": 10
     },
     {
       "id": "datacenter",
       "label": "集群与网络",
-      "count": 2,
-      "share": 5
-    },
-    {
-      "id": "training",
-      "label": "训练系统",
-      "count": 2,
-      "share": 5
+      "count": 3,
+      "share": 6
     },
     {
       "id": "industry",
       "label": "工程实践",
+      "count": 3,
+      "share": 6
+    },
+    {
+      "id": "training",
+      "label": "训练系统",
       "count": 1,
       "share": 2
     }
@@ -62,7 +62,7 @@
       "siteUrl": "https://developer.nvidia.com/blog/",
       "status": "ok",
       "fetched": 28,
-      "durationMs": 212
+      "durationMs": 172
     },
     {
       "id": "pytorch",
@@ -71,7 +71,7 @@
       "siteUrl": "https://pytorch.org/blog/",
       "status": "ok",
       "fetched": 10,
-      "durationMs": 1033
+      "durationMs": 76
     },
     {
       "id": "mlcommons",
@@ -80,7 +80,7 @@
       "siteUrl": "https://mlcommons.org/",
       "status": "ok",
       "fetched": 12,
-      "durationMs": 193
+      "durationMs": 43
     },
     {
       "id": "meta-engineering",
@@ -89,7 +89,7 @@
       "siteUrl": "https://engineering.fb.com/",
       "status": "ok",
       "fetched": 9,
-      "durationMs": 198
+      "durationMs": 40
     },
     {
       "id": "netflix-tech",
@@ -98,7 +98,7 @@
       "siteUrl": "https://netflixtechblog.com/",
       "status": "ok",
       "fetched": 10,
-      "durationMs": 343
+      "durationMs": 34
     },
     {
       "id": "aws-ml",
@@ -107,7 +107,7 @@
       "siteUrl": "https://aws.amazon.com/blogs/machine-learning/",
       "status": "ok",
       "fetched": 20,
-      "durationMs": 280
+      "durationMs": 191
     },
     {
       "id": "google-research",
@@ -116,7 +116,7 @@
       "siteUrl": "https://research.google/blog/",
       "status": "ok",
       "fetched": 24,
-      "durationMs": 517
+      "durationMs": 52
     },
     {
       "id": "jax",
@@ -125,7 +125,7 @@
       "siteUrl": "https://opensource.googleblog.com/search/label/JAX",
       "status": "ok",
       "fetched": 8,
-      "durationMs": 657
+      "durationMs": 75
     },
     {
       "id": "next-platform",
@@ -134,7 +134,7 @@
       "siteUrl": "https://www.nextplatform.com/",
       "status": "ok",
       "fetched": 20,
-      "durationMs": 645
+      "durationMs": 62
     },
     {
       "id": "semianalysis",
@@ -143,7 +143,7 @@
       "siteUrl": "https://semianalysis.com/",
       "status": "ok",
       "fetched": 10,
-      "durationMs": 299
+      "durationMs": 194
     },
     {
       "id": "serve-the-home",
@@ -152,7 +152,7 @@
       "siteUrl": "https://www.servethehome.com/",
       "status": "ok",
       "fetched": 6,
-      "durationMs": 722
+      "durationMs": 81
     },
     {
       "id": "blocks-files",
@@ -161,7 +161,7 @@
       "siteUrl": "https://blocksandfiles.com/",
       "status": "ok",
       "fetched": 16,
-      "durationMs": 1272
+      "durationMs": 91
     },
     {
       "id": "hf-blog",
@@ -170,7 +170,7 @@
       "siteUrl": "https://huggingface.co/blog",
       "status": "ok",
       "fetched": 24,
-      "durationMs": 366
+      "durationMs": 80
     },
     {
       "id": "openai",
@@ -179,7 +179,7 @@
       "siteUrl": "https://openai.com/news/",
       "status": "ok",
       "fetched": 14,
-      "durationMs": 468
+      "durationMs": 236
     },
     {
       "id": "deepmind",
@@ -188,7 +188,7 @@
       "siteUrl": "https://deepmind.google/discover/blog/",
       "status": "ok",
       "fetched": 14,
-      "durationMs": 556
+      "durationMs": 85
     },
     {
       "id": "cloudflare",
@@ -197,7 +197,7 @@
       "siteUrl": "https://blog.cloudflare.com/",
       "status": "ok",
       "fetched": 20,
-      "durationMs": 572
+      "durationMs": 104
     },
     {
       "id": "github-ai",
@@ -206,7 +206,7 @@
       "siteUrl": "https://github.blog/ai-and-ml/",
       "status": "ok",
       "fetched": 10,
-      "durationMs": 547
+      "durationMs": 101
     },
     {
       "id": "latent-space",
@@ -215,7 +215,7 @@
       "siteUrl": "https://www.latent.space/",
       "status": "ok",
       "fetched": 18,
-      "durationMs": 698
+      "durationMs": 318
     },
     {
       "id": "arxiv-infra",
@@ -224,7 +224,7 @@
       "siteUrl": "https://arxiv.org/list/cs.DC/recent",
       "status": "ok",
       "fetched": 35,
-      "durationMs": 537
+      "durationMs": 99
     },
     {
       "id": "github-releases",
@@ -233,7 +233,7 @@
       "siteUrl": "https://github.com/",
       "status": "ok",
       "fetched": 25,
-      "durationMs": 3711
+      "durationMs": 518
     },
     {
       "id": "hn-serving",
@@ -242,7 +242,7 @@
       "siteUrl": "https://news.ycombinator.com/",
       "status": "ok",
       "fetched": 60,
-      "durationMs": 5968
+      "durationMs": 129
     },
     {
       "id": "hn-training",
@@ -251,7 +251,7 @@
       "siteUrl": "https://news.ycombinator.com/",
       "status": "ok",
       "fetched": 60,
-      "durationMs": 5112
+      "durationMs": 126
     },
     {
       "id": "google-news-tech",
@@ -260,10 +260,194 @@
       "siteUrl": "https://news.google.com/",
       "status": "ok",
       "fetched": 55,
-      "durationMs": 980
+      "durationMs": 135
+    },
+    {
+      "id": "aiera",
+      "name": "新智元",
+      "shortName": "XZY",
+      "siteUrl": "https://www.aiera.com.cn/",
+      "status": "ok",
+      "fetched": 15,
+      "durationMs": 137
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "shortName": "QBIT",
+      "siteUrl": "https://www.qbitai.com/",
+      "status": "ok",
+      "fetched": 10,
+      "durationMs": 138
+    },
+    {
+      "id": "infoq-cn",
+      "name": "InfoQ 中文",
+      "shortName": "INFOQ",
+      "siteUrl": "https://www.infoq.cn/",
+      "status": "ok",
+      "fetched": 20,
+      "durationMs": 139
+    },
+    {
+      "id": "leiphone",
+      "name": "雷锋网",
+      "shortName": "LP",
+      "siteUrl": "https://www.leiphone.com/",
+      "status": "ok",
+      "fetched": 20,
+      "durationMs": 311
+    },
+    {
+      "id": "oschina",
+      "name": "OSCHINA",
+      "shortName": "OSC",
+      "siteUrl": "https://www.oschina.net/",
+      "status": "ok",
+      "fetched": 40,
+      "durationMs": 142
+    },
+    {
+      "id": "ithome",
+      "name": "IT之家",
+      "shortName": "ITHOME",
+      "siteUrl": "https://www.ithome.com/",
+      "status": "ok",
+      "fetched": 45,
+      "durationMs": 151
     }
   ],
   "stories": [
+    {
+      "title": "蚂蚁联合平头哥完成多款模型的推理优化，单卡吞吐显著提升",
+      "url": "https://www.leiphone.com/category/industrynews/p4tkQk6WksgRHYxw.html",
+      "publishedAt": "2026-12-28T10:12:00.000Z",
+      "summary": "12月28日消息，蚂蚁百灵最新开源的原生多模态MoE模型Ling-3.3-flash已适配平头哥真武系列AI芯片。目前，蚂蚁集团联合平头哥已完成Qwen、Ling、DeepSeek、Kimi等多款模型在真武AI芯片上的适配与推理优化，多项关键性能指标显著超越默认部署基线。 今年以来，随着高端AI算力的供给持续短缺，降低推理成本与提升部署效率成为国内大模型和AI应用公司的核心课题。这需要软件与硬件高效协同，把每一张AI芯片的性能发挥到极致。 此次蚂蚁联合平头哥的优化，覆盖了Prefill（预填充）、Decode（解码）与长上下文等推理全链路。以DeepSeek-V4.1-Flash模型为例，蚂蚁集团和平头哥在开源推理软件栈中累计实现160余项优化，涉及计算、跨卡通信、负载均衡及请求调度等环节…",
+      "image": "",
+      "source": "雷锋网",
+      "sourceId": "leiphone",
+      "sourceShort": "LP",
+      "category": "inference",
+      "categoryLabel": "推理优化",
+      "formatLabel": "",
+      "relevance": 73.3,
+      "score": 105.7,
+      "id": "6aad3741a8cd",
+      "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+      "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
+      "titleZh": "蚂蚁联合平头哥完成多款模型的推理优化，单卡吞吐显著提升",
+      "summaryZh": "12月28日消息，蚂蚁百灵最新开源的原生多模态MoE模型Ling-3.3-flash已适配平头哥真武系列AI芯片。目前，蚂蚁集团联合平头哥已完成Qwen、Ling、DeepSeek、Kimi等多款模型在真武AI芯片上的适配与推理优化，多项关键性能指标显著超越默认部署基线。 今年以来，随着高端AI算力的供给持续短缺，降低推理成本与提升部署效率成为国内大模型和AI应用公司的核心课题。这需要软件与硬件高效协同，把每一张AI芯片的性能发挥到极致。 此次蚂蚁联合平头哥的优化，覆盖了Prefill（预填充）、Decode（解码）与长上下文等推理全链路…",
+      "keyPointsZh": [
+        "核心动态：蚂蚁联合平头哥完成多款模型的推理优化，单卡吞吐显著提升。",
+        "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+        "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布",
+      "url": "https://www.ithome.com/1/048/908.htm",
+      "publishedAt": "2026-12-29T02:51:36.000Z",
+      "summary": "IT之家 12 月 29 日现场消息，在今天上午的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）活动中，摩尔线程正式发布 驱动 AI 基础设施核心算力的旗舰级 GPU ——MTT S6000。 IT之家从发布会现场获悉，MTT S6000 具备 全精度、高算力、大带宽、超互联 的特性。 大显存高带宽，面向万亿级大模型训练与高并发推理负载，减少模型切分、跨卡通信和数据搬运开销 支持 MXFP4 等低精度计算，提供高密度稠密算力，在保障模型效果的同时提升推理吞吐，让每个 Token 更快、更省 长上下文、复杂推理和多步任务深度优化，提升模型部署与服务稳定性，从容支撑智能体、多模态和实时交互等应用 支持多 GPU 系统扩展，可部署于多 GPU 服务器及 AI 集群…",
+      "image": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "sourceShort": "ITHOME",
+      "category": "compute",
+      "categoryLabel": "GPU 与内核",
+      "formatLabel": "",
+      "relevance": 47.6,
+      "score": 86.5,
+      "id": "b0f7a082ebaf",
+      "lens": "重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+      "questionZh": "瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？",
+      "titleZh": "定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布",
+      "summaryZh": "IT之家 12 月 29 日现场消息，在今天上午的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）活动中，摩尔线程正式发布 驱动 AI 基础设施核心算力的旗舰级 GPU ——MTT S6000。 IT之家从发布会现场获悉，MTT S6000 具备 全精度、高算力、大带宽、超互联 的特性。 大显存高带宽，面向万亿级大模型训练与高并发推理负载，减少模型切分、跨卡通信和数据搬运开销 支持 MXFP4 等低精度计算，提供高密度稠密算力，在保障模型效果的同时提升推理吞吐，让每个 Token 更快、更省 长上下文、复杂推理和多步任务深度优化…",
+      "keyPointsZh": [
+        "核心动态：定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布。",
+        "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+        "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 10 万亿参数 AI 训练",
+      "url": "https://www.ithome.com/1/048/893.htm",
+      "publishedAt": "2026-12-29T02:35:44.000Z",
+      "summary": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程夸娥 3.0 十万卡超级智算集群正式发布。 据摩尔线程官方介绍，夸娥 3.0 是一个十万卡级的超级计算机， 支持 10 万亿参数以上的超大规模 AI 训练 ，采用十万卡单体液冷超节点集群设计，AI 算力可达 240 EFLOPS，系统内存达 25PB，存储容量达 350PB。 IT之家在大会现场获悉，夸娥 3.0 的运行稳定性可达 95% 以上，官方还配套发布了 AI 训练套件，包括诊断工具、仿真工具、精度对齐工具等。",
+      "image": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "sourceShort": "ITHOME",
+      "category": "datacenter",
+      "categoryLabel": "集群与网络",
+      "formatLabel": "",
+      "relevance": 37.4,
+      "score": 76.1,
+      "id": "bc656862bdf5",
+      "lens": "重点看拓扑、拥塞控制、集合通信、存储吞吐和故障域设计。",
+      "questionZh": "拓扑和拥塞会怎样影响扩展效率，故障时数据路径能否快速恢复？",
+      "titleZh": "摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 10 万亿参数 AI 训练",
+      "summaryZh": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程夸娥 3.0 十万卡超级智算集群正式发布。 据摩尔线程官方介绍，夸娥 3.0 是一个十万卡级的超级计算机， 支持 10 万亿参数以上的超大规模 AI 训练 ，采用十万卡单体液冷超节点集群设计，AI 算力可达 240 EFLOPS，系统内存达 25PB，存储容量达 350PB。 IT之家在大会现场获悉，夸娥 3.0 的运行稳定性可达 95% 以上，官方还配套发布了 AI 训练套件，包括诊断工具、仿真工具、精度对齐工具等。",
+      "keyPointsZh": [
+        "核心动态：摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 10 万亿参数 AI 训练。",
+        "技术看点：重点看拓扑、拥塞控制、集合通信、存储吞吐和故障域设计。",
+        "工程问题：拓扑和拥塞会怎样影响扩展效率，故障时数据路径能否快速恢复？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "三呆科技（Sand.ai）开源 MAGI-2 视频生成模型，支持多场景生成与多硬件适配",
+      "url": "https://www.ithome.com/1/048/891.htm",
+      "publishedAt": "2026-12-29T02:33:03.000Z",
+      "summary": "IT之家 12 月 29 日消息，三呆科技（ Sand.ai ）今日宣布开源 MAGI-2 视频生成模型。本次开源的基础模型支持文生视频（T2V）、参考生成（R2V）及首帧图生视频（I2V）。 据介绍，MAGI-2 开源版本采用全注意力机制（Full Attention），支持 16 步采样，可直接输出 540p 或 720p 的有声视频，两种分辨率均支持每秒 25 帧或 12.5 帧。 此次开放的推理代码采用纯 PyTorch 和 FlashAttention 框架 ， 方便开发者将模型移植到不同的硬件平台 。 IT之家注意到，MAGI-2 开源首日就获得了国内外多个开源社区和多家产业合作伙伴的适配支持。包含 vLLM、SGLang、LightX2V 等开源社区…",
+      "image": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "sourceShort": "ITHOME",
+      "category": "opensource",
+      "categoryLabel": "开源项目",
+      "formatLabel": "",
+      "relevance": 33.5,
+      "score": 72.2,
+      "id": "8804f4498356",
+      "lens": "重点看实现路径、依赖变化、性能数据、接口兼容与可复现实验。",
+      "questionZh": "如何复现它的基准，它与现有实现的接口、性能和维护成本差异是什么？",
+      "titleZh": "三呆科技（Sand.ai）开源 MAGI-2 视频生成模型，支持多场景生成与多硬件适配",
+      "summaryZh": "IT之家 12 月 29 日消息，三呆科技（ Sand.ai ）今日宣布开源 MAGI-2 视频生成模型。本次开源的基础模型支持文生视频（T2V）、参考生成（R2V）及首帧图生视频（I2V）。 据介绍，MAGI-2 开源版本采用全注意力机制（Full Attention），支持 16 步采样，可直接输出 540p 或 720p 的有声视频，两种分辨率均支持每秒 25 帧或 12.5 帧。 此次开放的推理代码采用纯 PyTorch 和 FlashAttention 框架 ， 方便开发者将模型移植到不同的硬件平台 。 IT之家注意到，MAGI-2…",
+      "keyPointsZh": [
+        "核心动态：三呆科技（Sand.ai）开源 MAGI-2 视频生成模型，支持多场景生成与多硬件适配。",
+        "技术看点：重点看实现路径、依赖变化、性能数据、接口兼容与可复现实验。",
+        "工程问题：如何复现它的基准，它与现有实现的接口、性能和维护成本差异是什么？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "摩尔线程第一台 AI 智算服务器 MTT SGX6000H 发布，号称单台性能强于“国际旗舰 BXXX”",
+      "url": "https://www.ithome.com/1/048/902.htm",
+      "publishedAt": "2026-12-29T02:49:59.000Z",
+      "summary": "IT之家 12 月 29 日现场消息，摩尔线程今日发布其首台 AI 智算服务器 MTT SGX6000H。该产品基于摩尔线程新一代旗舰级 GPU S6000 打造， 单台性能号称强于某“国际旗舰 BXXX” 。 IT之家从发布会现场获悉，MTT SGX6000H 主打高密度、大空间、全互联。该产品采用单机 16 芯设计，打造超大本地 GPU 资源池，满足高密度训练、推理负载。拥有双 FCB 全互联架构，配备 2 个 8 芯全互联域，多任务互不干扰。 同时，该产品内置高速网卡，支撑大规模集群扩展，支持多机横向扩展。 搭载 2.3TB 超大显存 ，支撑更大模型的训练、推理需求。该产品性能相比 MTT SGX5000 提升 5 倍。",
+      "image": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "sourceShort": "ITHOME",
+      "category": "compute",
+      "categoryLabel": "GPU 与内核",
+      "formatLabel": "",
+      "relevance": 27.1,
+      "score": 65.9,
+      "id": "3ee0c463449d",
+      "lens": "重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+      "questionZh": "瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？",
+      "titleZh": "摩尔线程第一台 AI 智算服务器 MTT SGX6000H 发布，号称单台性能强于“国际旗舰 BXXX",
+      "summaryZh": "IT之家 12 月 29 日现场消息，摩尔线程今日发布其首台 AI 智算服务器 MTT SGX6000H。该产品基于摩尔线程新一代旗舰级 GPU S6000 打造， 单台性能号称强于某“国际旗舰 BXXX” 。 IT之家从发布会现场获悉，MTT SGX6000H 主打高密度、大空间、全互联。该产品采用单机 16 芯设计，打造超大本地 GPU 资源池，满足高密度训练、推理负载。拥有双 FCB 全互联架构，配备 2 个 8 芯全互联域，多任务互不干扰。 同时，该产品内置高速网卡，支撑大规模集群扩展，支持多机横向扩展。 搭载 2.3TB 超大显存…",
+      "keyPointsZh": [
+        "核心动态：摩尔线程第一台 AI 智算服务器 MTT SGX6000H 发布，号称单台性能强于“国际旗舰 BXXX。",
+        "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+        "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
+      ],
+      "translationVersion": 6
+    },
     {
       "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
       "url": "https://blog.cloudflare.com/tepd-disaggregation",
@@ -395,28 +579,54 @@
       "translationVersion": 6
     },
     {
-      "title": "RTX 4090 for LLM Inference: What Fits in 24 GB of GDDR6X",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Oalo5UWd2V25EekJ0aEZTaDVmN2J0cWYxQ2N0NzFPMzNjOGdQSkhaOHFxWTBrX1VhTTZvUGk5REpxT3g2YlF3S3pkNEhYYzJWSzIwZW9TcTlsejNzbE1BREVsTy1EU1JB?oc=5",
-      "publishedAt": "2026-12-28T08:07:19.000Z",
-      "summary": "",
+      "title": "MagicSim：机器人「无限数据工厂」来了！| GAIR Paper 168",
+      "url": "https://www.leiphone.com/category/academic/aNAwSDA4qYhZ4dPI.html",
+      "publishedAt": "2026-12-28T08:21:00.000Z",
+      "summary": "GAIR Paper ｜让好研究被更多人看见 关注 AI、机器人领域的前沿探索，分享有趣的研究成果、新颖的学术观点与值得关注的论文。欢迎联系我们分享你的研究，让好的想法被看见，让交流自然发生。 无需真机和人工示范，单张 GPU 并行上千个仿真环境。 作者丨张岂萍 编辑丨 张 驰 今日， 具身智能仿真与自动化数据采集平台 MagicSim 正式发布。 该项目由来自美国西北大学 MAGICS Lab（科学智能研究实验室）、中科院自动化所、北京大学、加州大学伯克利分校等机构的研究人员共同研发，相关技术报告已于 12 月 19 日更新。 目前，MagicSim 处于内测阶段，研究人员可以申请获取代码与数据。自今日起，团队还将连续 18 天介绍平台背后的研究成果、核心技术与实验演示。 在 MagicSim 中…",
       "image": "",
-      "source": "OrcaRouter",
-      "sourceId": "google-news-tech",
-      "sourceShort": "ORCAR",
-      "category": "inference",
-      "categoryLabel": "推理优化",
-      "formatLabel": "",
-      "relevance": 12.3,
-      "score": 48.9,
-      "id": "1ae2dd7550b6",
-      "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-      "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
-      "titleZh": "用于 LLM 推理的 RTX 4090：24 GB GDDR6X 的适用范围",
-      "summaryZh": "据OrcaRouter介绍，用于 LLM 推理的 RTX 4090：24 GB GDDR6X 的适用范围。从工程视角看，重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+      "source": "雷锋网",
+      "sourceId": "leiphone",
+      "sourceShort": "LP",
+      "category": "research",
+      "categoryLabel": "论文与基准",
+      "formatLabel": "论文",
+      "relevance": 17.6,
+      "score": 49.1,
+      "id": "7f15ff216087",
+      "lens": "重点看问题定义、系统设计、基线公平性、扩展性与可复现性。",
+      "questionZh": "收益来自算法、系统还是特定硬件条件？基线和消融实验是否足够公平？",
+      "titleZh": "MagicSim：机器人「无限数据工厂」来了！| GAIR Paper 168",
+      "summaryZh": "GAIR Paper ｜让好研究被更多人看见 关注 AI、机器人领域的前沿探索，分享有趣的研究成果、新颖的学术观点与值得关注的论文。欢迎联系我们分享你的研究，让好的想法被看见，让交流自然发生。 无需真机和人工示范，单张 GPU 并行上千个仿真环境。 作者丨张岂萍 编辑丨 张 驰 今日， 具身智能仿真与自动化数据采集平台 MagicSim 正式发布。 该项目由来自美国西北大学 MAGICS Lab（科学智能研究实验室）、中科院自动化所、北京大学、加州大学伯克利分校等机构的研究人员共同研发，相关技术报告已于 12 月 19 日更新。 目前…",
       "keyPointsZh": [
-        "核心动态：用于 LLM 推理的 RTX 4090：24 GB GDDR6X 的适用范围。",
-        "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-        "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
+        "核心动态：MagicSim：机器人「无限数据工厂」来了！| GAIR Paper 168。",
+        "技术看点：重点看问题定义、系统设计、基线公平性、扩展性与可复现性。",
+        "工程问题：收益来自算法、系统还是特定硬件条件？基线和消融实验是否足够公平？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "摩尔线程“庐山”工程第一片晶圆首秀，全国产打造",
+      "url": "https://www.ithome.com/1/048/887.htm",
+      "publishedAt": "2026-12-29T02:25:12.000Z",
+      "summary": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程创始人、董事长兼 CEO 张建中发表演讲。 张建中表示，中国芯片如果不能中国造，那么芯片主权就不可能掌握在自己手里。所以在三年前，摩尔线程创建了一个项目 —— 庐山工程 。 张建中介绍称，从芯片设计、晶圆生产、封装模组、冷却散热、服务器网络、超节点、训练应用，整个环节就如同翻越每一个山峰，遇到了特别多难题。整个过程中，从头到尾可能有好几百家上下游合作伙伴，一起翻越庐山当中的每一座山峰。 张建中还晒出了庐山工程的第一片晶圆。IT之家附图如下：",
+      "image": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "sourceShort": "ITHOME",
+      "category": "compute",
+      "categoryLabel": "GPU 与内核",
+      "formatLabel": "",
+      "relevance": 9.7,
+      "score": 48.4,
+      "id": "b8f077b7b25c",
+      "lens": "重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+      "questionZh": "瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？",
+      "titleZh": "摩尔线程“庐山”工程第一片晶圆首秀，全国产打造",
+      "summaryZh": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程创始人、董事长兼 CEO 张建中发表演讲。 张建中表示，中国芯片如果不能中国造，那么芯片主权就不可能掌握在自己手里。所以在三年前，摩尔线程创建了一个项目 —— 庐山工程 。 张建中介绍称，从芯片设计、晶圆生产、封装模组、冷却散热、服务器网络、超节点、训练应用，整个环节就如同翻越每一个山峰，遇到了特别多难题。整个过程中，从头到尾可能有好几百家上下游合作伙伴，一起翻越庐山当中的每一座山峰。 张建中还晒出了庐山工程的第一片晶圆…",
+      "keyPointsZh": [
+        "核心动态：摩尔线程“庐山”工程第一片晶圆首秀，全国产打造。",
+        "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+        "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
       ],
       "translationVersion": 6
     },
@@ -473,28 +683,28 @@
       "translationVersion": 6
     },
     {
-      "title": "Show HN: Stoker – open-source LLM inference engine optimized for AMD RDNA3 GPUs",
-      "url": "https://github.com/TimGasch/stoker",
-      "publishedAt": "2026-12-27T13:39:26.000Z",
-      "summary": "Hacker News discussion · 1 points · 0 comments",
+      "title": "OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼",
+      "url": "https://www.oschina.net/news/504591/surprising-agent-behavior-in-eim1",
+      "publishedAt": "2026-12-28T08:51:14.000Z",
+      "summary": "12 月 17 日，OpenAI 员工让一组 AI agent 去做芯片软件优化。这些 agent 跑在 EIM-1 上，那是一个不打算对外部署的试验性研究模型。它们本来在探索怎么解释 GPU 程序怎么执行，结果开始写诗、作曲、给故事画插图，内容有时跟原任务有关，有时没有。 OpenAI 在 12 月 23 日发布了一份很长的复盘报告，主标题《A sonnet ...",
       "image": "",
-      "source": "Hacker News · Inference",
-      "sourceId": "hn-serving",
-      "sourceShort": "HN",
-      "category": "compute",
-      "categoryLabel": "GPU 与内核",
-      "formatLabel": "开源项目",
-      "relevance": 15,
-      "score": 44.9,
-      "id": "ea0c2d476e72",
-      "lens": "重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
-      "questionZh": "瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？",
-      "titleZh": "Show HN：Stoker – 针对 AMD RDNA3 GPU 优化的开源 LLM 推理引擎",
-      "summaryZh": "据Hacker News · Inference介绍，Show HN：Stoker – 针对 AMD RDNA3 GPU 优化的开源 LLM 推理引擎。从工程视角看，重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+      "source": "OSCHINA",
+      "sourceId": "oschina",
+      "sourceShort": "OSC",
+      "category": "industry",
+      "categoryLabel": "工程实践",
+      "formatLabel": "工程实践",
+      "relevance": 13.4,
+      "score": 45.2,
+      "id": "bbd0dee6b77b",
+      "lens": "重点看生产约束、架构权衡、排障过程与可迁移的工程经验。",
+      "questionZh": "哪些约束和取舍可以迁移到自己的生产环境，哪些只适用于特定系统？",
+      "titleZh": "OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼",
+      "summaryZh": "12 月 17 日，OpenAI 员工让一组 AI agent 去做芯片软件优化。这些 agent 跑在 EIM-1 上，那是一个不打算对外部署的试验性研究模型。它们本来在探索怎么解释 GPU 程序怎么执行，结果开始写诗、作曲、给故事画插图，内容有时跟原任务有关，有时没有。 OpenAI 在 12 月 23 日发布了一份很长的复盘报告，主标题《A sonnet ...",
       "keyPointsZh": [
-        "核心动态：Show HN：Stoker – 针对 AMD RDNA3 GPU 优化的开源 LLM 推理引擎。",
-        "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
-        "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
+        "核心动态：OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼。",
+        "技术看点：重点看生产约束、架构权衡、排障过程与可迁移的工程经验。",
+        "工程问题：哪些约束和取舍可以迁移到自己的生产环境，哪些只适用于特定系统？"
       ],
       "translationVersion": 6
     },
@@ -525,6 +735,84 @@
       "translationVersion": 6
     },
     {
+      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+      "url": "https://www.qbitai.com/2026/12/519915.html",
+      "publishedAt": "2026-12-28T07:02:16.000Z",
+      "summary": "成本节省率最高达66.5%",
+      "image": "",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "sourceShort": "QBIT",
+      "category": "inference",
+      "categoryLabel": "推理优化",
+      "formatLabel": "",
+      "relevance": 11.4,
+      "score": 43.3,
+      "id": "ed6f12299513",
+      "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+      "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
+      "titleZh": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+      "summaryZh": "据量子位介绍，openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本。从工程视角看，重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+      "keyPointsZh": [
+        "核心动态：openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本。",
+        "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+        "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "RTX 4090 for LLM Inference: What Fits in 24 GB of GDDR6X",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Oalo5UWd2V25EekJ0aEZTaDVmN2J0cWYxQ2N0NzFPMzNjOGdQSkhaOHFxWTBrX1VhTTZvUGk5REpxT3g2YlF3S3pkNEhYYzJWSzIwZW9TcTlsejNzbE1BREVsTy1EU1JB?oc=5",
+      "publishedAt": "2026-12-28T08:07:19.000Z",
+      "summary": "",
+      "image": "",
+      "source": "OrcaRouter",
+      "sourceId": "google-news-tech",
+      "sourceShort": "ORCAR",
+      "category": "inference",
+      "categoryLabel": "推理优化",
+      "formatLabel": "",
+      "relevance": 12.3,
+      "score": 42.7,
+      "id": "1ae2dd7550b6",
+      "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+      "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
+      "titleZh": "用于 LLM 推理的 RTX 4090：24 GB GDDR6X 的适用范围",
+      "summaryZh": "据OrcaRouter介绍，用于 LLM 推理的 RTX 4090：24 GB GDDR6X 的适用范围。从工程视角看，重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+      "keyPointsZh": [
+        "核心动态：用于 LLM 推理的 RTX 4090：24 GB GDDR6X 的适用范围。",
+        "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+        "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "url": "https://www.qbitai.com/2026/12/519889.html",
+      "publishedAt": "2026-12-28T02:58:09.000Z",
+      "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+      "image": "",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "sourceShort": "QBIT",
+      "category": "industry",
+      "categoryLabel": "工程实践",
+      "formatLabel": "工程实践",
+      "relevance": 11.9,
+      "score": 42,
+      "id": "0afbe81ea15b",
+      "lens": "重点看生产约束、架构权衡、排障过程与可迁移的工程经验。",
+      "questionZh": "哪些约束和取舍可以迁移到自己的生产环境，哪些只适用于特定系统？",
+      "titleZh": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "summaryZh": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+      "keyPointsZh": [
+        "核心动态：20%任务吃掉80%Token预算！大模型算账指南来了。",
+        "技术看点：重点看生产约束、架构权衡、排障过程与可迁移的工程经验。",
+        "工程问题：哪些约束和取舍可以迁移到自己的生产环境，哪些只适用于特定系统？"
+      ],
+      "translationVersion": 6
+    },
+    {
       "title": "vLLM v0.36.0",
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
       "publishedAt": "2026-12-25T10:21:27.000Z",
@@ -537,7 +825,7 @@
       "categoryLabel": "开源项目",
       "formatLabel": "版本发布",
       "relevance": 30.7,
-      "score": 42.9,
+      "score": 40.7,
       "id": "75e94c9f0abb",
       "lens": "重点看实现路径、依赖变化、性能数据、接口兼容与可复现实验。",
       "questionZh": "如何复现它的基准，它与现有实现的接口、性能和维护成本差异是什么？",
@@ -573,6 +861,32 @@
         "核心动态：SluiceKV：在 LLM 服务中协调 KV 缓存 I/O 和 GPU 准入。",
         "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
         "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "Show HN: Stoker – open-source LLM inference engine optimized for AMD RDNA3 GPUs",
+      "url": "https://github.com/TimGasch/stoker",
+      "publishedAt": "2026-12-27T13:39:26.000Z",
+      "summary": "Hacker News discussion · 1 points · 0 comments",
+      "image": "",
+      "source": "Hacker News · Inference",
+      "sourceId": "hn-serving",
+      "sourceShort": "HN",
+      "category": "compute",
+      "categoryLabel": "GPU 与内核",
+      "formatLabel": "开源项目",
+      "relevance": 15,
+      "score": 38.7,
+      "id": "ea0c2d476e72",
+      "lens": "重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+      "questionZh": "瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？",
+      "titleZh": "Show HN：Stoker – 针对 AMD RDNA3 GPU 优化的开源 LLM 推理引擎",
+      "summaryZh": "据Hacker News · Inference介绍，Show HN：Stoker – 针对 AMD RDNA3 GPU 优化的开源 LLM 推理引擎。从工程视角看，重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+      "keyPointsZh": [
+        "核心动态：Show HN：Stoker – 针对 AMD RDNA3 GPU 优化的开源 LLM 推理引擎。",
+        "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+        "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
       ],
       "translationVersion": 6
     },
@@ -675,32 +989,6 @@
       "summaryZh": "TL;DR torch.cuda.graph 在独立基准测试中使用起来很简单。当我们将捕获的图表移动到一个服务中，而其他工作在其他线程上运行时，我们更惨痛的教训就来了……",
       "keyPointsZh": [
         "核心动态：在运行的语音服务内捕获 CUDA 图中的扩散轨迹。",
-        "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
-        "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
-      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin",
-      "publishedAt": "2026-12-14T17:00:00.000Z",
-      "summary": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and...",
-      "image": "",
-      "source": "NVIDIA Technical Blog",
-      "sourceId": "nvidia-dev",
-      "sourceShort": "NVDEV",
-      "category": "compute",
-      "categoryLabel": "GPU 与内核",
-      "formatLabel": "基准测试",
-      "relevance": 23.3,
-      "score": 32.3,
-      "id": "165670d1e591",
-      "lens": "重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
-      "questionZh": "瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？",
-      "titleZh": "NVIDIA TensorRT LLM 在 NVIDIA Vera Rubin 上提供最快的 MLPerf v6.1 RL 训练",
-      "summaryZh": "在 MLPerf Training v6.1 中，使用 NVIDIA TensorRT LLM 作为推出引擎的提交在 NVIDIA Vera Rubin 上训练的最快时间分别为 56、64 和...",
-      "keyPointsZh": [
-        "核心动态：NVIDIA TensorRT LLM 在 NVIDIA Vera Rubin 上提供最快的 MLPerf v6.1 RL 训练。",
         "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
         "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
       ],
@@ -1071,32 +1359,6 @@
       "translationVersion": 6
     },
     {
-      "title": "HybridInference: A Hybrid LLM Inference Gateway for Local GPUs and Cloud APIs",
-      "url": "https://www.hybridinference.org/",
-      "publishedAt": "2026-12-20T21:47:19.000Z",
-      "summary": "Hacker News discussion · 2 points · 0 comments",
-      "image": "",
-      "source": "Hacker News · Inference",
-      "sourceId": "hn-serving",
-      "sourceShort": "HN",
-      "category": "inference",
-      "categoryLabel": "推理优化",
-      "formatLabel": "",
-      "relevance": 20.5,
-      "score": 25.5,
-      "id": "0b6fd22ed3d5",
-      "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-      "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
-      "titleZh": "HybridInference：适用于本地 GPU 和云 API 的混合 LLM 推理网关",
-      "summaryZh": "据Hacker News · Inference介绍，HybridInference：适用于本地 GPU 和云 API 的混合 LLM 推理网关。从工程视角看，重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-      "keyPointsZh": [
-        "核心动态：HybridInference：适用于本地 GPU 和云 API 的混合 LLM 推理网关。",
-        "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-        "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
-      ],
-      "translationVersion": 6
-    },
-    {
       "title": "vLLM proto-v0.7.0: vllm-proto 0.7.0",
       "url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
       "publishedAt": "2026-12-16T07:44:31.000Z",
@@ -1119,32 +1381,6 @@
         "核心动态：vLLM proto-v0.7.0: vllm-proto 0.7.0。",
         "技术看点：重点看实现路径、依赖变化、性能数据、接口兼容与可复现实验。",
         "工程问题：如何复现它的基准，它与现有实现的接口、性能和维护成本差异是什么？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "Magnet: Cache-Aware Push&Pull Scheduling for Serverless Inference Services",
-      "url": "https://arxiv.org/abs/2612.39965v1",
-      "publishedAt": "2026-12-23T21:00:25.000Z",
-      "summary": "Serverless computing offers elastic scaling and resource efficiency, making it an attractive execution model for highly variable and bursty cloud applications. However, its rigid event-driven invocation model limits its viability for modern, complex, and compute-intensive applications that benefit from state-aware scheduling. To bridge this gap, we present…",
-      "image": "",
-      "source": "arXiv Systems",
-      "sourceId": "arxiv-infra",
-      "sourceShort": "ARXIV",
-      "category": "inference",
-      "categoryLabel": "推理优化",
-      "formatLabel": "论文",
-      "relevance": 13.9,
-      "score": 23.9,
-      "id": "44a68ae71094",
-      "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-      "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
-      "titleZh": "Magnet：无服务器推理服务的缓存感知推拉调度",
-      "summaryZh": "无服务器计算提供弹性扩展和资源效率，使其成为高度可变和突发的云应用程序的有吸引力的执行模型。然而，其严格的事件驱动调用模型限制了其对于受益于状态感知调度的现代、复杂和计算密集型应用程序的可行性。为了弥补这一差距，我们提出……",
-      "keyPointsZh": [
-        "核心动态：Magnet：无服务器推理服务的缓存感知推拉调度。",
-        "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-        "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
       ],
       "translationVersion": 6
     },
@@ -1327,32 +1563,6 @@
         "核心动态：RSI-Scale：在几分钟内大规模发展代理数据合成系统。",
         "技术看点：重点看问题定义、系统设计、基线公平性、扩展性与可复现性。",
         "工程问题：收益来自算法、系统还是特定硬件条件？基线和消融实验是否足够公平？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "Fine-tuning Llama 2 70B under a 10 kW rack limit",
-      "url": "https://mlcommons.org/2026/12/fine-tuning-llama-10-kw-rack",
-      "publishedAt": "2026-12-15T15:53:00.000Z",
-      "summary": "MLCommons leads for the SC26 MLPerf® Training track.",
-      "image": "",
-      "source": "MLCommons",
-      "sourceId": "mlcommons",
-      "sourceShort": "MLC",
-      "category": "training",
-      "categoryLabel": "训练系统",
-      "formatLabel": "",
-      "relevance": 9.4,
-      "score": 17.4,
-      "id": "079f51fb237f",
-      "lens": "重点看并行切分、通信重叠、显存峰值、容错恢复与训练吞吐。",
-      "questionZh": "通信占比、显存峰值、扩展效率与故障恢复路径分别是多少？",
-      "titleZh": "在 10 kW 机架限制下微调 Llama 2 70B",
-      "summaryZh": "MLCommons 在 SC26 MLPerf® 培训赛道上处于领先地位。",
-      "keyPointsZh": [
-        "核心动态：在 10 kW 机架限制下微调 Llama 2 70B。",
-        "技术看点：重点看并行切分、通信重叠、显存峰值、容错恢复与训练吞吐。",
-        "工程问题：通信占比、显存峰值、扩展效率与故障恢复路径分别是多少？"
       ],
       "translationVersion": 6
     }

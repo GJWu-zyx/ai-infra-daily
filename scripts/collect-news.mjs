@@ -74,7 +74,13 @@ const PUBLISHER_BONUS = new Map([
   ["bloomberg.com", 2],
   ["theregister.com", 3],
   ["arstechnica.com", 4],
-  ["tomshardware.com", 3]
+  ["tomshardware.com", 3],
+  ["qbitai.com", 6],
+  ["aiera.com.cn", 6],
+  ["infoq.cn", 6],
+  ["leiphone.com", 5],
+  ["oschina.net", 5],
+  ["ithome.com", 4]
 ]);
 
 const parser = new XMLParser({
@@ -353,6 +359,72 @@ const SOURCES = [
     maxItems: 55,
     category: "platform",
     usesPublisher: true
+  },
+  {
+    id: "aiera",
+    name: "新智元",
+    shortName: "XZY",
+    url: "https://www.aiera.com.cn/feed",
+    siteUrl: "https://www.aiera.com.cn/",
+    type: "rss",
+    tier: 5,
+    maxItems: 35,
+    category: "research"
+  },
+  {
+    id: "qbitai",
+    name: "量子位",
+    shortName: "QBIT",
+    url: "https://www.qbitai.com/feed",
+    siteUrl: "https://www.qbitai.com/",
+    type: "rss",
+    tier: 5,
+    maxItems: 30,
+    category: "inference"
+  },
+  {
+    id: "infoq-cn",
+    name: "InfoQ 中文",
+    shortName: "INFOQ",
+    url: "https://www.infoq.cn/feed",
+    siteUrl: "https://www.infoq.cn/",
+    type: "rss",
+    tier: 7,
+    maxItems: 35,
+    category: "platform"
+  },
+  {
+    id: "leiphone",
+    name: "雷锋网",
+    shortName: "LP",
+    url: "https://www.leiphone.com/feed",
+    siteUrl: "https://www.leiphone.com/",
+    type: "rss",
+    tier: 4,
+    maxItems: 35,
+    category: "industry"
+  },
+  {
+    id: "oschina",
+    name: "OSCHINA",
+    shortName: "OSC",
+    url: "https://www.oschina.net/news/rss",
+    siteUrl: "https://www.oschina.net/",
+    type: "rss",
+    tier: 4,
+    maxItems: 40,
+    category: "opensource"
+  },
+  {
+    id: "ithome",
+    name: "IT之家",
+    shortName: "ITHOME",
+    url: "https://www.ithome.com/rss/",
+    siteUrl: "https://www.ithome.com/",
+    type: "rss",
+    tier: 3,
+    maxItems: 45,
+    category: "compute"
   }
 ];
 
@@ -566,6 +638,10 @@ function formatLabelFor(item, category) {
   if (title.startsWith("show hn")) return "开源项目";
   if (/\b(deep dive|from scratch|how we|tutorial|guide|lessons learned|case study|under the hood)\b/.test(title)) return "工程实践";
   if (/\b(benchmark|benchmarks|mlperf|evaluation|ablation|reproduc)\b/.test(title)) return "基准测试";
+  if (/(基准测试|性能评测|实测|对比测试|消融实验)/.test(item.title)) return "基准测试";
+  if (/(深度解析|实战|从零|教程|指南|复盘|架构设计|性能优化|避坑)/.test(item.title)) return "工程实践";
+  if (/(版本发布|正式发布|新版本|版本更新)/.test(item.title)) return "版本发布";
+  if (/(开源项目|开源实现|已开源|正式开源)/.test(item.title)) return "开源项目";
   if (category === "research") return "论文";
   return "";
 }
@@ -573,11 +649,20 @@ function formatLabelFor(item, category) {
 const AI_CONTEXT_PATTERN =
   /\b(ai|ml|llm|llms|genai|generative ai|machine learning|deep learning|neural|transformer|diffusion|embedding|agent|foundation model|language model|inference|training|fine-tun\w*|quantiz\w*|vllm|sglang|tensorrt|triton|cuda|rocm|gpu|hbm|nvlink|flashattention|kv cache|prefill|decode|mixture of experts|moe|pytorch|jax)\b/i;
 
+const ZH_AI_CONTEXT_PATTERN =
+  /(人工智能|大模型|机器学习|深度学习|神经网络|生成式|多模态|智能体|模型|推理|训练|微调|量化|蒸馏|算力|显卡|加速卡|芯片|显存|缓存|并行|算子|内核|编译器|调度|部署|服务化|吞吐|延迟|框架|开源|昇腾|寒武纪|海光|摩尔线程|壁仞|燧原|昆仑芯)/i;
+
 const TITLE_INFRA_PATTERN =
   /\b(ai|ml|llm|llms|genai|generative ai|machine learning|deep learning|neural|transformer|diffusion|embedding|agent|inference|serving|training|fine-tun\w*|quantiz\w*|vllm|sglang|tensorrt|triton|cuda|rocm|gpu|kernel|hbm|nvlink|flashattention|kv cache|prefill|decode|moe|mixture of experts|pytorch|jax|nccl|rdma|model serving|distributed)\b/i;
 
+const ZH_TITLE_INFRA_PATTERN =
+  /(AI|大模型|人工智能|机器学习|深度学习|模型|推理|训练|微调|量化|蒸馏|算力|显卡|加速卡|芯片|显存|缓存|算子|内核|编译器|昇腾|寒武纪|海光|摩尔线程|壁仞|燧原|昆仑芯|并行|集群|调度|部署|框架|开源|智能体|多模态)/i;
+
 const STRONG_INFRA_PATTERN =
   /\b(inference|model serving|serving engine|decode|prefill|kv cache|vllm|sglang|tensorrt|gpu|cuda|rocm|triton|kernel|hbm|nvlink|flashattention|distributed training|training cluster|checkpoint|fsdp|deepspeed|megatron|nccl|rdma|roce|infiniband|gpu cluster|lustre|distributed filesystem|object storage|mlperf|kubernetes|gpu scheduling|profiling|reinforcement learning|agentic rl|evaluation|benchmark|compiler|quantization|mixture of experts|moe)\b/i;
+
+const ZH_STRONG_INFRA_PATTERN =
+  /(推理框架|推理引擎|推理服务|模型路由|投机解码|连续批处理|KV\s*缓存|显存缓存|显存优化|显存带宽|显存占用|算子融合|算子优化|集合通信|通信算子|分布式训练|并行训练|张量并行|流水并行|专家并行|数据并行|上下文并行|梯度检查点|断点续训|集群网络|智算集群|算力集群|算力调度|GPU\s*调度|分布式存储|对象存储|模型压缩|模型蒸馏|量化|混合专家|稀疏计算|编译器|计算图|自动调优|性能调优|性能剖析|性能优化|基准测试|消融实验|可复现|技术报告|算子|内核|昇腾|寒武纪|海光|摩尔线程|壁仞|燧原|昆仑芯|高带宽内存|国产算力|国产芯片|Token\s*(预算|治理|成本)|吞吐|首\s*Token\s*延迟|尾延迟|长上下文)/i;
 
 const SOURCE_CAN_SUPPLY_CONTEXT = new Set([
   "nvidia-dev",
@@ -598,7 +683,13 @@ const SOURCE_CAN_SUPPLY_CONTEXT = new Set([
   "arxiv-infra",
   "github-releases",
   "hn-serving",
-  "hn-training"
+  "hn-training",
+  "aiera",
+  "qbitai",
+  "infoq-cn",
+  "leiphone",
+  "oschina",
+  "ithome"
 ]);
 
 function prepareStory(item) {
@@ -607,12 +698,20 @@ function prepareStory(item) {
   if (relevance < minimum) return null;
   if (item.sourceId.startsWith("hn-") && relevanceScore(item.title, "") < 5) return null;
   const combinedText = `${item.title} ${item.summary}`;
-  if (!AI_CONTEXT_PATTERN.test(combinedText)) return null;
-  if (!STRONG_INFRA_PATTERN.test(combinedText)) return null;
-  if (!SOURCE_CAN_SUPPLY_CONTEXT.has(item.sourceId) && !TITLE_INFRA_PATTERN.test(item.title)) return null;
+  if (!AI_CONTEXT_PATTERN.test(combinedText) && !ZH_AI_CONTEXT_PATTERN.test(combinedText)) return null;
+  if (!STRONG_INFRA_PATTERN.test(combinedText) && !ZH_STRONG_INFRA_PATTERN.test(combinedText)) return null;
+  if (
+    !SOURCE_CAN_SUPPLY_CONTEXT.has(item.sourceId) &&
+    !TITLE_INFRA_PATTERN.test(item.title) &&
+    !ZH_TITLE_INFRA_PATTERN.test(item.title)
+  ) {
+    return null;
+  }
 
   const category = classifyStory(item.title, item.summary, item.sourceCategory);
-  const recency = recencyBoost(item.publishedAt, NOW);
+  const rawPublishedAt = new Date(item.publishedAt);
+  const publishedAt = rawPublishedAt > new Date(NOW.getTime() + 5 * 60e3) ? NOW.toISOString() : rawPublishedAt.toISOString();
+  const recency = recencyBoost(publishedAt, NOW);
   if (recency < 0) return null;
 
   let publisherBonus = 0;
@@ -630,7 +729,7 @@ function prepareStory(item) {
   return {
     title: item.title,
     url: item.url,
-    publishedAt: item.publishedAt,
+    publishedAt,
     summary: item.summary,
     image: item.image,
     source: item.source,
@@ -747,8 +846,16 @@ function wait(milliseconds) {
   return new Promise((resolve) => setTimeout(resolve, milliseconds));
 }
 
+const CJK_PATTERN = /[\u3400-\u9fff]/;
+
 function needsTranslation(text) {
-  return /[A-Za-z]{3}/.test(text || "");
+  return /[A-Za-z]{3}/.test(text || "") && !CJK_PATTERN.test(text || "");
+}
+
+function hasSubstantiveSummary(text) {
+  const clean = normalizeWhitespace(text);
+  if (!clean || /^Hacker News discussion/i.test(clean)) return false;
+  return CJK_PATTERN.test(clean) ? clean.length >= 24 : clean.length >= 45;
 }
 
 function cleanTranslation(text) {
@@ -865,8 +972,9 @@ async function enrichStoriesWithChinese(payload, previousPayload) {
   const texts = [];
   for (const story of pending) {
     texts.push(story.title);
-    if (story.summary && story.summary.length >= 45 && !/^Hacker News discussion/i.test(story.summary)) {
-      texts.push(story.summary.slice(0, 520));
+    const sourceSummary = story.summary?.slice(0, 520) || "";
+    if (hasSubstantiveSummary(sourceSummary) && needsTranslation(sourceSummary)) {
+      texts.push(sourceSummary);
     }
   }
   const translations = await translateTexts(texts);
@@ -875,12 +983,15 @@ async function enrichStoriesWithChinese(payload, previousPayload) {
     const cached = previousById.get(story.id);
     const previous = cached?.translationVersion === TRANSLATION_VERSION ? cached : null;
     const titleZh = cleanTranslation(previous?.titleZh || translations.get(normalizeWhitespace(story.title)) || story.title);
-    const translatedSummary = story.summary && story.summary.length >= 45
-      ? translations.get(normalizeWhitespace(story.summary.slice(0, 520)))
+    const sourceSummary = story.summary?.slice(0, 520) || "";
+    const localizedSummary = hasSubstantiveSummary(sourceSummary)
+      ? CJK_PATTERN.test(sourceSummary)
+        ? sourceSummary
+        : translations.get(normalizeWhitespace(sourceSummary)) || ""
       : "";
     const summaryZh = cleanTranslation(
       previous?.summaryZh ||
-      (translatedSummary ? truncate(translatedSummary, 280) : fallbackChineseSummary(story, titleZh))
+      (localizedSummary ? truncate(localizedSummary, 280) : fallbackChineseSummary(story, titleZh))
     );
     const eventZh = chineseEventTitle(titleZh);
 

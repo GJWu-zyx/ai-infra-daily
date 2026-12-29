@@ -8,10 +8,10 @@
 
 ## 工作方式
 
-- `scripts/collect-news.mjs` 并发抓取 23 个信息源，包括 NVIDIA Technical Blog、PyTorch、MLCommons、Meta/Netflix 工程博客、Google Research、JAX、arXiv 系统论文查询、GitHub Release Notes、Hacker News 技术讨论与少量技术新闻查询。
+- `scripts/collect-news.mjs` 并发抓取 29 个信息源，包括 NVIDIA Technical Blog、PyTorch、MLCommons、Meta/Netflix 工程博客、Google Research、JAX、arXiv 系统论文查询、GitHub Release Notes、Hacker News 技术讨论，以及新智元、量子位、InfoQ 中文、雷锋网、OSCHINA、IT之家等国内来源。
 - `scripts/lib/news.mjs` 负责工程相关性评分、商业噪声过滤、技术分类、去重、摘要清理、图片与链接校验。
 - 抓取结果写入 `data/news.json`，同时生成 `feed.xml` 和 `sitemap.xml`。
-- `.github/workflows/daily.yml` 每天北京时间 08:30（UTC 00:30）运行采集、测试、提交和 Pages 部署。
+- `.github/workflows/daily.yml` 每天北京时间 08:30（UTC 00:30）运行采集、测试、提交和 Pages 部署，并在 10:30、12:30 提供补跑窗口；如果当天快照已经存在，补跑会自动跳过。
 - 也可以在 GitHub Actions 页面手动运行 `Update news and deploy Pages`。
 
 新闻标题、摘要和图片来自原始发布方，本站进行自动翻译、筛选与工程化整理。机器翻译与分类不替代对论文、源码和基准的完整阅读。

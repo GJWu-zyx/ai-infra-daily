@@ -6,8 +6,53 @@
     <atom:link href="https://GJWu-zyx.github.io/ai-infra-daily/feed.xml" rel="self" type="application/rss+xml" />
     <description>面向 AI Infra 工程师的每日中文技术解读：系统论文、开源版本、内核与推理优化、训练集群、网络存储和平台工程。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:26:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:09:59 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>蚂蚁联合平头哥完成多款模型的推理优化，单卡吞吐显著提升</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-6aad3741a8cd</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-6aad3741a8cd</guid>
+      <pubDate>Mon, 28 Dec 2026 10:12:00 GMT</pubDate>
+      <category>推理优化</category>
+      <source url="https://www.leiphone.com/">雷锋网</source>
+      <description>12月28日消息，蚂蚁百灵最新开源的原生多模态MoE模型Ling-3.3-flash已适配平头哥真武系列AI芯片。目前，蚂蚁集团联合平头哥已完成Qwen、Ling、DeepSeek、Kimi等多款模型在真武AI芯片上的适配与推理优化，多项关键性能指标显著超越默认部署基线。 今年以来，随着高端AI算力的供给持续短缺，降低推理成本与提升部署效率成为国内大模型和AI应用公司的核心课题。这需要软件与硬件高效协同，把每一张AI芯片的性能发挥到极致。 此次蚂蚁联合平头哥的优化，覆盖了Prefill（预填充）、Decode（解码）与长上下文等推理全链路…</description>
+    </item>
+    <item>
+      <title>定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-b0f7a082ebaf</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-b0f7a082ebaf</guid>
+      <pubDate>Tue, 29 Dec 2026 02:51:36 GMT</pubDate>
+      <category>GPU 与内核</category>
+      <source url="https://www.ithome.com/">IT之家</source>
+      <description>IT之家 12 月 29 日现场消息，在今天上午的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）活动中，摩尔线程正式发布 驱动 AI 基础设施核心算力的旗舰级 GPU ——MTT S6000。 IT之家从发布会现场获悉，MTT S6000 具备 全精度、高算力、大带宽、超互联 的特性。 大显存高带宽，面向万亿级大模型训练与高并发推理负载，减少模型切分、跨卡通信和数据搬运开销 支持 MXFP4 等低精度计算，提供高密度稠密算力，在保障模型效果的同时提升推理吞吐，让每个 Token 更快、更省 长上下文、复杂推理和多步任务深度优化…</description>
+    </item>
+    <item>
+      <title>摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 10 万亿参数 AI 训练</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-bc656862bdf5</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-bc656862bdf5</guid>
+      <pubDate>Tue, 29 Dec 2026 02:35:44 GMT</pubDate>
+      <category>集群与网络</category>
+      <source url="https://www.ithome.com/">IT之家</source>
+      <description>IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程夸娥 3.0 十万卡超级智算集群正式发布。 据摩尔线程官方介绍，夸娥 3.0 是一个十万卡级的超级计算机， 支持 10 万亿参数以上的超大规模 AI 训练 ，采用十万卡单体液冷超节点集群设计，AI 算力可达 240 EFLOPS，系统内存达 25PB，存储容量达 350PB。 IT之家在大会现场获悉，夸娥 3.0 的运行稳定性可达 95% 以上，官方还配套发布了 AI 训练套件，包括诊断工具、仿真工具、精度对齐工具等。</description>
+    </item>
+    <item>
+      <title>三呆科技（Sand.ai）开源 MAGI-2 视频生成模型，支持多场景生成与多硬件适配</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-8804f4498356</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-8804f4498356</guid>
+      <pubDate>Tue, 29 Dec 2026 02:33:03 GMT</pubDate>
+      <category>开源项目</category>
+      <source url="https://www.ithome.com/">IT之家</source>
+      <description>IT之家 12 月 29 日消息，三呆科技（ Sand.ai ）今日宣布开源 MAGI-2 视频生成模型。本次开源的基础模型支持文生视频（T2V）、参考生成（R2V）及首帧图生视频（I2V）。 据介绍，MAGI-2 开源版本采用全注意力机制（Full Attention），支持 16 步采样，可直接输出 540p 或 720p 的有声视频，两种分辨率均支持每秒 25 帧或 12.5 帧。 此次开放的推理代码采用纯 PyTorch 和 FlashAttention 框架 ， 方便开发者将模型移植到不同的硬件平台 。 IT之家注意到，MAGI-2…</description>
+    </item>
+    <item>
+      <title>摩尔线程第一台 AI 智算服务器 MTT SGX6000H 发布，号称单台性能强于“国际旗舰 BXXX</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-3ee0c463449d</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-3ee0c463449d</guid>
+      <pubDate>Tue, 29 Dec 2026 02:49:59 GMT</pubDate>
+      <category>GPU 与内核</category>
+      <source url="https://www.ithome.com/">IT之家</source>
+      <description>IT之家 12 月 29 日现场消息，摩尔线程今日发布其首台 AI 智算服务器 MTT SGX6000H。该产品基于摩尔线程新一代旗舰级 GPU S6000 打造， 单台性能号称强于某“国际旗舰 BXXX” 。 IT之家从发布会现场获悉，MTT SGX6000H 主打高密度、大空间、全互联。该产品采用单机 16 芯设计，打造超大本地 GPU 资源池，满足高密度训练、推理负载。拥有双 FCB 全互联架构，配备 2 个 8 芯全互联域，多任务互不干扰。 同时，该产品内置高速网卡，支撑大规模集群扩展，支持多机横向扩展。 搭载 2.3TB 超大显存…</description>
+    </item>
     <item>
       <title>超越预填充解码：通过 TEPD 分解扩展开放权重多模态 LLM</title>
       <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-004b0485ead9</link>
@@ -54,13 +99,22 @@
       <description>vLLM、SGLang 或 NVIDIA TensorRT-LLM 中的优化可以帮助相同的 GPU 每秒生成更多Token。用户获得的收益有多少取决于……</description>
     </item>
     <item>
-      <title>用于 LLM 推理的 RTX 4090：24 GB GDDR6X 的适用范围</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-1ae2dd7550b6</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-1ae2dd7550b6</guid>
-      <pubDate>Mon, 28 Dec 2026 08:07:19 GMT</pubDate>
-      <category>推理优化</category>
-      <source url="https://news.google.com/">OrcaRouter</source>
-      <description>据OrcaRouter介绍，用于 LLM 推理的 RTX 4090：24 GB GDDR6X 的适用范围。从工程视角看，重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。</description>
+      <title>MagicSim：机器人「无限数据工厂」来了！| GAIR Paper 168</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-7f15ff216087</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-7f15ff216087</guid>
+      <pubDate>Mon, 28 Dec 2026 08:21:00 GMT</pubDate>
+      <category>论文与基准</category>
+      <source url="https://www.leiphone.com/">雷锋网</source>
+      <description>GAIR Paper ｜让好研究被更多人看见 关注 AI、机器人领域的前沿探索，分享有趣的研究成果、新颖的学术观点与值得关注的论文。欢迎联系我们分享你的研究，让好的想法被看见，让交流自然发生。 无需真机和人工示范，单张 GPU 并行上千个仿真环境。 作者丨张岂萍 编辑丨 张 驰 今日， 具身智能仿真与自动化数据采集平台 MagicSim 正式发布。 该项目由来自美国西北大学 MAGICS Lab（科学智能研究实验室）、中科院自动化所、北京大学、加州大学伯克利分校等机构的研究人员共同研发，相关技术报告已于 12 月 19 日更新。 目前…</description>
+    </item>
+    <item>
+      <title>摩尔线程“庐山”工程第一片晶圆首秀，全国产打造</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-b8f077b7b25c</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-b8f077b7b25c</guid>
+      <pubDate>Tue, 29 Dec 2026 02:25:12 GMT</pubDate>
+      <category>GPU 与内核</category>
+      <source url="https://www.ithome.com/">IT之家</source>
+      <description>IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程创始人、董事长兼 CEO 张建中发表演讲。 张建中表示，中国芯片如果不能中国造，那么芯片主权就不可能掌握在自己手里。所以在三年前，摩尔线程创建了一个项目 —— 庐山工程 。 张建中介绍称，从芯片设计、晶圆生产、封装模组、冷却散热、服务器网络、超节点、训练应用，整个环节就如同翻越每一个山峰，遇到了特别多难题。整个过程中，从头到尾可能有好几百家上下游合作伙伴，一起翻越庐山当中的每一座山峰。 张建中还晒出了庐山工程的第一片晶圆…</description>
     </item>
     <item>
       <title>QVAC 网格基准与 vLLM 和 SGLang：C++ 架构、Sidecar 和限制</title>
@@ -81,13 +135,13 @@
       <description>低位 LLM 服务越来越多地针对 W4A8 执行，其中 4 位权重减少内存流量，而 8 位激活保留高吞吐量 Tensor Core 路径。对于这种机制来说，NVFP4 是一种有吸引力的检查点格式，因为它的 E2M1 有效负载和 16 组 E4M3 尺度比粗整数 W4 格式更好地保持精度。然而，部署的 GPU...</description>
     </item>
     <item>
-      <title>Show HN：Stoker – 针对 AMD RDNA3 GPU 优化的开源 LLM 推理引擎</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-ea0c2d476e72</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-ea0c2d476e72</guid>
-      <pubDate>Sun, 27 Dec 2026 13:39:26 GMT</pubDate>
-      <category>GPU 与内核</category>
-      <source url="https://news.ycombinator.com/">Hacker News · Inference</source>
-      <description>据Hacker News · Inference介绍，Show HN：Stoker – 针对 AMD RDNA3 GPU 优化的开源 LLM 推理引擎。从工程视角看，重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。</description>
+      <title>OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-bbd0dee6b77b</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-bbd0dee6b77b</guid>
+      <pubDate>Mon, 28 Dec 2026 08:51:14 GMT</pubDate>
+      <category>工程实践</category>
+      <source url="https://www.oschina.net/">OSCHINA</source>
+      <description>12 月 17 日，OpenAI 员工让一组 AI agent 去做芯片软件优化。这些 agent 跑在 EIM-1 上，那是一个不打算对外部署的试验性研究模型。它们本来在探索怎么解释 GPU 程序怎么执行，结果开始写诗、作曲、给故事画插图，内容有时跟原任务有关，有时没有。 OpenAI 在 12 月 23 日发布了一份很长的复盘报告，主标题《A sonnet ...</description>
     </item>
     <item>
       <title>Show HN：我为 DeepSeek Flash 4.1 构建了一个自定义推理引擎以击败 vLLM</title>
@@ -97,6 +151,33 @@
       <category>推理优化</category>
       <source url="https://news.ycombinator.com/">Hacker News · Inference</source>
       <description>过去一个月我一直在开发一个名为 White Whale 的自定义推理引擎。它的目标是 DeepSeek V4.1 Flash 的 Diffbot EXL3 3bpw 检查点与我调整的 vLLM 堆栈 (https://github.com/theogravity/deepseek-flash-v4.1-dual-rtx-...) 相同，目标是超越它，现在已准备好用于生产使用。 https://github.com/theogravity/white-whale 它是用 Rust 和最新的 CUDA 从头开始构建的，它有一个自定义仪表板…</description>
+    </item>
+    <item>
+      <title>openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-ed6f12299513</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-ed6f12299513</guid>
+      <pubDate>Mon, 28 Dec 2026 07:02:16 GMT</pubDate>
+      <category>推理优化</category>
+      <source url="https://www.qbitai.com/">量子位</source>
+      <description>据量子位介绍，openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本。从工程视角看，重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。</description>
+    </item>
+    <item>
+      <title>用于 LLM 推理的 RTX 4090：24 GB GDDR6X 的适用范围</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-1ae2dd7550b6</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-1ae2dd7550b6</guid>
+      <pubDate>Mon, 28 Dec 2026 08:07:19 GMT</pubDate>
+      <category>推理优化</category>
+      <source url="https://news.google.com/">OrcaRouter</source>
+      <description>据OrcaRouter介绍，用于 LLM 推理的 RTX 4090：24 GB GDDR6X 的适用范围。从工程视角看，重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。</description>
+    </item>
+    <item>
+      <title>20%任务吃掉80%Token预算！大模型算账指南来了</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-0afbe81ea15b</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-0afbe81ea15b</guid>
+      <pubDate>Mon, 28 Dec 2026 02:58:09 GMT</pubDate>
+      <category>工程实践</category>
+      <source url="https://www.qbitai.com/">量子位</source>
+      <description>Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。</description>
     </item>
     <item>
       <title>vLLM v0.36.0</title>
@@ -115,6 +196,15 @@
       <category>推理优化</category>
       <source url="https://arxiv.org/list/cs.DC/recent">arXiv Systems</source>
       <description>大语言模型服务系统使用分层键值 (KV) 缓存来减少第一个Token (TTFT) 的时间。从 SSD 获取 KV 状态可能比重新计算慢。预取超时允许 SGLang 重新计算丢失的 KV 状态，但阻塞读取仍然可以获取服务器丢弃的页面。即使及时获取的页面也可能在使用前从 DRAM 中逐出。...</description>
+    </item>
+    <item>
+      <title>Show HN：Stoker – 针对 AMD RDNA3 GPU 优化的开源 LLM 推理引擎</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-ea0c2d476e72</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-ea0c2d476e72</guid>
+      <pubDate>Sun, 27 Dec 2026 13:39:26 GMT</pubDate>
+      <category>GPU 与内核</category>
+      <source url="https://news.ycombinator.com/">Hacker News · Inference</source>
+      <description>据Hacker News · Inference介绍，Show HN：Stoker – 针对 AMD RDNA3 GPU 优化的开源 LLM 推理引擎。从工程视角看，重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。</description>
     </item>
     <item>
       <title>适用于大语言模型的高吞吐量和内存高效推理和服务引擎</title>
@@ -153,15 +243,6 @@
       <description>TL;DR torch.cuda.graph 在独立基准测试中使用起来很简单。当我们将捕获的图表移动到一个服务中，而其他工作在其他线程上运行时，我们更惨痛的教训就来了……</description>
     </item>
     <item>
-      <title>NVIDIA TensorRT LLM 在 NVIDIA Vera Rubin 上提供最快的 MLPerf v6.1 RL 训练</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-165670d1e591</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-165670d1e591</guid>
-      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
-      <category>GPU 与内核</category>
-      <source url="https://developer.nvidia.com/blog/">NVIDIA Technical Blog</source>
-      <description>在 MLPerf Training v6.1 中，使用 NVIDIA TensorRT LLM 作为推出引擎的提交在 NVIDIA Vera Rubin 上训练的最快时间分别为 56、64 和...</description>
-    </item>
-    <item>
       <title>对冻结的 552B 稀疏 MoE 的 Batch-1 服务进行分析：带宽墙、路由专家正交性和几何感知近似</title>
       <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-bbb3bd7c8e5d</link>
       <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-bbb3bd7c8e5d</guid>
@@ -196,87 +277,6 @@
       <category>推理优化</category>
       <source url="https://arxiv.org/list/cs.DC/recent">arXiv Systems</source>
       <description>保持权重固定的语言模型有一个硬视野：一旦权重 $W$ 和不断增长的键值 (KV) 缓存填满设备内存 $M$，生成就会停止。我们研究了 Godwit 耐力推理 (GEI)，其中具有嵌套子配置的模型在单代过程中仅向下燃烧自己的权重，并将释放的内存交给……</description>
-    </item>
-    <item>
-      <title>使用类 Strassen 矩阵乘法算法更快地推理和训练大语言模型</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-e5f689bbf479</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-e5f689bbf479</guid>
-      <pubDate>Thu, 24 Dec 2026 04:21:23 GMT</pubDate>
-      <category>论文与基准</category>
-      <source url="https://arxiv.org/list/cs.DC/recent">arXiv Systems</source>
-      <description>矩阵乘法 (matmul) 是大语言模型 (LLM) 的构建模块。实现三次 matmul 算法的最先进的 matmul 库可实现接近硬件峰值吞吐量。由于 matmul 是大语言模型训练和推理的主要瓶颈，为了实现更多的性能提升，我们需要有效地实现……</description>
-    </item>
-    <item>
-      <title>PlateauTree：Ascend NPU 上的硬件平铺对齐草稿树推测解码</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-b4527867db3c</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-b4527867db3c</guid>
-      <pubDate>Thu, 24 Dec 2026 07:51:21 GMT</pubDate>
-      <category>推理优化</category>
-      <source url="https://arxiv.org/list/cs.DC/recent">arXiv Systems</source>
-      <description>草稿树推测解码提高了线性链上代币的接受度，但很少加速在静态加速器图中运行的现代混合注意力 LLM。统一树扩展跨越矩阵乘法瓦片悬崖并触发 MoE 专家扇出，分支验证与静态分页 KV 和循环状态更新冲突，以及天真的......</description>
-    </item>
-    <item>
-      <title>2KB Token：直接参与共享跨层 KV 缓存</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-6143e9ac902b</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-6143e9ac902b</guid>
-      <pubDate>Thu, 24 Dec 2026 07:40:39 GMT</pubDate>
-      <category>推理优化</category>
-      <source url="https://arxiv.org/list/cs.DC/recent">arXiv Systems</source>
-      <description>长上下文 LLM 推理受到 KV 缓存的瓶颈。在 Qwen3-4B 上，在 bf16 中存储一个Token的键和值需要 147 KB，因此 24 GB GPU 仅在四个并发 32k Token序列（在 Llama-3.1-8B 上为两个）就会耗尽内存。我们将Token 64-72x 的所有层的键和值压缩为单个共享的 2 KB int4 代码并直接处理它......</description>
-    </item>
-    <item>
-      <title>Netflix 模型服务中的推理：从经典 ML 到 LLM</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-947d6f92b604</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-947d6f92b604</guid>
-      <pubDate>Tue, 22 Dec 2026 12:40:56 GMT</pubDate>
-      <category>推理优化</category>
-      <source url="https://news.ycombinator.com/">Hacker News · Inference</source>
-      <description>据Hacker News · Inference介绍，Netflix 模型服务中的推理：从经典 ML 到 LLM。从工程视角看，重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。</description>
-    </item>
-    <item>
-      <title>Mini-infer – 从头开始构建 LLM 推理引擎</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-2dc45b2a8b90</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-2dc45b2a8b90</guid>
-      <pubDate>Fri, 18 Dec 2026 16:51:51 GMT</pubDate>
-      <category>推理优化</category>
-      <source url="https://news.ycombinator.com/">Hacker News · Inference</source>
-      <description>据Hacker News · Inference介绍，Mini-infer – 从头开始构建 LLM 推理引擎。从工程视角看，重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。</description>
-    </item>
-    <item>
-      <title>TrendAI 的网络安全大语言模型训练和长上下文推理</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-621fffd28b4c</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-621fffd28b4c</guid>
-      <pubDate>Mon, 21 Dec 2026 18:57:41 GMT</pubDate>
-      <category>推理优化</category>
-      <source url="https://aws.amazon.com/blogs/machine-learning/">AWS ML Blog</source>
-      <description>了解 TrendAI 和 AWS 前向部署工程如何提高生产网络安全 LLM 的推理质量和长上下文推理效率，将 us-east-1 中的 P95 延迟从 214 秒减少到 25 秒，同时改进每个评估任务的检测。</description>
-    </item>
-    <item>
-      <title>定位量化 KV 缓存中重要的错误</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-95c91fa05e83</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-95c91fa05e83</guid>
-      <pubDate>Wed, 23 Dec 2026 10:36:34 GMT</pubDate>
-      <category>推理优化</category>
-      <source url="https://arxiv.org/list/cs.DC/recent">arXiv Systems</source>
-      <description>对量化键值 (KV) 缓存的两次修正与给定键的误差范数相匹配，但在 100 道数学问题上的准确率分别为 89% 和 5.3%。我们通过仅舍入第一层密钥并在 FP32 中运行该层的注意力来隔离 Qwen2.5-7B 上的差异。共享偏移量取消了精确注意力，但改变了八位浮点（FP8）的舍入方式......</description>
-    </item>
-    <item>
-      <title>FlashAttention fa4-v4.0.0.beta44</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-30002bd2906b</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-30002bd2906b</guid>
-      <pubDate>Wed, 16 Dec 2026 08:14:20 GMT</pubDate>
-      <category>GPU 与内核</category>
-      <source url="https://github.com/">FlashAttention</source>
-      <description>更改内容 [CuTe][Bwd,Sm100] 跳过对角线的因果掩码，并在 2CTA 管道中使用常量簇目的地，作者为 #3200 中的 @Johnsonms [CuTe][Bwd,Sm100] 在计算循环之前具体化 LSE / dPsum smem 地址（因果 2CTA hdim 128），作者为 #3206 中的@Johnsonms [AMD ROCm] 使用 CK 的遗留框架进行多目标构建......</description>
-    </item>
-    <item>
-      <title>PyTorch 和 vLLM 与 Hugging Face 合作开发 Xet 优化的容器镜像</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-304640e1e3dd</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-304640e1e3dd</guid>
-      <pubDate>Fri, 18 Dec 2026 18:57:04 GMT</pubDate>
-      <category>开源项目</category>
-      <source url="https://pytorch.org/blog/">PyTorch Blog</source>
-      <description>TL;DR PyTorch 和 vLLM 正在与 Hugging Face 合作发布 Hugging Face Xet 优化的容器注册表 cr.hf.co，现已向所有人开放。 PyTorch 的 nightly、CI 和...</description>
     </item>
   </channel>
 </rss>
