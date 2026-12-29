@@ -6,7 +6,7 @@
     <atom:link href="https://GJWu-zyx.github.io/ai-infra-daily/feed.xml" rel="self" type="application/rss+xml" />
     <description>面向 AI Infra 工程师的每日中文技术解读：系统论文、开源版本、内核与推理优化、训练集群、网络存储和平台工程。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:20:15 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:22:43 GMT</lastBuildDate>
     <ttl>60</ttl>
     <item>
       <title>定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布</title>
@@ -99,15 +99,6 @@
       <description>IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程创始人、董事长兼 CEO 张建中发表演讲。 张建中表示，中国芯片如果不能中国造，那么芯片主权就不可能掌握在自己手里。所以在三年前，摩尔线程创建了一个项目 —— 庐山工程 。 张建中介绍称，从芯片设计、晶圆生产、封装模组、冷却散热、服务器网络、超节点、训练应用，整个环节就如同翻越每一个山峰，遇到了特别多难题。整个过程中，从头到尾可能有好几百家上下游合作伙伴，一起翻越庐山当中的每一座山峰。 张建中还晒出了庐山工程的第一片晶圆…</description>
     </item>
     <item>
-      <title>针对快速变化的模型进行设计：管理 Amazon Bedrock 上的基础模型生命周期终止</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-f775a3644901</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-f775a3644901</guid>
-      <pubDate>Mon, 28 Dec 2026 16:30:45 GMT</pubDate>
-      <category>平台工程</category>
-      <source url="https://aws.amazon.com/blogs/machine-learning/">AWS ML Blog</source>
-      <description>Amazon Bedrock 上的 Foundation 模型遵循已发布的活动、旧版和生命周期结束的生命周期，但许多团队将其视为永久性的，并在旧版通知发布时进行混乱。这篇文章展示了如何在设计时构建模型生命周期准备：按区域的模型库存、作为配置的模型 ID、常设评估工具和资格预审……</description>
-    </item>
-    <item>
       <title>QVAC 网格基准与 vLLM 和 SGLang：C++ 架构、Sidecar 和限制</title>
       <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-dfc5af83a0d9</link>
       <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-dfc5af83a0d9</guid>
@@ -115,6 +106,15 @@
       <category>开源项目</category>
       <source url="https://news.google.com/">GitHub</source>
       <description>据GitHub介绍，QVAC 网格基准与 vLLM 和 SGLang：C++ 架构、Sidecar 和限制。从工程视角看，重点看实现路径、依赖变化、性能数据、接口兼容与可复现实验。</description>
+    </item>
+    <item>
+      <title>TensorBridge：将微型 FP4 权重桥接到 FP8 张量核心，以提供 LLM 服务</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-f2b837c08ff6</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-f2b837c08ff6</guid>
+      <pubDate>Wed, 23 Dec 2026 16:50:37 GMT</pubDate>
+      <category>推理优化</category>
+      <source url="https://arxiv.org/list/cs.DC/recent">arXiv Systems</source>
+      <description>低位 LLM 服务越来越多地针对 W4A8 执行，其中 4 位权重减少内存流量，而 8 位激活保留高吞吐量 Tensor Core 路径。对于这种机制来说，NVFP4 是一种有吸引力的检查点格式，因为它的 E2M1 有效负载和 16 组 E4M3 尺度比粗整数 W4 格式更好地保持精度。然而，部署的 GPU...</description>
     </item>
     <item>
       <title>OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼</title>
@@ -171,6 +171,15 @@
       <description>v0.36.0 亮点 此版本包含来自 427 名贡献者的 1,055 项提交（107 名新贡献者）！新模型和多模态支持：跨 NVIDIA、AMD ROCm 和 Intel XPU 的 Qwen4 MoE，采用 RedHat NVFP4 和 DGX Spark 配方（#71659、#71866、#60650、#74366）； Amazon-FMR Ergo 在 NVIDIA 和 AMD MI350X/MI355X 上，带有 Hopper Humming MXFP4xBlockFP8，融合…</description>
     </item>
     <item>
+      <title>SluiceKV：在 LLM 服务中协调 KV 缓存 I/O 和 GPU 准入</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-d0ac47491ca3</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-d0ac47491ca3</guid>
+      <pubDate>Wed, 23 Dec 2026 17:32:51 GMT</pubDate>
+      <category>推理优化</category>
+      <source url="https://arxiv.org/list/cs.DC/recent">arXiv Systems</source>
+      <description>大语言模型服务系统使用分层键值 (KV) 缓存来减少第一个Token (TTFT) 的时间。从 SSD 获取 KV 状态可能比重新计算慢。预取超时允许 SGLang 重新计算丢失的 KV 状态，但阻塞读取仍然可以获取服务器丢弃的页面。即使及时获取的页面也可能在使用前从 DRAM 中逐出。...</description>
+    </item>
+    <item>
       <title>Show HN：Stoker – 针对 AMD RDNA3 GPU 优化的开源 LLM 推理引擎</title>
       <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-ea0c2d476e72</link>
       <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-ea0c2d476e72</guid>
@@ -198,6 +207,15 @@
       <description>据The Next Platform介绍，随着 AI、HPC 工作负载需求的增长，NetApp 构建了 Lustre 存储。从工程视角看，重点看拓扑、拥塞控制、集合通信、存储吞吐和故障域设计。</description>
     </item>
     <item>
+      <title>macOS 上用于文本、语音和带内存的大语言模型的开源本地 AI</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-4b502bee879e</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-4b502bee879e</guid>
+      <pubDate>Mon, 21 Dec 2026 18:55:13 GMT</pubDate>
+      <category>开源项目</category>
+      <source url="https://aws.amazon.com/blogs/machine-learning/">AWS ML Blog</source>
+      <description>cross-app-local-ai 是一款开源原生 macOS 应用程序，可通过单个热键为任何应用程序带来文本生成、语音转文本和文本转语音功能。所有三种 AI 功能都可以完全在设备上运行，并可选配 Amazon Bedrock 云推理。每个应用程序的记忆系统会随着时间的推移了解您的写作偏好。</description>
+    </item>
+    <item>
       <title>在运行的语音服务内捕获 CUDA 图中的扩散轨迹</title>
       <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-dee52541956e</link>
       <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-dee52541956e</guid>
@@ -207,13 +225,13 @@
       <description>TL;DR torch.cuda.graph 在独立基准测试中使用起来很简单。当我们将捕获的图表移动到一个服务中，而其他工作在其他线程上运行时，我们更惨痛的教训就来了……</description>
     </item>
     <item>
-      <title>谁动了我的解码内存？恢复分解 LLM 服务中丢失的 KV 缓存</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-6edf3df4c5b3</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-6edf3df4c5b3</guid>
-      <pubDate>Fri, 25 Dec 2026 08:09:53 GMT</pubDate>
-      <category>推理优化</category>
+      <title>对冻结的 552B 稀疏 MoE 的 Batch-1 服务进行分析：带宽墙、路由专家正交性和几何感知近似</title>
+      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-bbb3bd7c8e5d</link>
+      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-bbb3bd7c8e5d</guid>
+      <pubDate>Wed, 23 Dec 2026 11:53:33 GMT</pubDate>
+      <category>论文与基准</category>
       <source url="https://arxiv.org/list/cs.DC/recent">arXiv Systems</source>
-      <description>在预填充解码分解 LLM 服务中，解码端 KV 内存限制批量大小和吞吐量，特别是对于代理工作负载。在预填充到解码切换期间，该容量在分配之前和之后都被浪费。在分配之前，只要队列头超出可用空间，先进先出 (FIFO) 准入就会阻止后续请求……</description>
+      <description>以批量大小 1 提供冻结的 552B 稀疏专家混合 (MoE) 模型，并具有冷提示和严格的尾部保证（1 秒窗口中最慢的 5%，p05），暴露了聚合基准测试隐藏的瓶颈。在双路 DDR4 主机（448 GiB RAM；单节点测量速度为 107.6 GB/s，双路理论速度为 145.5 GB/s）上，配备两个 Tesla P40 GPU（48 GB VRAM）和一个...</description>
     </item>
     <item>
       <title>AI 系统的能源基准测试：将 MLPerf Power 和 Redfish 结合在一起</title>
@@ -234,15 +252,6 @@
       <description>扩散模型为许多生成式视觉 AI 应用提供支持，包括文本到图像、图像编辑和视频恢复。当扩散工作负载运行在...</description>
     </item>
     <item>
-      <title>最大限度地减少分类 LLM 服务中预填充路由的排队外部性</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-3ee5a6be467c</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-3ee5a6be467c</guid>
-      <pubDate>Fri, 25 Dec 2026 09:02:05 GMT</pubDate>
-      <category>推理优化</category>
-      <source url="https://arxiv.org/list/cs.DC/recent">arXiv Systems</source>
-      <description>在分解的 LLM 服务中，预填充路由会为每个请求选择一个预填充实例，根据负载平衡交换缓存关联性，以最大程度地缩短首次Token总时间 (TTFT)。现有保单的 TTFT 较高，主要是由于排队时间较长。之所以会出现这种排队时间，是因为每个请求既是排队延迟的受害者，又是造成排队延迟的罪魁祸首。一次…</description>
-    </item>
-    <item>
       <title>Godwit：在单代期间燃烧 KV 缓存的模型权重</title>
       <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-cb029fe6082c</link>
       <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-cb029fe6082c</guid>
@@ -259,15 +268,6 @@
       <category>论文与基准</category>
       <source url="https://arxiv.org/list/cs.DC/recent">arXiv Systems</source>
       <description>矩阵乘法 (matmul) 是大语言模型 (LLM) 的构建模块。实现三次 matmul 算法的最先进的 matmul 库可实现接近硬件峰值吞吐量。由于 matmul 是大语言模型训练和推理的主要瓶颈，为了实现更多的性能提升，我们需要有效地实现……</description>
-    </item>
-    <item>
-      <title>SourceKV：通过头级索引共享进行长上下文 LLM 推理的高效 KV 检索</title>
-      <link>https://GJWu-zyx.github.io/ai-infra-daily/#story-d579b0832f13</link>
-      <guid isPermaLink="true">https://GJWu-zyx.github.io/ai-infra-daily/#story-d579b0832f13</guid>
-      <pubDate>Fri, 25 Dec 2026 06:17:58 GMT</pubDate>
-      <category>推理优化</category>
-      <source url="https://arxiv.org/list/cs.DC/recent">arXiv Systems</source>
-      <description>长上下文 LLM 推理越来越受到 KV 缓存的限制，其内存占用和每步访问成本随着上下文长度的增加而增长。为了缓解这一瓶颈，KV 检索保留了完整的历史缓存以供以后访问，并在每个解码步骤动态选择 KV 对的子集。然而，许多现有的检索方法减少了……</description>
     </item>
     <item>
       <title>PlateauTree：Ascend NPU 上的硬件平铺对齐草稿树推测解码</title>

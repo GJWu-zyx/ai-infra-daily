@@ -28,8 +28,6 @@ const SITE_URL = "https://GJWu-zyx.github.io/ai-infra-daily";
 const USER_AGENT = `AI-Infra-Daily/1.0 (+${SITE_URL})`;
 const TRANSLATE_ENDPOINT = "https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=auto&tl=zh-CN";
 const TRANSLATION_VERSION = 6;
-const BROWSER_USER_AGENT =
-  "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
 const SOURCE_LIMITS = new Map([
   ["github-releases", 5],
   ["google-news-tech", 6],
@@ -80,7 +78,6 @@ const PUBLISHER_BONUS = new Map([
   ["qbitai.com", 6],
   ["aiera.com.cn", 6],
   ["infoq.cn", 6],
-  ["leiphone.com", 5],
   ["oschina.net", 5],
   ["ithome.com", 4]
 ]);
@@ -385,18 +382,6 @@ const SOURCES = [
     category: "platform"
   },
   {
-    id: "leiphone",
-    name: "雷锋网",
-    shortName: "LP",
-    url: "https://www.leiphone.com/feed",
-    siteUrl: "https://www.leiphone.com/",
-    type: "rss",
-    tier: 4,
-    maxItems: 35,
-    category: "industry",
-    userAgent: BROWSER_USER_AGENT
-  },
-  {
     id: "oschina",
     name: "OSCHINA",
     shortName: "OSC",
@@ -682,7 +667,6 @@ const SOURCE_CAN_SUPPLY_CONTEXT = new Set([
   "aiera",
   "qbitai",
   "infoq-cn",
-  "leiphone",
   "oschina",
   "ithome"
 ]);
