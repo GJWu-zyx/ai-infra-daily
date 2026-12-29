@@ -28,6 +28,8 @@ const SITE_URL = "https://GJWu-zyx.github.io/ai-infra-daily";
 const USER_AGENT = `AI-Infra-Daily/1.0 (+${SITE_URL})`;
 const TRANSLATE_ENDPOINT = "https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=auto&tl=zh-CN";
 const TRANSLATION_VERSION = 6;
+const BROWSER_USER_AGENT =
+  "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
 const SOURCE_LIMITS = new Map([
   ["github-releases", 5],
   ["google-news-tech", 6],
@@ -216,17 +218,6 @@ const SOURCES = [
     category: "compute"
   },
   {
-    id: "blocks-files",
-    name: "Blocks & Files",
-    shortName: "B&F",
-    url: "https://blocksandfiles.com/feed/",
-    siteUrl: "https://blocksandfiles.com/",
-    type: "rss",
-    tier: 4,
-    maxItems: 16,
-    category: "platform"
-  },
-  {
     id: "hf-blog",
     name: "Hugging Face",
     shortName: "HF",
@@ -402,7 +393,8 @@ const SOURCES = [
     type: "rss",
     tier: 4,
     maxItems: 35,
-    category: "industry"
+    category: "industry",
+    userAgent: BROWSER_USER_AGENT
   },
   {
     id: "oschina",
@@ -510,7 +502,10 @@ async function fetchSourceText(source, { url = source.url, cacheKey = source.id 
     const cached = await readFile(path.join(process.env.COLLECT_CACHE_DIR, `${cacheKey}.txt`), "utf8");
     return cached.replace(/^\uFEFF/, "");
   }
-  const response = await fetchWithTimeout(url);
+  const response = await fetchWithTimeout(
+    url,
+    source.userAgent ? { headers: { "User-Agent": source.userAgent } } : {}
+  );
   return response.text();
 }
 
