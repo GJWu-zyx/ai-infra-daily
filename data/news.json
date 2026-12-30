@@ -1,14 +1,14 @@
 {
   "version": 6,
-  "generatedAt": "2026-12-29T03:22:43.071Z",
-  "latestPublishedAt": "2026-12-29T02:51:36.000Z",
+  "generatedAt": "2026-12-30T06:58:40.886Z",
+  "latestPublishedAt": "2026-12-30T06:58:40.886Z",
   "siteUrl": "https://GJWu-zyx.github.io/ai-infra-daily",
   "stats": {
     "stories": 48,
     "sourcesMonitored": 27,
     "sourcesOnline": 27,
-    "fresh24h": 8,
-    "latestPublishedAt": "2026-12-29T02:51:36.000Z"
+    "fresh24h": 13,
+    "latestPublishedAt": "2026-12-30T06:58:40.886Z"
   },
   "categories": [
     {
@@ -24,34 +24,40 @@
       "share": 21
     },
     {
-      "id": "opensource",
-      "label": "开源项目",
-      "count": 8,
-      "share": 17
-    },
-    {
       "id": "research",
       "label": "论文与基准",
-      "count": 4,
-      "share": 8
+      "count": 5,
+      "share": 10
+    },
+    {
+      "id": "platform",
+      "label": "平台工程",
+      "count": 5,
+      "share": 10
+    },
+    {
+      "id": "opensource",
+      "label": "开源项目",
+      "count": 5,
+      "share": 10
     },
     {
       "id": "datacenter",
       "label": "集群与网络",
-      "count": 3,
-      "share": 6
+      "count": 2,
+      "share": 4
     },
     {
       "id": "industry",
       "label": "工程实践",
-      "count": 3,
-      "share": 6
+      "count": 2,
+      "share": 4
     },
     {
       "id": "training",
       "label": "训练系统",
-      "count": 2,
-      "share": 4
+      "count": 1,
+      "share": 2
     }
   ],
   "sources": [
@@ -62,7 +68,7 @@
       "siteUrl": "https://developer.nvidia.com/blog/",
       "status": "ok",
       "fetched": 28,
-      "durationMs": 169
+      "durationMs": 386
     },
     {
       "id": "pytorch",
@@ -71,7 +77,7 @@
       "siteUrl": "https://pytorch.org/blog/",
       "status": "ok",
       "fetched": 10,
-      "durationMs": 27
+      "durationMs": 797
     },
     {
       "id": "mlcommons",
@@ -80,7 +86,7 @@
       "siteUrl": "https://mlcommons.org/",
       "status": "ok",
       "fetched": 12,
-      "durationMs": 39
+      "durationMs": 339
     },
     {
       "id": "meta-engineering",
@@ -89,7 +95,7 @@
       "siteUrl": "https://engineering.fb.com/",
       "status": "ok",
       "fetched": 9,
-      "durationMs": 50
+      "durationMs": 275
     },
     {
       "id": "netflix-tech",
@@ -98,7 +104,7 @@
       "siteUrl": "https://netflixtechblog.com/",
       "status": "ok",
       "fetched": 10,
-      "durationMs": 35
+      "durationMs": 473
     },
     {
       "id": "aws-ml",
@@ -107,7 +113,7 @@
       "siteUrl": "https://aws.amazon.com/blogs/machine-learning/",
       "status": "ok",
       "fetched": 20,
-      "durationMs": 188
+      "durationMs": 409
     },
     {
       "id": "google-research",
@@ -116,7 +122,7 @@
       "siteUrl": "https://research.google/blog/",
       "status": "ok",
       "fetched": 24,
-      "durationMs": 48
+      "durationMs": 595
     },
     {
       "id": "jax",
@@ -125,7 +131,7 @@
       "siteUrl": "https://opensource.googleblog.com/search/label/JAX",
       "status": "ok",
       "fetched": 8,
-      "durationMs": 63
+      "durationMs": 621
     },
     {
       "id": "next-platform",
@@ -134,7 +140,7 @@
       "siteUrl": "https://www.nextplatform.com/",
       "status": "ok",
       "fetched": 20,
-      "durationMs": 79
+      "durationMs": 3257
     },
     {
       "id": "semianalysis",
@@ -143,7 +149,7 @@
       "siteUrl": "https://semianalysis.com/",
       "status": "ok",
       "fetched": 10,
-      "durationMs": 190
+      "durationMs": 447
     },
     {
       "id": "serve-the-home",
@@ -152,7 +158,7 @@
       "siteUrl": "https://www.servethehome.com/",
       "status": "ok",
       "fetched": 6,
-      "durationMs": 64
+      "durationMs": 810
     },
     {
       "id": "hf-blog",
@@ -161,7 +167,7 @@
       "siteUrl": "https://huggingface.co/blog",
       "status": "ok",
       "fetched": 24,
-      "durationMs": 68
+      "durationMs": 470
     },
     {
       "id": "openai",
@@ -170,7 +176,7 @@
       "siteUrl": "https://openai.com/news/",
       "status": "ok",
       "fetched": 14,
-      "durationMs": 236
+      "durationMs": 562
     },
     {
       "id": "deepmind",
@@ -179,7 +185,7 @@
       "siteUrl": "https://deepmind.google/discover/blog/",
       "status": "ok",
       "fetched": 14,
-      "durationMs": 83
+      "durationMs": 635
     },
     {
       "id": "cloudflare",
@@ -188,7 +194,7 @@
       "siteUrl": "https://blog.cloudflare.com/",
       "status": "ok",
       "fetched": 20,
-      "durationMs": 90
+      "durationMs": 573
     },
     {
       "id": "github-ai",
@@ -197,7 +203,7 @@
       "siteUrl": "https://github.blog/ai-and-ml/",
       "status": "ok",
       "fetched": 10,
-      "durationMs": 86
+      "durationMs": 3031
     },
     {
       "id": "latent-space",
@@ -206,7 +212,7 @@
       "siteUrl": "https://www.latent.space/",
       "status": "ok",
       "fetched": 18,
-      "durationMs": 301
+      "durationMs": 3150
     },
     {
       "id": "arxiv-infra",
@@ -215,7 +221,7 @@
       "siteUrl": "https://arxiv.org/list/cs.DC/recent",
       "status": "ok",
       "fetched": 35,
-      "durationMs": 98
+      "durationMs": 1841
     },
     {
       "id": "github-releases",
@@ -223,8 +229,8 @@
       "shortName": "REL",
       "siteUrl": "https://github.com/",
       "status": "ok",
-      "fetched": 25,
-      "durationMs": 540
+      "fetched": 24,
+      "durationMs": 3001
     },
     {
       "id": "hn-serving",
@@ -233,7 +239,7 @@
       "siteUrl": "https://news.ycombinator.com/",
       "status": "ok",
       "fetched": 60,
-      "durationMs": 125
+      "durationMs": 970
     },
     {
       "id": "hn-training",
@@ -242,7 +248,7 @@
       "siteUrl": "https://news.ycombinator.com/",
       "status": "ok",
       "fetched": 60,
-      "durationMs": 141
+      "durationMs": 1051
     },
     {
       "id": "google-news-tech",
@@ -251,7 +257,7 @@
       "siteUrl": "https://news.google.com/",
       "status": "ok",
       "fetched": 55,
-      "durationMs": 134
+      "durationMs": 949
     },
     {
       "id": "aiera",
@@ -260,7 +266,7 @@
       "siteUrl": "https://www.aiera.com.cn/",
       "status": "ok",
       "fetched": 15,
-      "durationMs": 126
+      "durationMs": 4436
     },
     {
       "id": "qbitai",
@@ -269,7 +275,7 @@
       "siteUrl": "https://www.qbitai.com/",
       "status": "ok",
       "fetched": 10,
-      "durationMs": 135
+      "durationMs": 4376
     },
     {
       "id": "infoq-cn",
@@ -278,7 +284,7 @@
       "siteUrl": "https://www.infoq.cn/",
       "status": "ok",
       "fetched": 20,
-      "durationMs": 137
+      "durationMs": 2522
     },
     {
       "id": "oschina",
@@ -287,7 +293,7 @@
       "siteUrl": "https://www.oschina.net/",
       "status": "ok",
       "fetched": 40,
-      "durationMs": 144
+      "durationMs": 4693
     },
     {
       "id": "ithome",
@@ -296,111 +302,33 @@
       "siteUrl": "https://www.ithome.com/",
       "status": "ok",
       "fetched": 45,
-      "durationMs": 154
+      "durationMs": 3108
     }
   ],
   "stories": [
     {
-      "title": "定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布",
-      "url": "https://www.ithome.com/1/048/908.htm",
-      "publishedAt": "2026-12-29T02:51:36.000Z",
-      "summary": "IT之家 12 月 29 日现场消息，在今天上午的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）活动中，摩尔线程正式发布 驱动 AI 基础设施核心算力的旗舰级 GPU ——MTT S6000。 IT之家从发布会现场获悉，MTT S6000 具备 全精度、高算力、大带宽、超互联 的特性。 大显存高带宽，面向万亿级大模型训练与高并发推理负载，减少模型切分、跨卡通信和数据搬运开销 支持 MXFP4 等低精度计算，提供高密度稠密算力，在保障模型效果的同时提升推理吞吐，让每个 Token 更快、更省 长上下文、复杂推理和多步任务深度优化，提升模型部署与服务稳定性，从容支撑智能体、多模态和实时交互等应用 支持多 GPU 系统扩展，可部署于多 GPU 服务器及 AI 集群…",
+      "title": "FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines",
+      "url": "https://arxiv.org/abs/2612.45300v1",
+      "publishedAt": "2026-12-28T18:20:44.000Z",
+      "summary": "Testing a local edit to a scheduler, memory pool, or GPU kernel on a serving engine costs minutes of cold restarts as workers reload unchanged weights and recapture CUDA graphs. Without a queueing model, coding agents waste GPU trials, while serial host work leaves GPUs underutilized; live patching risks stale graph replay, and replacing the engine breaks…",
       "image": "",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "sourceShort": "ITHOME",
-      "category": "compute",
-      "categoryLabel": "GPU 与内核",
-      "formatLabel": "",
-      "relevance": 47.6,
-      "score": 86.4,
-      "id": "b0f7a082ebaf",
-      "lens": "重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
-      "questionZh": "瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？",
-      "titleZh": "定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布",
-      "summaryZh": "IT之家 12 月 29 日现场消息，在今天上午的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）活动中，摩尔线程正式发布 驱动 AI 基础设施核心算力的旗舰级 GPU ——MTT S6000。 IT之家从发布会现场获悉，MTT S6000 具备 全精度、高算力、大带宽、超互联 的特性。 大显存高带宽，面向万亿级大模型训练与高并发推理负载，减少模型切分、跨卡通信和数据搬运开销 支持 MXFP4 等低精度计算，提供高密度稠密算力，在保障模型效果的同时提升推理吞吐，让每个 Token 更快、更省 长上下文、复杂推理和多步任务深度优化…",
+      "source": "arXiv Systems",
+      "sourceId": "arxiv-infra",
+      "sourceShort": "ARXIV",
+      "category": "research",
+      "categoryLabel": "论文与基准",
+      "formatLabel": "论文",
+      "relevance": 42.2,
+      "score": 71.7,
+      "id": "d6e82ef21c17",
+      "lens": "重点看问题定义、系统设计、基线公平性、扩展性与可复现性。",
+      "questionZh": "收益来自算法、系统还是特定硬件条件？基线和消融实验是否足够公平？",
+      "titleZh": "FastRSI 技术报告：生产推理引擎的快速、非侵入式递归自我改进",
+      "summaryZh": "在服务引擎上测试对调度程序、内存池或 GPU 内核的本地编辑需要花费几分钟的冷重启时间，因为工作人员会重新加载未更改的权重并重新捕获 CUDA 图表。如果没有排队模型，编码代理会浪费 GPU 试验，而串行主机工作会使 GPU 得不到充分利用；实时修补可能会导致图表重放过时，并更换引擎故障……",
       "keyPointsZh": [
-        "核心动态：定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布。",
-        "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
-        "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 10 万亿参数 AI 训练",
-      "url": "https://www.ithome.com/1/048/893.htm",
-      "publishedAt": "2026-12-29T02:35:44.000Z",
-      "summary": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程夸娥 3.0 十万卡超级智算集群正式发布。 据摩尔线程官方介绍，夸娥 3.0 是一个十万卡级的超级计算机， 支持 10 万亿参数以上的超大规模 AI 训练 ，采用十万卡单体液冷超节点集群设计，AI 算力可达 240 EFLOPS，系统内存达 25PB，存储容量达 350PB。 IT之家在大会现场获悉，夸娥 3.0 的运行稳定性可达 95% 以上，官方还配套发布了 AI 训练套件，包括诊断工具、仿真工具、精度对齐工具等。",
-      "image": "",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "sourceShort": "ITHOME",
-      "category": "datacenter",
-      "categoryLabel": "集群与网络",
-      "formatLabel": "",
-      "relevance": 37.4,
-      "score": 76,
-      "id": "bc656862bdf5",
-      "lens": "重点看拓扑、拥塞控制、集合通信、存储吞吐和故障域设计。",
-      "questionZh": "拓扑和拥塞会怎样影响扩展效率，故障时数据路径能否快速恢复？",
-      "titleZh": "摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 10 万亿参数 AI 训练",
-      "summaryZh": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程夸娥 3.0 十万卡超级智算集群正式发布。 据摩尔线程官方介绍，夸娥 3.0 是一个十万卡级的超级计算机， 支持 10 万亿参数以上的超大规模 AI 训练 ，采用十万卡单体液冷超节点集群设计，AI 算力可达 240 EFLOPS，系统内存达 25PB，存储容量达 350PB。 IT之家在大会现场获悉，夸娥 3.0 的运行稳定性可达 95% 以上，官方还配套发布了 AI 训练套件，包括诊断工具、仿真工具、精度对齐工具等。",
-      "keyPointsZh": [
-        "核心动态：摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 10 万亿参数 AI 训练。",
-        "技术看点：重点看拓扑、拥塞控制、集合通信、存储吞吐和故障域设计。",
-        "工程问题：拓扑和拥塞会怎样影响扩展效率，故障时数据路径能否快速恢复？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "三呆科技（Sand.ai）开源 MAGI-2 视频生成模型，支持多场景生成与多硬件适配",
-      "url": "https://www.ithome.com/1/048/891.htm",
-      "publishedAt": "2026-12-29T02:33:03.000Z",
-      "summary": "IT之家 12 月 29 日消息，三呆科技（ Sand.ai ）今日宣布开源 MAGI-2 视频生成模型。本次开源的基础模型支持文生视频（T2V）、参考生成（R2V）及首帧图生视频（I2V）。 据介绍，MAGI-2 开源版本采用全注意力机制（Full Attention），支持 16 步采样，可直接输出 540p 或 720p 的有声视频，两种分辨率均支持每秒 25 帧或 12.5 帧。 此次开放的推理代码采用纯 PyTorch 和 FlashAttention 框架 ， 方便开发者将模型移植到不同的硬件平台 。 IT之家注意到，MAGI-2 开源首日就获得了国内外多个开源社区和多家产业合作伙伴的适配支持。包含 vLLM、SGLang、LightX2V 等开源社区…",
-      "image": "",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "sourceShort": "ITHOME",
-      "category": "opensource",
-      "categoryLabel": "开源项目",
-      "formatLabel": "",
-      "relevance": 33.5,
-      "score": 72.1,
-      "id": "8804f4498356",
-      "lens": "重点看实现路径、依赖变化、性能数据、接口兼容与可复现实验。",
-      "questionZh": "如何复现它的基准，它与现有实现的接口、性能和维护成本差异是什么？",
-      "titleZh": "三呆科技（Sand.ai）开源 MAGI-2 视频生成模型，支持多场景生成与多硬件适配",
-      "summaryZh": "IT之家 12 月 29 日消息，三呆科技（ Sand.ai ）今日宣布开源 MAGI-2 视频生成模型。本次开源的基础模型支持文生视频（T2V）、参考生成（R2V）及首帧图生视频（I2V）。 据介绍，MAGI-2 开源版本采用全注意力机制（Full Attention），支持 16 步采样，可直接输出 540p 或 720p 的有声视频，两种分辨率均支持每秒 25 帧或 12.5 帧。 此次开放的推理代码采用纯 PyTorch 和 FlashAttention 框架 ， 方便开发者将模型移植到不同的硬件平台 。 IT之家注意到，MAGI-2…",
-      "keyPointsZh": [
-        "核心动态：三呆科技（Sand.ai）开源 MAGI-2 视频生成模型，支持多场景生成与多硬件适配。",
-        "技术看点：重点看实现路径、依赖变化、性能数据、接口兼容与可复现实验。",
-        "工程问题：如何复现它的基准，它与现有实现的接口、性能和维护成本差异是什么？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "摩尔线程第一台 AI 智算服务器 MTT SGX6000H 发布，号称单台性能强于“国际旗舰 BXXX”",
-      "url": "https://www.ithome.com/1/048/902.htm",
-      "publishedAt": "2026-12-29T02:49:59.000Z",
-      "summary": "IT之家 12 月 29 日现场消息，摩尔线程今日发布其首台 AI 智算服务器 MTT SGX6000H。该产品基于摩尔线程新一代旗舰级 GPU S6000 打造， 单台性能号称强于某“国际旗舰 BXXX” 。 IT之家从发布会现场获悉，MTT SGX6000H 主打高密度、大空间、全互联。该产品采用单机 16 芯设计，打造超大本地 GPU 资源池，满足高密度训练、推理负载。拥有双 FCB 全互联架构，配备 2 个 8 芯全互联域，多任务互不干扰。 同时，该产品内置高速网卡，支撑大规模集群扩展，支持多机横向扩展。 搭载 2.3TB 超大显存 ，支撑更大模型的训练、推理需求。该产品性能相比 MTT SGX5000 提升 5 倍。",
-      "image": "",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "sourceShort": "ITHOME",
-      "category": "compute",
-      "categoryLabel": "GPU 与内核",
-      "formatLabel": "",
-      "relevance": 27.1,
-      "score": 65.9,
-      "id": "3ee0c463449d",
-      "lens": "重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
-      "questionZh": "瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？",
-      "titleZh": "摩尔线程第一台 AI 智算服务器 MTT SGX6000H 发布，号称单台性能强于“国际旗舰 BXXX",
-      "summaryZh": "IT之家 12 月 29 日现场消息，摩尔线程今日发布其首台 AI 智算服务器 MTT SGX6000H。该产品基于摩尔线程新一代旗舰级 GPU S6000 打造， 单台性能号称强于某“国际旗舰 BXXX” 。 IT之家从发布会现场获悉，MTT SGX6000H 主打高密度、大空间、全互联。该产品采用单机 16 芯设计，打造超大本地 GPU 资源池，满足高密度训练、推理负载。拥有双 FCB 全互联架构，配备 2 个 8 芯全互联域，多任务互不干扰。 同时，该产品内置高速网卡，支撑大规模集群扩展，支持多机横向扩展。 搭载 2.3TB 超大显存…",
-      "keyPointsZh": [
-        "核心动态：摩尔线程第一台 AI 智算服务器 MTT SGX6000H 发布，号称单台性能强于“国际旗舰 BXXX。",
-        "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
-        "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
+        "核心动态：FastRSI 技术报告：生产推理引擎的快速、非侵入式递归自我改进。",
+        "技术看点：重点看问题定义、系统设计、基线公平性、扩展性与可复现性。",
+        "工程问题：收益来自算法、系统还是特定硬件条件？基线和消融实验是否足够公平？"
       ],
       "translationVersion": 6
     },
@@ -431,6 +359,58 @@
       "translationVersion": 6
     },
     {
+      "title": "TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升",
+      "url": "https://www.infoq.cn/article/YrjlVQZS8Esh5rDwIa7b",
+      "publishedAt": "2026-12-30T06:58:40.886Z",
+      "summary": "点击查看原文>",
+      "image": "",
+      "source": "InfoQ 中文",
+      "sourceId": "infoq-cn",
+      "sourceShort": "INFOQ",
+      "category": "platform",
+      "categoryLabel": "平台工程",
+      "formatLabel": "",
+      "relevance": 19.4,
+      "score": 62.4,
+      "id": "fa2c78703660",
+      "lens": "重点看 GPU 调度粒度、隔离机制、弹性策略、可观测性与多租户边界。",
+      "questionZh": "调度与隔离机制是否清晰，监控指标能否定位排队、抖动和资源碎片？",
+      "titleZh": "TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升",
+      "summaryZh": "据InfoQ 中文介绍，TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升。从工程视角看，重点看 GPU 调度粒度、隔离机制、弹性策略、可观测性与多租户边界。",
+      "keyPointsZh": [
+        "核心动态：TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升。",
+        "技术看点：重点看 GPU 调度粒度、隔离机制、弹性策略、可观测性与多租户边界。",
+        "工程问题：调度与隔离机制是否清晰，监控指标能否定位排队、抖动和资源碎片？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "历时 40 天接力：openPangu 打通昇腾 950 与 A3 训推全流程，6 大代码仓开源",
+      "url": "https://www.ithome.com/1/049/681.htm",
+      "publishedAt": "2026-12-30T06:03:09.000Z",
+      "summary": "IT之家 12 月 30 日消息，公众号“昇腾 CANN”今天（12 月 30 日）发布博文， 宣布 openPangu × 昇腾训推全链路实践代码正式开源。 IT之家注：openPangu（开源盘古）属于盘古大模型家族，基于昇腾（Ascend）原生训练与推理，目的是给业界提供“用好昇腾”的最佳实践参考，也用来搭建 Agent 时代的智能底座。 博文指出自 11 月 19 日至 12 月 28 日（相隔约 40 天），openPangu 在昇腾 950 与 A3 系列产品上的训练、推理、Agentic RL、沙箱与算子实践，已全部汇聚到 openPangu/Pangu-Infra 代码仓合集。 六个仓库的地址如下： 仓库 代码仓地址 openPangu-training-system…",
+      "image": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "sourceShort": "ITHOME",
+      "category": "compute",
+      "categoryLabel": "GPU 与内核",
+      "formatLabel": "",
+      "relevance": 22.3,
+      "score": 60.9,
+      "id": "bf502aabf148",
+      "lens": "重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+      "questionZh": "瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？",
+      "titleZh": "历时 40 天接力：openPangu 打通昇腾 950 与 A3 训推全流程，6 大代码仓开源",
+      "summaryZh": "IT之家 12 月 30 日消息，公众号“昇腾 CANN”今天（12 月 30 日）发布博文， 宣布 openPangu × 昇腾训推全链路实践代码正式开源。 IT之家注：openPangu（开源盘古）属于盘古大模型家族，基于昇腾（Ascend）原生训练与推理，目的是给业界提供“用好昇腾”的最佳实践参考，也用来搭建 Agent 时代的智能底座。 博文指出自 11 月 19 日至 12 月 28 日（相隔约 40 天），openPangu 在昇腾 950 与 A3 系列产品上的训练、推理、Agentic RL、沙箱与算子实践，已全部汇聚到…",
+      "keyPointsZh": [
+        "核心动态：历时 40 天接力：openPangu 打通昇腾 950 与 A3 训推全流程，6 大代码仓开源。",
+        "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+        "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
+      ],
+      "translationVersion": 6
+    },
+    {
       "title": "Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names",
       "url": "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names",
       "publishedAt": "2026-12-16T18:50:09.000Z",
@@ -457,10 +437,192 @@
       "translationVersion": 6
     },
     {
-      "title": "Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed",
-      "url": "https://arxiv.org/abs/2612.40458v1",
-      "publishedAt": "2026-12-24T07:12:50.000Z",
-      "summary": "We present Rivus, a distributed KV caching framework that serves remote CPU KV cache at near-GPU speed. Rivus achieves this through a sophisticated data plane with three key capabilities: (1) eliminating RDMA transfer fragmentation caused by PagedAttention, (2) overlapping layer-wise remote transfers with prefill computation, and (3) minimizing…",
+      "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
+      "url": "https://arxiv.org/abs/2612.45601v1",
+      "publishedAt": "2026-12-28T22:04:19.000Z",
+      "summary": "Multi-tenant serving of large language models (LLMs) on resource-constrained heterogeneous workstations can improve resource utilization and aggregate throughput, but energy-efficient resource allocation under diverse tenant latency requirements remains challenging. Mixture-of-Experts (MoE) execution strategies distribute computation and memory differently…",
+      "image": "",
+      "source": "arXiv Systems",
+      "sourceId": "arxiv-infra",
+      "sourceShort": "ARXIV",
+      "category": "platform",
+      "categoryLabel": "平台工程",
+      "formatLabel": "论文",
+      "relevance": 29,
+      "score": 60.2,
+      "id": "1016f487acb3",
+      "lens": "重点看 GPU 调度粒度、隔离机制、弹性策略、可观测性与多租户边界。",
+      "questionZh": "调度与隔离机制是否清晰，监控指标能否定位排队、抖动和资源碎片？",
+      "titleZh": "Cetus：描述有限异构资源上的节能多租户 MoE 部署决策",
+      "summaryZh": "在资源受限的异构工作站上提供大语言模型 (LLM) 的多租户服务可以提高资源利用率和聚合吞吐量，但在不同租户延迟要求下的节能资源分配仍然具有挑战性。专家混合 (MoE) 执行策略以不同的方式分配计算和内存……",
+      "keyPointsZh": [
+        "核心动态：Cetus：描述有限异构资源上的节能多租户 MoE 部署决策。",
+        "技术看点：重点看 GPU 调度粒度、隔离机制、弹性策略、可观测性与多租户边界。",
+        "工程问题：调度与隔离机制是否清晰，监控指标能否定位排队、抖动和资源碎片？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "Trojan Workers in Decentralized LLM Inference",
+      "url": "https://arxiv.org/abs/2612.47153v1",
+      "publishedAt": "2026-12-29T18:47:22.000Z",
+      "summary": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work…",
+      "image": "",
+      "source": "arXiv Systems",
+      "sourceId": "arxiv-infra",
+      "sourceShort": "ARXIV",
+      "category": "inference",
+      "categoryLabel": "推理优化",
+      "formatLabel": "论文",
+      "relevance": 13.5,
+      "score": 54,
+      "id": "953ea3d9a919",
+      "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+      "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
+      "titleZh": "去中心化 LLM 推理中的特洛伊木马工作者",
+      "summaryZh": "Akvan 等去中心化人工智能蠕虫将开放式大语言模型 (LLM) 跨受感染的边缘和物联网设备进行分片，以在没有中央服务器或终止开关的情况下生成漏洞利用。由于权重是公开的，防御者可以通过托管一个内部层的蜜罐（特洛伊木马）工作人员加入群体，以悄悄地破坏生成的代码。之前的工作…",
+      "keyPointsZh": [
+        "核心动态：去中心化 LLM 推理中的特洛伊木马工作者。",
+        "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+        "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "16GB 内存就能跑：Unsloth 量化阿里 Qwen4 AI 大模型，单张 RTX 5090 每秒狂飙 450 词元",
+      "url": "https://www.ithome.com/1/049/661.htm",
+      "publishedAt": "2026-12-30T04:57:54.000Z",
+      "summary": "IT之家 12 月 30 日消息，科技媒体 Wccftech 昨日（12 月 29 日）发布博文，报道称 Unsloth 发布了新的 Dynamic v3.5（UD3.5）量化算法，并首发应用于 Qwen4-35B-A3B 的 GGUF 本地模型，16GB 内存设备也能本地跑通。 IT之家注：官方推文显示为 16GB RAM，在官方支持文档中并未明确说明是内存还是显存，这里以推文的 RAM 内存翻译。 相比较其它量化方案，UD3.5 的推理长度减少 10% 至 20%，更接近原版 FP8 模型，准确率和恢复率也更高。在 16GB 至 19GB 的相同体积下，其 KL 散度比 GSQ-RCO 低 11% 至 23%。 Unsloth 的 Dynamic v3.5 GGUFs 在仅 15.7 GB…",
+      "image": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "sourceShort": "ITHOME",
+      "category": "compute",
+      "categoryLabel": "GPU 与内核",
+      "formatLabel": "",
+      "relevance": 15.8,
+      "score": 53.9,
+      "id": "ff3c94724334",
+      "lens": "重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+      "questionZh": "瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？",
+      "titleZh": "16GB 内存就能跑：Unsloth 量化阿里 Qwen4 AI 大模型，单张 RTX 5090 每秒狂飙 450 词元",
+      "summaryZh": "IT之家 12 月 30 日消息，科技媒体 Wccftech 昨日（12 月 29 日）发布博文，报道称 Unsloth 发布了新的 Dynamic v3.5（UD3.5）量化算法，并首发应用于 Qwen4-35B-A3B 的 GGUF 本地模型，16GB 内存设备也能本地跑通。 IT之家注：官方推文显示为 16GB RAM，在官方支持文档中并未明确说明是内存还是显存，这里以推文的 RAM 内存翻译。 相比较其它量化方案，UD3.5 的推理长度减少 10% 至 20%，更接近原版 FP8 模型，准确率和恢复率也更高。在 16GB 至 19GB…",
+      "keyPointsZh": [
+        "核心动态：16GB 内存就能跑：Unsloth 量化阿里 Qwen4 AI 大模型，单张 RTX 5090 每秒狂飙 450 词元。",
+        "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+        "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "QUESO: Storage-Assisted Quantization Error Compensation for On-Device LLM Inference",
+      "url": "https://arxiv.org/abs/2612.44512v1",
+      "publishedAt": "2026-12-28T08:56:12.000Z",
+      "summary": "On-device large language model (LLM) inference enables low-latency and privacy-preserving computation but faces challenges from limited memory capacity and bandwidth. While quantization can fit a model into limited memory, it degrades accuracy at low bit widths. To recover the loss, existing compensation methods keep residuals alongside the quantized…",
+      "image": "",
+      "source": "arXiv Systems",
+      "sourceId": "arxiv-infra",
+      "sourceShort": "ARXIV",
+      "category": "inference",
+      "categoryLabel": "推理优化",
+      "formatLabel": "论文",
+      "relevance": 27.6,
+      "score": 52.9,
+      "id": "63ee0ebf7c58",
+      "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+      "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
+      "titleZh": "QUESO：用于设备上 LLM 推理的存储辅助量化误差补偿",
+      "summaryZh": "设备上大语言模型 (LLM) 推理可实现低延迟和隐私保护计算，但面临内存容量和带宽有限的挑战。虽然量化可以将模型放入有限的内存中，但它会降低低位宽时的精度。为了弥补损失，现有的补偿方法将残差与量化的......",
+      "keyPointsZh": [
+        "核心动态：QUESO：用于设备上 LLM 推理的存储辅助量化误差补偿。",
+        "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+        "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "TetraBack: Identifying and Correcting Optimization Bias in Microscaled 4-bit Training",
+      "url": "https://arxiv.org/abs/2612.45839v1",
+      "publishedAt": "2026-12-29T03:11:49.000Z",
+      "summary": "Microscaled 4-bit weight and activation quantization (W4A4) accelerates LLM inference, but maintaining accuracy at such low precision remains challenging. Activation quantization is a major source of this degradation, yet its effects on training dynamics remain underexplored. In this work, we show that this accuracy gap stems partly from optimization bias…",
+      "image": "",
+      "source": "arXiv Systems",
+      "sourceId": "arxiv-infra",
+      "sourceShort": "ARXIV",
+      "category": "training",
+      "categoryLabel": "训练系统",
+      "formatLabel": "论文",
+      "relevance": 19.2,
+      "score": 52.7,
+      "id": "fda2aca62909",
+      "lens": "重点看并行切分、通信重叠、显存峰值、容错恢复与训练吞吐。",
+      "questionZh": "通信占比、显存峰值、扩展效率与故障恢复路径分别是多少？",
+      "titleZh": "TetraBack：识别并纠正微型 4 位训练中的优化偏差",
+      "summaryZh": "微尺度 4 位权重和激活量化 (W4A4) 可加速 LLM 推理，但在如此低的精度下保持准确性仍然具有挑战性。激活量化是这种退化的主要原因，但其对训练动态的影响仍未得到充分研究。在这项工作中，我们表明这种准确性差距部分源于优化偏差……",
+      "keyPointsZh": [
+        "核心动态：TetraBack：识别并纠正微型 4 位训练中的优化偏差。",
+        "技术看点：重点看并行切分、通信重叠、显存峰值、容错恢复与训练吞吐。",
+        "工程问题：通信占比、显存峰值、扩展效率与故障恢复路径分别是多少？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "llm-d: Open distributed inference for agents on Google Cloud TPUs and GPUs",
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference",
+      "publishedAt": "2026-12-30T04:22:57.000Z",
+      "summary": "Hacker News discussion · 3 points · 0 comments",
+      "image": "",
+      "source": "Hacker News · Inference",
+      "sourceId": "hn-serving",
+      "sourceShort": "HN",
+      "category": "compute",
+      "categoryLabel": "GPU 与内核",
+      "formatLabel": "",
+      "relevance": 12.3,
+      "score": 52.5,
+      "id": "954b49145c5b",
+      "lens": "重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+      "questionZh": "瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？",
+      "titleZh": "llm-d：为 Google Cloud TPU 和 GPU 上的代理开放分布式推理",
+      "summaryZh": "据Hacker News · Inference介绍，llm-d：为 Google Cloud TPU 和 GPU 上的代理开放分布式推理。从工程视角看，重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+      "keyPointsZh": [
+        "核心动态：llm-d：为 Google Cloud TPU 和 GPU 上的代理开放分布式推理。",
+        "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+        "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration",
+      "url": "https://arxiv.org/abs/2612.47152v1",
+      "publishedAt": "2026-12-29T18:45:40.000Z",
+      "summary": "The AI-RAN paradigm envisions shared \\gpu infrastructure concurrently serving \\gls{ran} and \\gls{ai} workloads, unlocking new revenue streams and improving resource utilization. However, unregulated \\gpu sharing can compromise \\gls{ran} reliability, while strict partitioning wastes resources. To address this challenge, we present \\name, a full-stack…",
+      "image": "",
+      "source": "arXiv Systems",
+      "sourceId": "arxiv-infra",
+      "sourceShort": "ARXIV",
+      "category": "platform",
+      "categoryLabel": "平台工程",
+      "formatLabel": "论文",
+      "relevance": 11.8,
+      "score": 52.3,
+      "id": "96b74159ba9a",
+      "lens": "重点看 GPU 调度粒度、隔离机制、弹性策略、可观测性与多租户边界。",
+      "questionZh": "调度与隔离机制是否清晰，监控指标能否定位排队、抖动和资源碎片？",
+      "titleZh": "ARISE：AI-RAN基础设施共享和弹性编排",
+      "summaryZh": "AI-RAN 范例设想共享 GPU 基础设施同时服务 gls{ran} 和 \\gls{ai} 工作负载，释放新的收入来源并提高资源利用率。然而，不受监管的\\gpu共享可能会损害\\gls{ran}的可靠性，而严格的分区会浪费资源。为了应对这一挑战，我们提出了\\name，一个全栈......",
+      "keyPointsZh": [
+        "核心动态：ARISE：AI-RAN基础设施共享和弹性编排。",
+        "技术看点：重点看 GPU 调度粒度、隔离机制、弹性策略、可观测性与多租户边界。",
+        "工程问题：调度与隔离机制是否清晰，监控指标能否定位排队、抖动和资源碎片？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "Shunt: Bit-Level Operand-Aware Power Modeling and Column-Shared Co-Design for GPU Tensor Cores",
+      "url": "https://arxiv.org/abs/2612.46610v1",
+      "publishedAt": "2026-12-29T13:44:03.000Z",
+      "summary": "Under a fixed power limit, operand values alter GPU throughput even at invariant instruction counts and L1 traffic. Counter-based power models assign fixed per-event costs, missing bit-level switching and its power-cap frequency response. Shunt extracts fused dot-product switching features from operand bitstreams, adds measured traffic and non-Tensor…",
       "image": "",
       "source": "arXiv Systems",
       "sourceId": "arxiv-infra",
@@ -468,15 +630,67 @@
       "category": "compute",
       "categoryLabel": "GPU 与内核",
       "formatLabel": "论文",
-      "relevance": 47,
-      "score": 57,
-      "id": "5a42f74fb69b",
+      "relevance": 14.1,
+      "score": 52.3,
+      "id": "07a82c02c1ba",
       "lens": "重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
       "questionZh": "瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？",
-      "titleZh": "Rivus：退出 HBM？以本地 GPU 速度提供无限远程 CPU KV 缓存",
-      "summaryZh": "我们推出了 Rivus，一种分布式 KV 缓存框架，它以接近 GPU 的速度为远程 CPU KV 缓存提供服务。 Rivus 通过具有三个关键功能的复杂数据平面实现了这一目标：(1) 消除由 PagedAttention 引起的 RDMA 传输碎片，(2) 通过预填充计算重叠分层远程传输，以及 (3) 最小化……",
+      "titleZh": "Shunt：位级操作数感知功耗建模和 GPU 张量核心的列共享协同设计",
+      "summaryZh": "在固定功率限制下，即使指令数和 L1 流量不变，操作数值也会改变 GPU 吞吐量。基于计数器的功率模型分配固定的每个事件成本，缺少位级切换及其功率上限频率响应。 Shunt 从操作数比特流中提取融合点积交换特征，添加测量流量和非张量……",
       "keyPointsZh": [
-        "核心动态：Rivus：退出 HBM？以本地 GPU 速度提供无限远程 CPU KV 缓存。",
+        "核心动态：Shunt：位级操作数感知功耗建模和 GPU 张量核心的列共享协同设计。",
+        "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+        "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "华为新年致辞：战略聚焦，激发活力，全力以赴抓住时代机遇",
+      "url": "https://www.ithome.com/1/049/574.htm",
+      "publishedAt": "2026-12-30T03:25:21.000Z",
+      "summary": "IT之家 12 月 30 日消息，今天（30 日）上午，华为轮值董事长徐直军发表 2027 年新年致辞，主题为“战略聚焦，激发活力，全力以赴抓住时代机遇”。 IT之家附致辞全文如下： 迎难而上，再启新程。经过全体员工八年的艰苦努力，在客户、伙伴的支持下，我们迈上了新的台阶：2026 年销售收入预计超过 1 万亿元人民币，创历史新高！ 公司通过战略聚焦，实现稳健经营，业务发展态势良好。我们助力运营商建成 60 万个 5G-A站点，为 1.8 亿用户带来极速体验；昇腾 950 系列产品开始规模服务互联网企业和模型公司，为大模型训练与推理应用提供强劲的算力支撑；在金融、公共事业、制造、电力等行业，发展 CANN 等开发者生态，将 AI 技术与行业场景深度融合；鸿蒙手机及平板 / PC 设备数超过 1 亿台…",
+      "image": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "sourceShort": "ITHOME",
+      "category": "compute",
+      "categoryLabel": "GPU 与内核",
+      "formatLabel": "",
+      "relevance": 14.4,
+      "score": 51.8,
+      "id": "825dbc37414c",
+      "lens": "重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+      "questionZh": "瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？",
+      "titleZh": "华为新年致辞：战略聚焦，激发活力，全力以赴抓住时代机遇",
+      "summaryZh": "IT之家 12 月 30 日消息，今天（30 日）上午，华为轮值董事长徐直军发表 2027 年新年致辞，主题为“战略聚焦，激发活力，全力以赴抓住时代机遇”。 IT之家附致辞全文如下： 迎难而上，再启新程。经过全体员工八年的艰苦努力，在客户、伙伴的支持下，我们迈上了新的台阶：2026 年销售收入预计超过 1 万亿元人民币，创历史新高！ 公司通过战略聚焦，实现稳健经营，业务发展态势良好。我们助力运营商建成 60 万个 5G-A站点，为 1.8 亿用户带来极速体验；昇腾 950 系列产品开始规模服务互联网企业和模型公司…",
+      "keyPointsZh": [
+        "核心动态：华为新年致辞：战略聚焦，激发活力，全力以赴抓住时代机遇。",
+        "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+        "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "全盘托出！昇腾破百万后，openPangu把「国芯训国模」秘籍全开源了",
+      "url": "https://aiera.com.cn/2026/12/30/other/admin/130291/%e5%85%a8%e7%9b%98%e6%89%98%e5%87%ba%ef%bc%81%e6%98%87%e8%85%be%e7%a0%b4%e7%99%be%e4%b8%87%e5%90%8e%ef%bc%8copenpangu%e6%8a%8a%e3%80%8c%e5%9b%bd%e8%8a%af%e8%ae%ad%e5%9b%bd%e6%a8%a1%e3%80%8d%e7%a7%98",
+      "publishedAt": "2026-12-30T00:05:18.000Z",
+      "summary": "12月12日，2026昇腾开源软件大会上，华为副总裁张熙伟说了一句话： 明年，国内大模型参数将从万亿级迈向10万亿级。",
+      "image": "",
+      "source": "新智元",
+      "sourceId": "aiera",
+      "sourceShort": "XZY",
+      "category": "compute",
+      "categoryLabel": "GPU 与内核",
+      "formatLabel": "",
+      "relevance": 13.5,
+      "score": 51.4,
+      "id": "bfc930512738",
+      "lens": "重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+      "questionZh": "瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？",
+      "titleZh": "全盘托出！昇腾破百万后，openPangu把「国芯训国模」秘籍全开源了",
+      "summaryZh": "12月12日，2026昇腾开源软件大会上，华为副总裁张熙伟说了一句话： 明年，国内大模型参数将从万亿级迈向10万亿级。",
+      "keyPointsZh": [
+        "核心动态：全盘托出！昇腾破百万后，openPangu把「国芯训国模」秘籍全开源了。",
         "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
         "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
       ],
@@ -535,62 +749,10 @@
       "translationVersion": 6
     },
     {
-      "title": "摩尔线程“庐山”工程第一片晶圆首秀，全国产打造",
-      "url": "https://www.ithome.com/1/048/887.htm",
-      "publishedAt": "2026-12-29T02:25:12.000Z",
-      "summary": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程创始人、董事长兼 CEO 张建中发表演讲。 张建中表示，中国芯片如果不能中国造，那么芯片主权就不可能掌握在自己手里。所以在三年前，摩尔线程创建了一个项目 —— 庐山工程 。 张建中介绍称，从芯片设计、晶圆生产、封装模组、冷却散热、服务器网络、超节点、训练应用，整个环节就如同翻越每一个山峰，遇到了特别多难题。整个过程中，从头到尾可能有好几百家上下游合作伙伴，一起翻越庐山当中的每一座山峰。 张建中还晒出了庐山工程的第一片晶圆。IT之家附图如下：",
-      "image": "",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "sourceShort": "ITHOME",
-      "category": "compute",
-      "categoryLabel": "GPU 与内核",
-      "formatLabel": "",
-      "relevance": 9.7,
-      "score": 48.3,
-      "id": "b8f077b7b25c",
-      "lens": "重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
-      "questionZh": "瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？",
-      "titleZh": "摩尔线程“庐山”工程第一片晶圆首秀，全国产打造",
-      "summaryZh": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程创始人、董事长兼 CEO 张建中发表演讲。 张建中表示，中国芯片如果不能中国造，那么芯片主权就不可能掌握在自己手里。所以在三年前，摩尔线程创建了一个项目 —— 庐山工程 。 张建中介绍称，从芯片设计、晶圆生产、封装模组、冷却散热、服务器网络、超节点、训练应用，整个环节就如同翻越每一个山峰，遇到了特别多难题。整个过程中，从头到尾可能有好几百家上下游合作伙伴，一起翻越庐山当中的每一座山峰。 张建中还晒出了庐山工程的第一片晶圆…",
-      "keyPointsZh": [
-        "核心动态：摩尔线程“庐山”工程第一片晶圆首秀，全国产打造。",
-        "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
-        "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "QVAC Grid Benchmarks vs vLLM & SGLang: C++ Architecture, Sidecar & Limits",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xRTM2T3pXQU9fbFVrVlBpNkdVNnFUSklzMG9RS1huXzJNakhCU2RsYUZVTkREeUNhOU1tbWI4MmJyUHpOQVY0YVE2dWtwNUhncTd2OXVZdEhwbzI5cFQzVV9LZlRGUXIybnkxS3l3?oc=5",
-      "publishedAt": "2026-12-18T16:00:00.000Z",
-      "summary": "",
-      "image": "",
-      "source": "GitHub",
-      "sourceId": "google-news-tech",
-      "sourceShort": "GITHU",
-      "category": "opensource",
-      "categoryLabel": "开源项目",
-      "formatLabel": "基准测试",
-      "relevance": 44,
-      "score": 47,
-      "id": "dfc5af83a0d9",
-      "lens": "重点看实现路径、依赖变化、性能数据、接口兼容与可复现实验。",
-      "questionZh": "如何复现它的基准，它与现有实现的接口、性能和维护成本差异是什么？",
-      "titleZh": "QVAC 网格基准与 vLLM 和 SGLang：C++ 架构、Sidecar 和限制",
-      "summaryZh": "据GitHub介绍，QVAC 网格基准与 vLLM 和 SGLang：C++ 架构、Sidecar 和限制。从工程视角看，重点看实现路径、依赖变化、性能数据、接口兼容与可复现实验。",
-      "keyPointsZh": [
-        "核心动态：QVAC 网格基准与 vLLM 和 SGLang：C++ 架构、Sidecar 和限制。",
-        "技术看点：重点看实现路径、依赖变化、性能数据、接口兼容与可复现实验。",
-        "工程问题：如何复现它的基准，它与现有实现的接口、性能和维护成本差异是什么？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "TensorBridge: Bridging Microscaled FP4 Weights to FP8 Tensor Cores for LLM Serving",
-      "url": "https://arxiv.org/abs/2612.39491v1",
-      "publishedAt": "2026-12-23T16:50:37.000Z",
-      "summary": "Low-bit LLM serving increasingly targets W4A8 execution, where 4-bit weights reduce memory traffic while 8-bit activations retain a high-throughput Tensor Core path. NVFP4 is an attractive checkpoint format for this regime because its E2M1 payloads and group-16 E4M3 scales preserve accuracy better than coarse integer W4 formats. However, deployed GPUs…",
+      "title": "CacheSplice: An Efficient Self-Speculative System for Long-Context Large Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.45583v1",
+      "publishedAt": "2026-12-28T21:32:48.000Z",
+      "summary": "Large language models (LLMs) are increasingly used in long-context applications, such as code understanding, document analysis, and agents. In long-context inference, the key-value (KV) cache becomes the bottleneck of both GPU memory and decoding speed. Existing optimizations for long-context inference cannot achieve low GPU memory, high speed, and high…",
       "image": "",
       "source": "arXiv Systems",
       "sourceId": "arxiv-infra",
@@ -598,43 +760,225 @@
       "category": "inference",
       "categoryLabel": "推理优化",
       "formatLabel": "论文",
-      "relevance": 36.1,
-      "score": 46.1,
-      "id": "f2b837c08ff6",
+      "relevance": 17.7,
+      "score": 48.7,
+      "id": "74e0f4c4498e",
       "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
       "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
-      "titleZh": "TensorBridge：将微型 FP4 权重桥接到 FP8 张量核心，以提供 LLM 服务",
-      "summaryZh": "低位 LLM 服务越来越多地针对 W4A8 执行，其中 4 位权重减少内存流量，而 8 位激活保留高吞吐量 Tensor Core 路径。对于这种机制来说，NVFP4 是一种有吸引力的检查点格式，因为它的 E2M1 有效负载和 16 组 E4M3 尺度比粗整数 W4 格式更好地保持精度。然而，部署的 GPU...",
+      "titleZh": "CacheSplice：一种用于长上下文大语言模型推理的高效自推测系统",
+      "summaryZh": "大语言模型 (LLM) 越来越多地用于长上下文应用程序，例如代码理解、文档分析和代理。在长上下文推理中，键值（KV）缓存成为GPU内存和解码速度的瓶颈。现有的长上下文推理优化无法实现低 GPU 内存、高速和高...",
       "keyPointsZh": [
-        "核心动态：TensorBridge：将微型 FP4 权重桥接到 FP8 张量核心，以提供 LLM 服务。",
+        "核心动态：CacheSplice：一种用于长上下文大语言模型推理的高效自推测系统。",
         "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
         "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
       ],
       "translationVersion": 6
     },
     {
-      "title": "OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼",
-      "url": "https://www.oschina.net/news/504591/surprising-agent-behavior-in-eim1",
-      "publishedAt": "2026-12-28T08:51:14.000Z",
-      "summary": "12 月 17 日，OpenAI 员工让一组 AI agent 去做芯片软件优化。这些 agent 跑在 EIM-1 上，那是一个不打算对外部署的试验性研究模型。它们本来在探索怎么解释 GPU 程序怎么执行，结果开始写诗、作曲、给故事画插图，内容有时跟原任务有关，有时没有。 OpenAI 在 12 月 23 日发布了一份很长的复盘报告，主标题《A sonnet ...",
+      "title": "Model-Specific Selection of Key and Value Codebooks for 2-Bit KV-Cache Quantization",
+      "url": "https://arxiv.org/abs/2612.45999v1",
+      "publishedAt": "2026-12-28T18:26:33.000Z",
+      "summary": "Two-bit key-value (KV) cache quantization commonly applies one reconstruction codebook to all models, although the codebook that minimizes language-model loss can differ between keys and values and across model families. This paper studies an offline procedure that assigns each model a single fixed pair of key and value codebooks. The pair is chosen from a…",
       "image": "",
-      "source": "OSCHINA",
-      "sourceId": "oschina",
-      "sourceShort": "OSC",
-      "category": "industry",
-      "categoryLabel": "工程实践",
-      "formatLabel": "工程实践",
-      "relevance": 13.4,
-      "score": 45.1,
-      "id": "bbd0dee6b77b",
-      "lens": "重点看生产约束、架构权衡、排障过程与可迁移的工程经验。",
-      "questionZh": "哪些约束和取舍可以迁移到自己的生产环境，哪些只适用于特定系统？",
-      "titleZh": "OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼",
-      "summaryZh": "12 月 17 日，OpenAI 员工让一组 AI agent 去做芯片软件优化。这些 agent 跑在 EIM-1 上，那是一个不打算对外部署的试验性研究模型。它们本来在探索怎么解释 GPU 程序怎么执行，结果开始写诗、作曲、给故事画插图，内容有时跟原任务有关，有时没有。 OpenAI 在 12 月 23 日发布了一份很长的复盘报告，主标题《A sonnet ...",
+      "source": "arXiv Systems",
+      "sourceId": "arxiv-infra",
+      "sourceShort": "ARXIV",
+      "category": "inference",
+      "categoryLabel": "推理优化",
+      "formatLabel": "论文",
+      "relevance": 19.1,
+      "score": 48.7,
+      "id": "a9b5ef5716ac",
+      "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+      "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
+      "titleZh": "用于 2 位 KV 缓存量化的特定于模型的键和值码本选择",
+      "summaryZh": "两位键值 (KV) 缓存量化通常将一个重建码本应用于所有模型，尽管最小化语言模型损失的码本在键和值之间以及跨模型系列之间可能有所不同。本文研究了一种离线程序，为每个模型分配一对固定的键和值密码本。这对是从…",
       "keyPointsZh": [
-        "核心动态：OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼。",
-        "技术看点：重点看生产约束、架构权衡、排障过程与可迁移的工程经验。",
-        "工程问题：哪些约束和取舍可以迁移到自己的生产环境，哪些只适用于特定系统？"
+        "核心动态：用于 2 位 KV 缓存量化的特定于模型的键和值码本选择。",
+        "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+        "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps",
+      "url": "https://arxiv.org/abs/2612.46444v1",
+      "publishedAt": "2026-12-29T11:48:28.000Z",
+      "summary": "Speculative decoding accelerates autoregressive LLM inference by using a lightweight drafter to propose tokens that the target verifies in parallel. Recent high-performance drafters improve proposal quality by conditioning on intermediate features from the target model. This coupling, however, makes the drafter difficult to reuse when the target changes.…",
+      "image": "",
+      "source": "arXiv Systems",
+      "sourceId": "arxiv-infra",
+      "sourceShort": "ARXIV",
+      "category": "research",
+      "categoryLabel": "论文与基准",
+      "formatLabel": "论文",
+      "relevance": 10.8,
+      "score": 48.2,
+      "id": "e2d1cf4693c2",
+      "lens": "重点看问题定义、系统设计、基线公平性、扩展性与可复现性。",
+      "questionZh": "收益来自算法、系统还是特定硬件条件？基线和消融实验是否足够公平？",
+      "titleZh": "RelaySpec：使用线性映射调整冻结的推测绘图器",
+      "summaryZh": "推测性解码通过使用轻量级起草器提出目标并行验证的标记来加速自回归 LLM 推理。最近的高性能起草者通过调节目标模型的中间特征来提高提案质量。然而，这种耦合使得起草者在目标发生变化时难以重用。...",
+      "keyPointsZh": [
+        "核心动态：RelaySpec：使用线性映射调整冻结的推测绘图器。",
+        "技术看点：重点看问题定义、系统设计、基线公平性、扩展性与可复现性。",
+        "工程问题：收益来自算法、系统还是特定硬件条件？基线和消融实验是否足够公平？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "Efficient Serving of LLM Agents on MoE Models",
+      "url": "https://arxiv.org/abs/2612.44757v1",
+      "publishedAt": "2026-12-28T12:28:51.000Z",
+      "summary": "With the widespread adoption of LLM agents, cloud inference engines increasingly serve agentic workflows on Mixture-of-Experts (MoE) models. However, since prior work addresses agentic workflows and MoE serving optimization separately, serving systems typically handle their bottleneck of expert data movement without exploiting higher-level agentic workflow…",
+      "image": "",
+      "source": "arXiv Systems",
+      "sourceId": "arxiv-infra",
+      "sourceShort": "ARXIV",
+      "category": "research",
+      "categoryLabel": "论文与基准",
+      "formatLabel": "论文",
+      "relevance": 20.9,
+      "score": 47.8,
+      "id": "116c2a28d2ba",
+      "lens": "重点看问题定义、系统设计、基线公平性、扩展性与可复现性。",
+      "questionZh": "收益来自算法、系统还是特定硬件条件？基线和消融实验是否足够公平？",
+      "titleZh": "大语言模型代理在 MoE 模型上的高效服务",
+      "summaryZh": "随着 LLM 代理的广泛采用，云推理引擎越来越多地为混合专家 (MoE) 模型上的代理工作流程提供服务。然而，由于之前的工作分别解决了代理工作流程和 MoE 服务优化，服务系统通常会在不利用更高级别的代理工作流程的情况下处理专家数据移动的瓶颈……",
+      "keyPointsZh": [
+        "核心动态：大语言模型代理在 MoE 模型上的高效服务。",
+        "技术看点：重点看问题定义、系统设计、基线公平性、扩展性与可复现性。",
+        "工程问题：收益来自算法、系统还是特定硬件条件？基线和消融实验是否足够公平？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "CapsuleGQA: Group-Adaptive Attention Decoding on Multi-HBM Arm SME Servers",
+      "url": "https://arxiv.org/abs/2612.46264v1",
+      "publishedAt": "2026-12-29T09:14:35.000Z",
+      "summary": "Grouped-query attention (GQA) decoding is the core computational stage of large language model (LLM) inference serving. Generating each token requires rescanning the growing key-value (KV) cache, placing high demands on memory bandwidth and matrix computation efficiency. Servers equipped with the Arm Scalable Matrix Extension (SME) and multiple…",
+      "image": "",
+      "source": "arXiv Systems",
+      "sourceId": "arxiv-infra",
+      "sourceShort": "ARXIV",
+      "category": "compute",
+      "categoryLabel": "GPU 与内核",
+      "formatLabel": "论文",
+      "relevance": 11.2,
+      "score": 47.4,
+      "id": "ed02a2f0f9d2",
+      "lens": "重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+      "questionZh": "瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？",
+      "titleZh": "CapsuleGQA：多 HBM Arm SME 服务器上的组自适应注意力解码",
+      "summaryZh": "分组查询注意力（GQA）解码是大语言模型（LLM）推理服务的核心计算阶段。生成每个Token都需要重新扫描不断增长的键值 (KV) 缓存，这对内存带宽和矩阵计算效率提出了很高的要求。配备 Arm 可扩展矩阵扩展 (SME) 和多个……的服务器",
+      "keyPointsZh": [
+        "核心动态：CapsuleGQA：多 HBM Arm SME 服务器上的组自适应注意力解码。",
+        "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+        "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "德明利推出 PCIe Gen6 企业级固态硬盘：顺序读取 28GB/s，随机读取接近翻倍",
+      "url": "https://www.ithome.com/1/049/660.htm",
+      "publishedAt": "2026-12-30T04:54:53.000Z",
+      "summary": "IT之家 12 月 30 日消息，德明利 (TWSC) 今日正式发布并推出 2 款支持 PCIe Gen6 的新一代企业级固态硬盘 (eSSD) 产品。 新品中 TE619A 采用 EDSFF E3.S 7.5mm 外形规格 ，面向 2U 等主流服务器平台，兼顾高性能存储与散热需求； TE61AA 则使用更为紧凑的 EDSFF E1.S 外形规格 ，适配 1U 高密度服务器。 IT之家了解到，该系列采用 1DWPD 的读取密集型配置， 提供 3.84TB 与 7.68TB 两种容量规格 ，适用于 AI 训练与推理、云计算及分布式存储等场景。 TE619A 顺序性能分别至高可达 28GB/s 和 12.5GB/s， 顺序读取较上代 PCIe Gen5 产品提升 100% 。单盘平均工作 (Active)…",
+      "image": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "sourceShort": "ITHOME",
+      "category": "compute",
+      "categoryLabel": "GPU 与内核",
+      "formatLabel": "",
+      "relevance": 8.1,
+      "score": 46.2,
+      "id": "aa6dabb6d9e4",
+      "lens": "重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+      "questionZh": "瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？",
+      "titleZh": "德明利推出 PCIe Gen6 企业级固态硬盘：顺序读取 28GB/s，随机读取接近翻倍",
+      "summaryZh": "IT之家 12 月 30 日消息，德明利 (TWSC) 今日正式发布并推出 2 款支持 PCIe Gen6 的新一代企业级固态硬盘 (eSSD) 产品。 新品中 TE619A 采用 EDSFF E3.S 7.5mm 外形规格 ，面向 2U 等主流服务器平台，兼顾高性能存储与散热需求； TE61AA 则使用更为紧凑的 EDSFF E1.S 外形规格 ，适配 1U 高密度服务器。 IT之家了解到，该系列采用 1DWPD 的读取密集型配置， 提供 3.84TB 与 7.68TB 两种容量规格 ，适用于 AI 训练与推理、云计算及分布式存储等场景。…",
+      "keyPointsZh": [
+        "核心动态：德明利推出 PCIe Gen6 企业级固态硬盘：顺序读取 28GB/s，随机读取接近翻倍。",
+        "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
+        "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "BaseQuant: High-Fidelity Quantisation for Local LLM Inference",
+      "url": "https://arxiv.org/abs/2612.45785v1",
+      "publishedAt": "2026-12-29T02:18:24.000Z",
+      "summary": "Local inference depends on quantisation: a standard laptop with 24 GB memory can hold a 27B model at 4-5 bits per weight, but not at full precision. Every quantised model deviates from the original, and in agentic use cases these deviations compound over many steps. BaseQuant builds quantised models that minimise the difference to the full-precision model…",
+      "image": "",
+      "source": "arXiv Systems",
+      "sourceId": "arxiv-infra",
+      "sourceShort": "ARXIV",
+      "category": "inference",
+      "categoryLabel": "推理优化",
+      "formatLabel": "论文",
+      "relevance": 12.3,
+      "score": 45.4,
+      "id": "3e92de5beb02",
+      "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+      "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
+      "titleZh": "BaseQuant：本地 LLM 推理的高保真量化",
+      "summaryZh": "局部推理取决于量化：具有 24 GB 内存的标准笔记本电脑可以按每权重 4-5 位保存 27B 模型，但不能达到全精度。每个量化模型都会偏离原始模型，并且在代理用例中，这些偏差会在许多步骤中复合。 BaseQuant 构建量化模型，最大限度地减少与全精度模型的差异……",
+      "keyPointsZh": [
+        "核心动态：BaseQuant：本地 LLM 推理的高保真量化。",
+        "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+        "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "A Theory of Collective Communications",
+      "url": "https://arxiv.org/abs/2612.45381v1",
+      "publishedAt": "2026-12-28T18:58:18.000Z",
+      "summary": "Collectives are core primitives for constructing distributed systems such as distributed machine learning systems. The importance of collectives has motivated a large number of studies, resulting in advances in both effective scheduling algorithms such as ring-based algorithms and high-performance implementation frameworks such as NCCL. In particular, the…",
+      "image": "",
+      "source": "arXiv Systems",
+      "sourceId": "arxiv-infra",
+      "sourceShort": "ARXIV",
+      "category": "datacenter",
+      "categoryLabel": "集群与网络",
+      "formatLabel": "论文",
+      "relevance": 14.9,
+      "score": 44.7,
+      "id": "391449187de2",
+      "lens": "重点看拓扑、拥塞控制、集合通信、存储吞吐和故障域设计。",
+      "questionZh": "拓扑和拥塞会怎样影响扩展效率，故障时数据路径能否快速恢复？",
+      "titleZh": "集体传播理论",
+      "summaryZh": "集合体是构建分布式系统（例如分布式机器学习系统）的核心原语。集体的重要性激发了大量研究，导致有效调度算法（例如基于环的算法）和高性能实现框架（例如 NCCL）的进步。特别是，…",
+      "keyPointsZh": [
+        "核心动态：集体传播理论。",
+        "技术看点：重点看拓扑、拥塞控制、集合通信、存储吞吐和故障域设计。",
+        "工程问题：拓扑和拥塞会怎样影响扩展效率，故障时数据路径能否快速恢复？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "Thrashing in the KV Cache: Load Control for Multi-Agent LLM Serving",
+      "url": "https://arxiv.org/abs/2612.45137v1",
+      "publishedAt": "2026-12-28T16:50:47.000Z",
+      "summary": "Within a year, agentic traffic has grown from a minority to most of the tokens served on large language model (LLM) platforms. A client handles each user request by sending several calls to an LLM. Together, these calls form a multi-agent task. A planner call divides the work among parallel worker calls, and a final call combines their outputs. The serving…",
+      "image": "",
+      "source": "arXiv Systems",
+      "sourceId": "arxiv-infra",
+      "sourceShort": "ARXIV",
+      "category": "inference",
+      "categoryLabel": "推理优化",
+      "formatLabel": "论文",
+      "relevance": 15.3,
+      "score": 44.1,
+      "id": "7bafeee9a6ea",
+      "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+      "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
+      "titleZh": "KV 缓存中的抖动：多代理 LLM 服务的负载控制",
+      "summaryZh": "一年之内，代理流量已从少数增长到大语言模型（LLM）平台上服务的大多数代币。客户端通过向 LLM 发送多次调用来处理每个用户请求。这些调用共同构成了一个多代理任务。规划器调用将工作分配给并行工作器调用，最后的调用合并它们的输出。服务…",
+      "keyPointsZh": [
+        "核心动态：KV 缓存中的抖动：多代理 LLM 服务的负载控制。",
+        "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+        "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
       ],
       "translationVersion": 6
     },
@@ -665,80 +1009,54 @@
       "translationVersion": 6
     },
     {
-      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
-      "url": "https://www.qbitai.com/2026/12/519915.html",
-      "publishedAt": "2026-12-28T07:02:16.000Z",
-      "summary": "成本节省率最高达66.5%",
+      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore",
+      "publishedAt": "2026-12-29T16:50:05.000Z",
+      "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant.",
       "image": "",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "sourceShort": "QBIT",
-      "category": "inference",
-      "categoryLabel": "推理优化",
+      "source": "AWS ML Blog",
+      "sourceId": "aws-ml",
+      "sourceShort": "AWS",
+      "category": "platform",
+      "categoryLabel": "平台工程",
       "formatLabel": "",
-      "relevance": 11.4,
+      "relevance": 8.6,
       "score": 43.2,
-      "id": "ed6f12299513",
-      "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-      "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
-      "titleZh": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
-      "summaryZh": "据量子位介绍，openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本。从工程视角看，重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+      "id": "1c94f3bb5a31",
+      "lens": "重点看 GPU 调度粒度、隔离机制、弹性策略、可观测性与多租户边界。",
+      "questionZh": "调度与隔离机制是否清晰，监控指标能否定位排队、抖动和资源碎片？",
+      "titleZh": "无需人工、无需浏览器、没有问题：使用 Amazon Bedrock AgentCore 进行受控模型访问",
+      "summaryZh": "编码代理越来越多地在无人值守的情况下运行，无需人工在场即可完成浏览器登录。本文展示了如何使用 OAuth 2.0 客户端凭证授予，为每个代理提供其自己的短期、可撤销的机器身份，以及通过 Amazon Bedrock AgentCore 网关推理目标对模型进行受控访问。",
       "keyPointsZh": [
-        "核心动态：openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本。",
-        "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-        "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
+        "核心动态：无需人工、无需浏览器、没有问题：使用 Amazon Bedrock AgentCore 进行受控模型访问。",
+        "技术看点：重点看 GPU 调度粒度、隔离机制、弹性策略、可观测性与多租户边界。",
+        "工程问题：调度与隔离机制是否清晰，监控指标能否定位排队、抖动和资源碎片？"
       ],
       "translationVersion": 6
     },
     {
-      "title": "RTX 4090 for LLM Inference: What Fits in 24 GB of GDDR6X",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Oalo5UWd2V25EekJ0aEZTaDVmN2J0cWYxQ2N0NzFPMzNjOGdQSkhaOHFxWTBrX1VhTTZvUGk5REpxT3g2YlF3S3pkNEhYYzJWSzIwZW9TcTlsejNzbE1BREVsTy1EU1JB?oc=5",
-      "publishedAt": "2026-12-28T08:07:19.000Z",
-      "summary": "",
+      "title": "Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.44916v1",
+      "publishedAt": "2026-12-28T14:28:35.000Z",
+      "summary": "The context of a large language model (LLM) agent grows with every tool response. A serving system can free memory by removing the responses the agent has acted on from the key-value (KV) cache. The cache entries of the agent's own messages stay, and they still depend on what was removed. We introduce a method that replays single LLM calls with different…",
       "image": "",
-      "source": "OrcaRouter",
-      "sourceId": "google-news-tech",
-      "sourceShort": "ORCAR",
+      "source": "arXiv Systems",
+      "sourceId": "arxiv-infra",
+      "sourceShort": "ARXIV",
       "category": "inference",
       "categoryLabel": "推理优化",
-      "formatLabel": "",
-      "relevance": 12.3,
-      "score": 42.6,
-      "id": "1ae2dd7550b6",
+      "formatLabel": "论文",
+      "relevance": 15.3,
+      "score": 43.1,
+      "id": "3752de9f245e",
       "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
       "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
-      "titleZh": "用于 LLM 推理的 RTX 4090：24 GB GDDR6X 的适用范围",
-      "summaryZh": "据OrcaRouter介绍，用于 LLM 推理的 RTX 4090：24 GB GDDR6X 的适用范围。从工程视角看，重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+      "titleZh": "相同的文本，不同的缓存：表征 LLM 代理中的 KV 缓存干预",
+      "summaryZh": "大语言模型 (LLM) 代理的上下文随着每个工具响应而增长。服务系统可以通过从键值 (KV) 缓存中删除代理已执行操作的响应来释放内存。代理自己的消息的缓存条目会保留，并且它们仍然取决于删除的内容。我们引入了一种用不同的方式重放单个 LLM 调用的方法……",
       "keyPointsZh": [
-        "核心动态：用于 LLM 推理的 RTX 4090：24 GB GDDR6X 的适用范围。",
+        "核心动态：相同的文本，不同的缓存：表征 LLM 代理中的 KV 缓存干预。",
         "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
         "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
-      "url": "https://www.qbitai.com/2026/12/519889.html",
-      "publishedAt": "2026-12-28T02:58:09.000Z",
-      "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
-      "image": "",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "sourceShort": "QBIT",
-      "category": "industry",
-      "categoryLabel": "工程实践",
-      "formatLabel": "工程实践",
-      "relevance": 11.9,
-      "score": 41.9,
-      "id": "0afbe81ea15b",
-      "lens": "重点看生产约束、架构权衡、排障过程与可迁移的工程经验。",
-      "questionZh": "哪些约束和取舍可以迁移到自己的生产环境，哪些只适用于特定系统？",
-      "titleZh": "20%任务吃掉80%Token预算！大模型算账指南来了",
-      "summaryZh": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
-      "keyPointsZh": [
-        "核心动态：20%任务吃掉80%Token预算！大模型算账指南来了。",
-        "技术看点：重点看生产约束、架构权衡、排障过程与可迁移的工程经验。",
-        "工程问题：哪些约束和取舍可以迁移到自己的生产环境，哪些只适用于特定系统？"
       ],
       "translationVersion": 6
     },
@@ -769,54 +1087,28 @@
       "translationVersion": 6
     },
     {
-      "title": "SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving",
-      "url": "https://arxiv.org/abs/2612.39579v1",
-      "publishedAt": "2026-12-23T17:32:51.000Z",
-      "summary": "Large language model serving systems use tiered key-value (KV) caches to reduce time to first token (TTFT). Fetching KV state from an SSD can be slower than recomputation. A prefetch timeout lets SGLang recompute missing KV state, but a blocking read can still fetch pages the server discards. Even pages fetched in time may be evicted from DRAM before use.…",
+      "title": "Vernier: Microbenchmark-Driven Calibration for Coupled GPU Timing-Power Simulators",
+      "url": "https://arxiv.org/abs/2612.44891v1",
+      "publishedAt": "2026-12-28T14:11:24.000Z",
+      "summary": "GPU simulators calibrated against aggregate application totals can hide opposing timing errors, misorder memory-access energies, and select inefficient operating points. Because microarchitectural subsystems are tightly coupled, revising one mechanism can also trigger hours of full-suite regression testing. We present Vernier, a microbenchmark-driven…",
       "image": "",
       "source": "arXiv Systems",
       "sourceId": "arxiv-infra",
       "sourceShort": "ARXIV",
-      "category": "inference",
-      "categoryLabel": "推理优化",
+      "category": "research",
+      "categoryLabel": "论文与基准",
       "formatLabel": "论文",
-      "relevance": 29.3,
-      "score": 39.3,
-      "id": "d0ac47491ca3",
-      "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-      "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
-      "titleZh": "SluiceKV：在 LLM 服务中协调 KV 缓存 I/O 和 GPU 准入",
-      "summaryZh": "大语言模型服务系统使用分层键值 (KV) 缓存来减少第一个Token (TTFT) 的时间。从 SSD 获取 KV 状态可能比重新计算慢。预取超时允许 SGLang 重新计算丢失的 KV 状态，但阻塞读取仍然可以获取服务器丢弃的页面。即使及时获取的页面也可能在使用前从 DRAM 中逐出。...",
+      "relevance": 9.2,
+      "score": 36.8,
+      "id": "f50fcd005f09",
+      "lens": "重点看问题定义、系统设计、基线公平性、扩展性与可复现性。",
+      "questionZh": "收益来自算法、系统还是特定硬件条件？基线和消融实验是否足够公平？",
+      "titleZh": "Vernier：耦合 GPU 时序功率模拟器的微基准驱动校准",
+      "summaryZh": "根据聚合应用程序总数进行校准的 GPU 模拟器可以隐藏相反的时序错误、内存访问能量排序错误以及选择低效的操作点。由于微架构子系统是紧密耦合的，因此修改一种机制也可能会触发数小时的全套回归测试。我们推出 Vernier，一个微基准驱动的……",
       "keyPointsZh": [
-        "核心动态：SluiceKV：在 LLM 服务中协调 KV 缓存 I/O 和 GPU 准入。",
-        "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-        "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "Show HN: Stoker – open-source LLM inference engine optimized for AMD RDNA3 GPUs",
-      "url": "https://github.com/TimGasch/stoker",
-      "publishedAt": "2026-12-27T13:39:26.000Z",
-      "summary": "Hacker News discussion · 1 points · 0 comments",
-      "image": "",
-      "source": "Hacker News · Inference",
-      "sourceId": "hn-serving",
-      "sourceShort": "HN",
-      "category": "compute",
-      "categoryLabel": "GPU 与内核",
-      "formatLabel": "开源项目",
-      "relevance": 15,
-      "score": 38.6,
-      "id": "ea0c2d476e72",
-      "lens": "重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
-      "questionZh": "瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？",
-      "titleZh": "Show HN：Stoker – 针对 AMD RDNA3 GPU 优化的开源 LLM 推理引擎",
-      "summaryZh": "据Hacker News · Inference介绍，Show HN：Stoker – 针对 AMD RDNA3 GPU 优化的开源 LLM 推理引擎。从工程视角看，重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
-      "keyPointsZh": [
-        "核心动态：Show HN：Stoker – 针对 AMD RDNA3 GPU 优化的开源 LLM 推理引擎。",
-        "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
-        "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
+        "核心动态：Vernier：耦合 GPU 时序功率模拟器的微基准驱动校准。",
+        "技术看点：重点看问题定义、系统设计、基线公平性、扩展性与可复现性。",
+        "工程问题：收益来自算法、系统还是特定硬件条件？基线和消融实验是否足够公平？"
       ],
       "translationVersion": 6
     },
@@ -873,80 +1165,158 @@
       "translationVersion": 6
     },
     {
-      "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
-      "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos",
-      "publishedAt": "2026-12-21T18:55:13.000Z",
-      "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time.",
-      "image": "https://d2908q01vomqb2.cloudfront.net/artifacts/DBSBlogs/ML-21155/FastLang-PromoVideo.mp4",
-      "source": "AWS ML Blog",
-      "sourceId": "aws-ml",
-      "sourceShort": "AWS",
-      "category": "opensource",
-      "categoryLabel": "开源项目",
-      "formatLabel": "",
-      "relevance": 9.7,
-      "score": 34.7,
-      "id": "4b502bee879e",
-      "lens": "重点看实现路径、依赖变化、性能数据、接口兼容与可复现实验。",
-      "questionZh": "如何复现它的基准，它与现有实现的接口、性能和维护成本差异是什么？",
-      "titleZh": "macOS 上用于文本、语音和带内存的大语言模型的开源本地 AI",
-      "summaryZh": "cross-app-local-ai 是一款开源原生 macOS 应用程序，可通过单个热键为任何应用程序带来文本生成、语音转文本和文本转语音功能。所有三种 AI 功能都可以完全在设备上运行，并可选配 Amazon Bedrock 云推理。每个应用程序的记忆系统会随着时间的推移了解您的写作偏好。",
-      "keyPointsZh": [
-        "核心动态：macOS 上用于文本、语音和带内存的大语言模型的开源本地 AI。",
-        "技术看点：重点看实现路径、依赖变化、性能数据、接口兼容与可复现实验。",
-        "工程问题：如何复现它的基准，它与现有实现的接口、性能和维护成本差异是什么？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service",
-      "url": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service",
-      "publishedAt": "2026-12-18T21:55:35.000Z",
-      "summary": "TL;DR torch.cuda.graph is simple to use in an isolated benchmark. Our harder lesson came when we moved a captured graph into a service where other work runs on other threads....",
+      "title": "Making Waves in the Cloud: A Paradigm Shift for Atmosphere and Ocean Modeling through Compiler Technology",
+      "url": "https://arxiv.org/abs/2612.44516v1",
+      "publishedAt": "2026-12-28T09:03:13.000Z",
+      "summary": "High-resolution climate modeling is one of many examples of scientific workloads that remains impractical to run on cloud AI systems. Yet these systems attract the majority of compute infrastructure investment. They are built on AI accelerators, are programmable with coarse-grained tensor operations, incompatible with step-by-step physical equations used…",
       "image": "",
-      "source": "PyTorch Blog",
-      "sourceId": "pytorch",
-      "sourceShort": "PT",
+      "source": "arXiv Systems",
+      "sourceId": "arxiv-infra",
+      "sourceShort": "ARXIV",
       "category": "compute",
       "categoryLabel": "GPU 与内核",
-      "formatLabel": "",
-      "relevance": 25.3,
-      "score": 34.3,
-      "id": "dee52541956e",
+      "formatLabel": "论文",
+      "relevance": 9.7,
+      "score": 35,
+      "id": "688e1ef8f60e",
       "lens": "重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
       "questionZh": "瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？",
-      "titleZh": "在运行的语音服务内捕获 CUDA 图中的扩散轨迹",
-      "summaryZh": "TL;DR torch.cuda.graph 在独立基准测试中使用起来很简单。当我们将捕获的图表移动到一个服务中，而其他工作在其他线程上运行时，我们更惨痛的教训就来了……",
+      "titleZh": "在云端掀起波澜：通过编译器技术进行大气和海洋建模的范式转变",
+      "summaryZh": "高分辨率气候建模是在云人工智能系统上运行仍然不切实际的科学工作负载的众多例子之一。然而，这些系统吸引了大部分计算基础设施投资。它们基于人工智能加速器构建，可通过粗粒度张量运算进行编程，与所使用的分步物理方程不兼容……",
       "keyPointsZh": [
-        "核心动态：在运行的语音服务内捕获 CUDA 图中的扩散轨迹。",
+        "核心动态：在云端掀起波澜：通过编译器技术进行大气和海洋建模的范式转变。",
         "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
         "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
       ],
       "translationVersion": 6
     },
     {
-      "title": "Profiling Batch-1 Serving for a Frozen 552B Sparse MoE: Bandwidth Walls, Routed-Expert Orthogonality, and Geometry-Aware Approximations",
-      "url": "https://arxiv.org/abs/2612.38926v1",
-      "publishedAt": "2026-12-23T11:53:33.000Z",
-      "summary": "Serving a frozen 552B sparse Mixture-of-Experts (MoE) model at batch size 1 with cold prompts and strict tail guarantees (slowest 5% of 1s windows, p05) exposes bottlenecks hidden by aggregate benchmarks. On a dual-socket DDR4 host (448 GiB RAM; 107.6 GB/s measured single-node, 145.5 GB/s theoretical dual-socket) with two Tesla P40 GPUs (48 GB VRAM) and a…",
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
+      "publishedAt": "2026-12-28T16:30:45.000Z",
+      "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified…",
       "image": "",
-      "source": "arXiv Systems",
-      "sourceId": "arxiv-infra",
-      "sourceShort": "ARXIV",
-      "category": "research",
-      "categoryLabel": "论文与基准",
-      "formatLabel": "论文",
-      "relevance": 22,
-      "score": 32,
-      "id": "bbb3bd7c8e5d",
-      "lens": "重点看问题定义、系统设计、基线公平性、扩展性与可复现性。",
-      "questionZh": "收益来自算法、系统还是特定硬件条件？基线和消融实验是否足够公平？",
-      "titleZh": "对冻结的 552B 稀疏 MoE 的 Batch-1 服务进行分析：带宽墙、路由专家正交性和几何感知近似",
-      "summaryZh": "以批量大小 1 提供冻结的 552B 稀疏专家混合 (MoE) 模型，并具有冷提示和严格的尾部保证（1 秒窗口中最慢的 5%，p05），暴露了聚合基准测试隐藏的瓶颈。在双路 DDR4 主机（448 GiB RAM；单节点测量速度为 107.6 GB/s，双路理论速度为 145.5 GB/s）上，配备两个 Tesla P40 GPU（48 GB VRAM）和一个...",
+      "source": "AWS ML Blog",
+      "sourceId": "aws-ml",
+      "sourceShort": "AWS",
+      "category": "platform",
+      "categoryLabel": "平台工程",
+      "formatLabel": "",
+      "relevance": 11,
+      "score": 34.7,
+      "id": "f775a3644901",
+      "lens": "重点看 GPU 调度粒度、隔离机制、弹性策略、可观测性与多租户边界。",
+      "questionZh": "调度与隔离机制是否清晰，监控指标能否定位排队、抖动和资源碎片？",
+      "titleZh": "针对快速变化的模型进行设计：管理 Amazon Bedrock 上的基础模型生命周期终止",
+      "summaryZh": "Amazon Bedrock 上的 Foundation 模型遵循已发布的活动、旧版和生命周期结束的生命周期，但许多团队将其视为永久性的，并在旧版通知发布时进行混乱。这篇文章展示了如何在设计时构建模型生命周期准备：按区域的模型库存、作为配置的模型 ID、常设评估工具和资格预审……",
       "keyPointsZh": [
-        "核心动态：对冻结的 552B 稀疏 MoE 的 Batch-1 服务进行分析：带宽墙、路由专家正交性和几何感知近似。",
-        "技术看点：重点看问题定义、系统设计、基线公平性、扩展性与可复现性。",
-        "工程问题：收益来自算法、系统还是特定硬件条件？基线和消融实验是否足够公平？"
+        "核心动态：针对快速变化的模型进行设计：管理 Amazon Bedrock 上的基础模型生命周期终止。",
+        "技术看点：重点看 GPU 调度粒度、隔离机制、弹性策略、可观测性与多租户边界。",
+        "工程问题：调度与隔离机制是否清晰，监控指标能否定位排队、抖动和资源碎片？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼",
+      "url": "https://www.oschina.net/news/504591/surprising-agent-behavior-in-eim1",
+      "publishedAt": "2026-12-28T08:51:14.000Z",
+      "summary": "12 月 17 日，OpenAI 员工让一组 AI agent 去做芯片软件优化。这些 agent 跑在 EIM-1 上，那是一个不打算对外部署的试验性研究模型。它们本来在探索怎么解释 GPU 程序怎么执行，结果开始写诗、作曲、给故事画插图，内容有时跟原任务有关，有时没有。 OpenAI 在 12 月 23 日发布了一份很长的复盘报告，主标题《A sonnet ...",
+      "image": "",
+      "source": "OSCHINA",
+      "sourceId": "oschina",
+      "sourceShort": "OSC",
+      "category": "industry",
+      "categoryLabel": "工程实践",
+      "formatLabel": "工程实践",
+      "relevance": 13.4,
+      "score": 32.6,
+      "id": "bbd0dee6b77b",
+      "lens": "重点看生产约束、架构权衡、排障过程与可迁移的工程经验。",
+      "questionZh": "哪些约束和取舍可以迁移到自己的生产环境，哪些只适用于特定系统？",
+      "titleZh": "OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼",
+      "summaryZh": "12 月 17 日，OpenAI 员工让一组 AI agent 去做芯片软件优化。这些 agent 跑在 EIM-1 上，那是一个不打算对外部署的试验性研究模型。它们本来在探索怎么解释 GPU 程序怎么执行，结果开始写诗、作曲、给故事画插图，内容有时跟原任务有关，有时没有。 OpenAI 在 12 月 23 日发布了一份很长的复盘报告，主标题《A sonnet ...",
+      "keyPointsZh": [
+        "核心动态：OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼。",
+        "技术看点：重点看生产约束、架构权衡、排障过程与可迁移的工程经验。",
+        "工程问题：哪些约束和取舍可以迁移到自己的生产环境，哪些只适用于特定系统？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+      "url": "https://www.qbitai.com/2026/12/519915.html",
+      "publishedAt": "2026-12-28T07:02:16.000Z",
+      "summary": "成本节省率最高达66.5%",
+      "image": "",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "sourceShort": "QBIT",
+      "category": "inference",
+      "categoryLabel": "推理优化",
+      "formatLabel": "",
+      "relevance": 11.4,
+      "score": 30.8,
+      "id": "ed6f12299513",
+      "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+      "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
+      "titleZh": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+      "summaryZh": "据量子位介绍，openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本。从工程视角看，重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+      "keyPointsZh": [
+        "核心动态：openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本。",
+        "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+        "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+      "url": "https://www.qbitai.com/2026/12/519961.html",
+      "publishedAt": "2026-12-28T09:56:53.000Z",
+      "summary": "",
+      "image": "",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "sourceShort": "QBIT",
+      "category": "inference",
+      "categoryLabel": "推理优化",
+      "formatLabel": "",
+      "relevance": 9.7,
+      "score": 30.4,
+      "id": "ba9b0496341d",
+      "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+      "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
+      "titleZh": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+      "summaryZh": "据量子位介绍，国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布。从工程视角看，重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+      "keyPointsZh": [
+        "核心动态：国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布。",
+        "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+        "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
+      ],
+      "translationVersion": 6
+    },
+    {
+      "title": "RTX 4090 for LLM Inference: What Fits in 24 GB of GDDR6X",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Oalo5UWd2V25EekJ0aEZTaDVmN2J0cWYxQ2N0NzFPMzNjOGdQSkhaOHFxWTBrX1VhTTZvUGk5REpxT3g2YlF3S3pkNEhYYzJWSzIwZW9TcTlsejNzbE1BREVsTy1EU1JB?oc=5",
+      "publishedAt": "2026-12-28T08:07:19.000Z",
+      "summary": "",
+      "image": "",
+      "source": "OrcaRouter",
+      "sourceId": "google-news-tech",
+      "sourceShort": "ORCAR",
+      "category": "inference",
+      "categoryLabel": "推理优化",
+      "formatLabel": "",
+      "relevance": 12.3,
+      "score": 30.2,
+      "id": "1ae2dd7550b6",
+      "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+      "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
+      "titleZh": "用于 LLM 推理的 RTX 4090：24 GB GDDR6X 的适用范围",
+      "summaryZh": "据OrcaRouter介绍，用于 LLM 推理的 RTX 4090：24 GB GDDR6X 的适用范围。从工程视角看，重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+      "keyPointsZh": [
+        "核心动态：用于 LLM 推理的 RTX 4090：24 GB GDDR6X 的适用范围。",
+        "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
+        "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
       ],
       "translationVersion": 6
     },
@@ -973,136 +1343,6 @@
         "核心动态：AI 系统的能源基准测试：将 MLPerf Power 和 Redfish 结合在一起。",
         "技术看点：重点看问题定义、系统设计、基线公平性、扩展性与可复现性。",
         "工程问题：收益来自算法、系统还是特定硬件条件？基线和消融实验是否足够公平？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
-      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx",
-      "publishedAt": "2026-12-17T16:00:00.000Z",
-      "summary": "Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration. When a diffusion workload runs on...",
-      "image": "",
-      "source": "NVIDIA Technical Blog",
-      "sourceId": "nvidia-dev",
-      "sourceShort": "NVDEV",
-      "category": "compute",
-      "categoryLabel": "GPU 与内核",
-      "formatLabel": "",
-      "relevance": 21.1,
-      "score": 30.1,
-      "id": "d1914c6140c3",
-      "lens": "重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
-      "questionZh": "瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？",
-      "titleZh": "使用 Torch-TensorRT-RTX 减少 RTX GPU 上的扩散模型延迟",
-      "summaryZh": "扩散模型为许多生成式视觉 AI 应用提供支持，包括文本到图像、图像编辑和视频恢复。当扩散工作负载运行在...",
-      "keyPointsZh": [
-        "核心动态：使用 Torch-TensorRT-RTX 减少 RTX GPU 上的扩散模型延迟。",
-        "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
-        "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "Godwit: Burning Model Weights for KV Cache During a Single Generation",
-      "url": "https://arxiv.org/abs/2612.40182v1",
-      "publishedAt": "2026-12-24T02:15:27.000Z",
-      "summary": "A language model that holds its weights fixed has a hard horizon: once the weights $W$ and the growing key-value (KV) cache fill the device memory $M$, generation stops. We study Godwit Endurance Inference (GEI), in which a model with nested sub-configurations burns its own weights during a single generation, downward only, and hands the freed memory to…",
-      "image": "",
-      "source": "arXiv Systems",
-      "sourceId": "arxiv-infra",
-      "sourceShort": "ARXIV",
-      "category": "inference",
-      "categoryLabel": "推理优化",
-      "formatLabel": "论文",
-      "relevance": 18.5,
-      "score": 28.5,
-      "id": "cb029fe6082c",
-      "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-      "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
-      "titleZh": "Godwit：在单代期间燃烧 KV 缓存的模型权重",
-      "summaryZh": "保持权重固定的语言模型有一个硬视野：一旦权重 $W$ 和不断增长的键值 (KV) 缓存填满设备内存 $M$，生成就会停止。我们研究了 Godwit 耐力推理 (GEI)，其中具有嵌套子配置的模型在单代过程中仅向下燃烧自己的权重，并将释放的内存交给……",
-      "keyPointsZh": [
-        "核心动态：Godwit：在单代期间燃烧 KV 缓存的模型权重。",
-        "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-        "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "Faster Inference and Training of Large Language Models using Strassen-like Matrix Multiplication Algorithms",
-      "url": "https://arxiv.org/abs/2612.40290v1",
-      "publishedAt": "2026-12-24T04:21:23.000Z",
-      "summary": "Matrix multiplication (matmul) is the building block of large language models (LLMs). State-of-the-art matmul libraries implementing the cubic matmul algorithm achieve close to peak throughput of hardware. As matmul is the main bottleneck of training and inference of LLMs, to achieve more performance improvement we need efficient implementations of…",
-      "image": "",
-      "source": "arXiv Systems",
-      "sourceId": "arxiv-infra",
-      "sourceShort": "ARXIV",
-      "category": "research",
-      "categoryLabel": "论文与基准",
-      "formatLabel": "论文",
-      "relevance": 17.9,
-      "score": 27.9,
-      "id": "e5f689bbf479",
-      "lens": "重点看问题定义、系统设计、基线公平性、扩展性与可复现性。",
-      "questionZh": "收益来自算法、系统还是特定硬件条件？基线和消融实验是否足够公平？",
-      "titleZh": "使用类 Strassen 矩阵乘法算法更快地推理和训练大语言模型",
-      "summaryZh": "矩阵乘法 (matmul) 是大语言模型 (LLM) 的构建模块。实现三次 matmul 算法的最先进的 matmul 库可实现接近硬件峰值吞吐量。由于 matmul 是大语言模型训练和推理的主要瓶颈，为了实现更多的性能提升，我们需要有效地实现……",
-      "keyPointsZh": [
-        "核心动态：使用类 Strassen 矩阵乘法算法更快地推理和训练大语言模型。",
-        "技术看点：重点看问题定义、系统设计、基线公平性、扩展性与可复现性。",
-        "工程问题：收益来自算法、系统还是特定硬件条件？基线和消融实验是否足够公平？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs",
-      "url": "https://arxiv.org/abs/2612.40521v1",
-      "publishedAt": "2026-12-24T07:51:21.000Z",
-      "summary": "Draft-tree speculative decoding boosts token acceptance over linear chains, yet rarely speeds up modern hybrid-attention LLMs running inside static accelerator graphs. Uniform tree expansion crosses matrix-multiply tile cliffs and triggers MoE expert fanout, branched verification conflicts with static paged-KV and recurrent-state updates, and naive…",
-      "image": "",
-      "source": "arXiv Systems",
-      "sourceId": "arxiv-infra",
-      "sourceShort": "ARXIV",
-      "category": "inference",
-      "categoryLabel": "推理优化",
-      "formatLabel": "论文",
-      "relevance": 17,
-      "score": 27,
-      "id": "b4527867db3c",
-      "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-      "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
-      "titleZh": "PlateauTree：Ascend NPU 上的硬件平铺对齐草稿树推测解码",
-      "summaryZh": "草稿树推测解码提高了线性链上代币的接受度，但很少加速在静态加速器图中运行的现代混合注意力 LLM。统一树扩展跨越矩阵乘法瓦片悬崖并触发 MoE 专家扇出，分支验证与静态分页 KV 和循环状态更新冲突，以及天真的......",
-      "keyPointsZh": [
-        "核心动态：PlateauTree：Ascend NPU 上的硬件平铺对齐草稿树推测解码。",
-        "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-        "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
-      "url": "https://arxiv.org/abs/2612.40502v1",
-      "publishedAt": "2026-12-24T07:40:39.000Z",
-      "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly…",
-      "image": "",
-      "source": "arXiv Systems",
-      "sourceId": "arxiv-infra",
-      "sourceShort": "ARXIV",
-      "category": "inference",
-      "categoryLabel": "推理优化",
-      "formatLabel": "论文",
-      "relevance": 17,
-      "score": 27,
-      "id": "6143e9ac902b",
-      "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-      "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
-      "titleZh": "2KB Token：直接参与共享跨层 KV 缓存",
-      "summaryZh": "长上下文 LLM 推理受到 KV 缓存的瓶颈。在 Qwen3-4B 上，在 bf16 中存储一个Token的键和值需要 147 KB，因此 24 GB GPU 仅在四个并发 32k Token序列（在 Llama-3.1-8B 上为两个）就会耗尽内存。我们将Token 64-72x 的所有层的键和值压缩为单个共享的 2 KB int4 代码并直接处理它......",
-      "keyPointsZh": [
-        "核心动态：2KB Token：直接参与共享跨层 KV 缓存。",
-        "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-        "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
       ],
       "translationVersion": 6
     },
@@ -1159,84 +1399,6 @@
       "translationVersion": 6
     },
     {
-      "title": "Cyber security LLM training and long-context inference at TrendAI",
-      "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai",
-      "publishedAt": "2026-12-21T18:57:41.000Z",
-      "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.",
-      "image": "",
-      "source": "AWS ML Blog",
-      "sourceId": "aws-ml",
-      "sourceShort": "AWS",
-      "category": "inference",
-      "categoryLabel": "推理优化",
-      "formatLabel": "",
-      "relevance": 20.9,
-      "score": 25.9,
-      "id": "621fffd28b4c",
-      "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-      "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
-      "titleZh": "TrendAI 的网络安全大语言模型训练和长上下文推理",
-      "summaryZh": "了解 TrendAI 和 AWS 前向部署工程如何提高生产网络安全 LLM 的推理质量和长上下文推理效率，将 us-east-1 中的 P95 延迟从 214 秒减少到 25 秒，同时改进每个评估任务的检测。",
-      "keyPointsZh": [
-        "核心动态：TrendAI 的网络安全大语言模型训练和长上下文推理。",
-        "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-        "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "Locating the Errors That Matter in a Quantized KV Cache",
-      "url": "https://arxiv.org/abs/2612.38796v1",
-      "publishedAt": "2026-12-23T10:36:34.000Z",
-      "summary": "Two corrections to a quantized key-value (KV) cache match the error norm for a given key yet yield 89% and 5.3% accuracy on 100 math problems. We isolate the difference on Qwen2.5-7B by rounding only first-layer keys and running that layer's attention in FP32. A shared offset cancels in exact attention but changes how eight-bit floating point (FP8) rounds…",
-      "image": "",
-      "source": "arXiv Systems",
-      "sourceId": "arxiv-infra",
-      "sourceShort": "ARXIV",
-      "category": "inference",
-      "categoryLabel": "推理优化",
-      "formatLabel": "论文",
-      "relevance": 15.8,
-      "score": 25.8,
-      "id": "95c91fa05e83",
-      "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-      "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
-      "titleZh": "定位量化 KV 缓存中重要的错误",
-      "summaryZh": "对量化键值 (KV) 缓存的两次修正与给定键的误差范数相匹配，但在 100 道数学问题上的准确率分别为 89% 和 5.3%。我们通过仅舍入第一层密钥并在 FP32 中运行该层的注意力来隔离 Qwen2.5-7B 上的差异。共享偏移量取消了精确注意力，但改变了八位浮点（FP8）的舍入方式......",
-      "keyPointsZh": [
-        "核心动态：定位量化 KV 缓存中重要的错误。",
-        "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-        "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "FlashAttention fa4-v4.0.0.beta44",
-      "url": "https://github.com/Dao-AILab/flash-attention/releases/tag/fa4-v4.0.0.beta44",
-      "publishedAt": "2026-12-16T08:14:20.000Z",
-      "summary": "What's Changed [CuTe][Bwd,Sm100] Skip the causal mask off the diagonal and use constant cluster destinations in the 2CTA pipelines by @Johnsonms in #3200 [CuTe][Bwd,Sm100] Materialize the LSE / dPsum smem addresses before the compute loop (causal 2CTA hdim 128) by @Johnsonms in #3206 [AMD ROCm] Use CK's legacy framework for multi-target builds by…",
-      "image": "",
-      "source": "FlashAttention",
-      "sourceId": "github-releases",
-      "sourceShort": "FA",
-      "category": "compute",
-      "categoryLabel": "GPU 与内核",
-      "formatLabel": "版本发布",
-      "relevance": 15.8,
-      "score": 25.8,
-      "id": "30002bd2906b",
-      "lens": "重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
-      "questionZh": "瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？",
-      "titleZh": "FlashAttention fa4-v4.0.0.beta44",
-      "summaryZh": "更改内容 [CuTe][Bwd,Sm100] 跳过对角线的因果掩码，并在 2CTA 管道中使用常量簇目的地，作者为 #3200 中的 @Johnsonms [CuTe][Bwd,Sm100] 在计算循环之前具体化 LSE / dPsum smem 地址（因果 2CTA hdim 128），作者为 #3206 中的@Johnsonms [AMD ROCm] 使用 CK 的遗留框架进行多目标构建......",
-      "keyPointsZh": [
-        "核心动态：FlashAttention fa4-v4.0.0.beta44。",
-        "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
-        "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
-      ],
-      "translationVersion": 6
-    },
-    {
       "title": "PyTorch and vLLM partner with Hugging Face on Xet-optimized container images",
       "url": "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images",
       "publishedAt": "2026-12-18T18:57:04.000Z",
@@ -1259,32 +1421,6 @@
         "核心动态：PyTorch 和 vLLM 与 Hugging Face 合作开发 Xet 优化的容器镜像。",
         "技术看点：重点看实现路径、依赖变化、性能数据、接口兼容与可复现实验。",
         "工程问题：如何复现它的基准，它与现有实现的接口、性能和维护成本差异是什么？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
-      "url": "https://arxiv.org/abs/2612.41143v1",
-      "publishedAt": "2026-12-24T15:39:52.000Z",
-      "summary": "A looped Transformer reuses its layers across $R$ passes per token, writing new keys and values (KV) each pass. As each pass reads earlier KV and forwards its hidden state, even a discarded pass reshapes later writes, coupling how well a policy reads a cache with the cache it builds. Separating roles on frozen Ouro and ARLoop shows strong readers can be…",
-      "image": "",
-      "source": "arXiv Systems",
-      "sourceId": "arxiv-infra",
-      "sourceShort": "ARXIV",
-      "category": "inference",
-      "categoryLabel": "推理优化",
-      "formatLabel": "论文",
-      "relevance": 15.6,
-      "score": 25.6,
-      "id": "62db631e2049",
-      "lens": "重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-      "questionZh": "这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？",
-      "titleZh": "好的读者可能是差的作家：循环语言模型中的 KV 缓存重用",
-      "summaryZh": "循环 Transformer 在每个Token的 $R$ 传递中重用其层，每次传递写入新的键和值 (KV)。当每个通道读取较早的 KV 并转发其隐藏状态时，即使是丢弃的通道也会重塑稍后的写入，从而将策略读取缓存的效果与它构建的缓存结合起来。冷冻 Ouro 和 ARLoop 上的角色分离表明强大的读者可以......",
-      "keyPointsZh": [
-        "核心动态：好的读者可能是差的作家：循环语言模型中的 KV 缓存重用。",
-        "技术看点：重点看调度策略、KV Cache、批处理、量化以及延迟与吞吐之间的权衡。",
-        "工程问题：这套方案如何影响 TTFT、TPOT、吞吐、尾延迟与显存占用？"
       ],
       "translationVersion": 6
     },
@@ -1367,58 +1503,6 @@
       "translationVersion": 6
     },
     {
-      "title": "FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving",
-      "url": "https://arxiv.org/abs/2612.39343v1",
-      "publishedAt": "2026-12-23T15:26:31.000Z",
-      "summary": "Serving long-context agents and multi-thousand-step reasoning models requires offloading historical KV caches beyond GPU HBM, yet same-layer (d=0) sparse selectors leave physical NVMe SSD random-read latency fully exposed on the decode critical path. While continued pre-training systems hide SSD latency via a 1.5-layer post-attention (2-M) lookahead window…",
-      "image": "",
-      "source": "arXiv Systems",
-      "sourceId": "arxiv-infra",
-      "sourceShort": "ARXIV",
-      "category": "training",
-      "categoryLabel": "训练系统",
-      "formatLabel": "论文",
-      "relevance": 13.3,
-      "score": 23.3,
-      "id": "c916cf884642",
-      "lens": "重点看并行切分、通信重叠、显存峰值、容错恢复与训练吞吐。",
-      "questionZh": "通信占比、显存峰值、扩展效率与故障恢复路径分别是多少？",
-      "titleZh": "FlashAdapter-KV：基于 SSD 的稀疏注意力服务的训练后跨层潜在索引",
-      "summaryZh": "为长上下文代理和数千步推理模型提供服务需要将历史 KV 缓存卸载到 GPU HBM 之外，但同层 (d=0) 稀疏选择器使物理 NVMe SSD 随机读取延迟完全暴露在解码关键路径上。虽然持续的预训练系统通过 1.5 层后注意 (2-M) 前视窗口隐藏 SSD 延迟……",
-      "keyPointsZh": [
-        "核心动态：FlashAdapter-KV：基于 SSD 的稀疏注意力服务的训练后跨层潜在索引。",
-        "技术看点：重点看并行切分、通信重叠、显存峰值、容错恢复与训练吞吐。",
-        "工程问题：通信占比、显存峰值、扩展效率与故障恢复路径分别是多少？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
-      "url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
-      "publishedAt": "2026-12-19T05:22:59.000Z",
-      "summary": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia's Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime. Made one for the Intel Arc Pro B70 too, btw. So you can, let's say, boot in Proxmox as a guest via PVH ELF in ~50 ms, or just bare metal. We serve it via our Rust host proxy over /dev/shm/ (fronted by Switchyard), which saves good latency. Currently built it for 4 full models end-to-end, including PagedKV COW prefix…",
-      "image": "",
-      "source": "Hacker News · Inference",
-      "sourceId": "hn-serving",
-      "sourceShort": "HN",
-      "category": "compute",
-      "categoryLabel": "GPU 与内核",
-      "formatLabel": "开源项目",
-      "relevance": 16.7,
-      "score": 21.7,
-      "id": "4750a80762e7",
-      "lens": "重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
-      "questionZh": "瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？",
-      "titleZh": "Show HN：Nvidia 或 B70 上的裸机 Ring-0 Rust LLM 引擎（无 Linux，无 CUDA）",
-      "summaryZh": "我们构建了一个裸机 Rust Ring-0 unikernel (chaOS)，可通过 VFIO PCIe 直通直接与 Nvidia 的 Blackwell GB202 GPU 通信，无需 Linux 客户操作系统、Nvidia 内核模块或 CUDA 运行时。顺便说一句，也为 Intel Arc Pro B70 制作了一款。因此，您可以在大约 50 毫秒内通过 PVH ELF 以访客身份启动 Proxmox，或者只是裸机。我们通过 /dev/shm/ 上的 Rust 主机代理（由 Switchyard 负责）提供服务，这可以节省良好的延迟。目前为 4…",
-      "keyPointsZh": [
-        "核心动态：Show HN：Nvidia 或 B70 上的裸机 Ring-0 Rust LLM 引擎（无 Linux，无 CUDA）。",
-        "技术看点：重点看 GPU 架构、内核实现、编译器路径、内存层次与实测吞吐。",
-        "工程问题：瓶颈究竟在计算、显存带宽、互连、内核启动开销还是编译器生成质量？"
-      ],
-      "translationVersion": 6
-    },
-    {
       "title": "SGLang v1.0.1",
       "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
       "publishedAt": "2026-12-22T05:08:06.000Z",
@@ -1467,84 +1551,6 @@
         "核心动态：向 Molmo 3 的 vLLM 添加分段和无文本指向。",
         "技术看点：重点看实现路径、依赖变化、性能数据、接口兼容与可复现实验。",
         "工程问题：如何复现它的基准，它与现有实现的接口、性能和维护成本差异是什么？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "Scalable Decentralized Training on Heterogeneous GPU Clusters",
-      "url": "https://arxiv.org/abs/2612.39911v1",
-      "publishedAt": "2026-12-23T19:58:56.000Z",
-      "summary": "Large language models are typically trained on tightly interconnected, homogeneous GPU clusters, which requires large numbers of co-located accelerators and expensive, power-intensive networking. This makes it difficult to use compute that is spread across heterogeneous or geographically distributed environments. Distributed Low-Communication training…",
-      "image": "",
-      "source": "arXiv Systems",
-      "sourceId": "arxiv-infra",
-      "sourceShort": "ARXIV",
-      "category": "datacenter",
-      "categoryLabel": "集群与网络",
-      "formatLabel": "论文",
-      "relevance": 9.3,
-      "score": 19.3,
-      "id": "7b80110ad4f6",
-      "lens": "重点看拓扑、拥塞控制、集合通信、存储吞吐和故障域设计。",
-      "questionZh": "拓扑和拥塞会怎样影响扩展效率，故障时数据路径能否快速恢复？",
-      "titleZh": "异构 GPU 集群上的可扩展去中心化训练",
-      "summaryZh": "大语言模型通常在紧密互连的同质 GPU 集群上进行训练，这需要大量并置的加速器和昂贵的耗电网络。这使得使用分布在异构或地理分布式环境中的计算变得困难。分布式低通信训练……",
-      "keyPointsZh": [
-        "核心动态：异构 GPU 集群上的可扩展去中心化训练。",
-        "技术看点：重点看拓扑、拥塞控制、集合通信、存储吞吐和故障域设计。",
-        "工程问题：拓扑和拥塞会怎样影响扩展效率，故障时数据路径能否快速恢复？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "RSI-Scale: Evolving Agentic Data Synthesis Systems at Scale in Minutes",
-      "url": "https://arxiv.org/abs/2612.40527v1",
-      "publishedAt": "2026-12-24T07:53:33.000Z",
-      "summary": "Agentic data synthesis for frontier models spans diverse tasks and continually evolving pipelines, creating shifting cluster workloads that static schedulers struggle to serve efficiently. Agent-driven recursive self-improvement (RSI) allows serving infrastructure to evolve alongside these workloads, but evaluation cost and speed bottleneck scaling RSI:…",
-      "image": "",
-      "source": "arXiv Systems",
-      "sourceId": "arxiv-infra",
-      "sourceShort": "ARXIV",
-      "category": "research",
-      "categoryLabel": "论文与基准",
-      "formatLabel": "论文",
-      "relevance": 8.4,
-      "score": 18.4,
-      "id": "48e7e633d6be",
-      "lens": "重点看问题定义、系统设计、基线公平性、扩展性与可复现性。",
-      "questionZh": "收益来自算法、系统还是特定硬件条件？基线和消融实验是否足够公平？",
-      "titleZh": "RSI-Scale：在几分钟内大规模发展代理数据合成系统",
-      "summaryZh": "前沿模型的代理数据合成跨越不同的任务和不断发展的管道，创建静态调度程序难以有效服务的不断变化的集群工作负载。代理驱动的递归自我改进 (RSI) 允许服务基础设施与这些工作负载一起发展，但评估成本和速度瓶颈扩展 RSI：...",
-      "keyPointsZh": [
-        "核心动态：RSI-Scale：在几分钟内大规模发展代理数据合成系统。",
-        "技术看点：重点看问题定义、系统设计、基线公平性、扩展性与可复现性。",
-        "工程问题：收益来自算法、系统还是特定硬件条件？基线和消融实验是否足够公平？"
-      ],
-      "translationVersion": 6
-    },
-    {
-      "title": "Fine-tuning Llama 2 70B under a 10 kW rack limit",
-      "url": "https://mlcommons.org/2026/12/fine-tuning-llama-10-kw-rack",
-      "publishedAt": "2026-12-15T15:53:00.000Z",
-      "summary": "MLCommons leads for the SC26 MLPerf® Training track.",
-      "image": "",
-      "source": "MLCommons",
-      "sourceId": "mlcommons",
-      "sourceShort": "MLC",
-      "category": "training",
-      "categoryLabel": "训练系统",
-      "formatLabel": "",
-      "relevance": 9.4,
-      "score": 17.4,
-      "id": "079f51fb237f",
-      "lens": "重点看并行切分、通信重叠、显存峰值、容错恢复与训练吞吐。",
-      "questionZh": "通信占比、显存峰值、扩展效率与故障恢复路径分别是多少？",
-      "titleZh": "在 10 kW 机架限制下微调 Llama 2 70B",
-      "summaryZh": "MLCommons 在 SC26 MLPerf® 培训赛道上处于领先地位。",
-      "keyPointsZh": [
-        "核心动态：在 10 kW 机架限制下微调 Llama 2 70B。",
-        "技术看点：重点看并行切分、通信重叠、显存峰值、容错恢复与训练吞吐。",
-        "工程问题：通信占比、显存峰值、扩展效率与故障恢复路径分别是多少？"
       ],
       "translationVersion": 6
     }
